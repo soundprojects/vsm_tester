@@ -1,0 +1,144 @@
+﻿{
+    "id":  "93003",
+    "maatregel":  "24.061",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2026-02-09T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  5,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  6,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  7,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "DBV",
+                      "naam":  "Degraderen Baanvak",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Gvc",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Ypb",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "309"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "309"
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  "\n"
+                           }
+                       ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ut",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "1700"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "23/53",
+                                              "spoor":  "9"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "1700"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "37/07",
+                                             "spoor":  "9"
+                                         },
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "UT",
+                                "treindienstleider":  "Ut",
+                                "pplg":  "UT"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "500"
+                                                             },
+                                              "activiteitSoort":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  1,
+                                "bewegingtype":  "T"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "600"
+                                                             },
+                                              "activiteitSoort":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  2,
+                                "bewegingtype":  "T"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "6000"
+                                                             },
+                                              "activiteitSoort":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  3,
+                                "bewegingtype":  "T"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "1700"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Gvc",
+                                 "naarDienstregelpunt":  "Ut",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Rechterspoor Ypenburg - Binckhorst is versperd",
+    "regeling":  "24"
+}

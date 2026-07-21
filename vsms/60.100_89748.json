@@ -1,0 +1,115 @@
+﻿{
+    "id":  "89748",
+    "maatregel":  "60.100",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2025-12-14T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  6,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  7,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "VBS",
+                      "naam":  "Volledige Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Rd",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Uhm",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "618"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "618"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  "  \n "
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  ""
+                           }
+                       ],
+    "opstartKaders":  [
+                          {
+                              "volgorde":  1,
+                              "treinserie":  "Goederentrein"
+                          },
+                          {
+                              "volgorde":  2,
+                              "treinserie":  "Internationale reizigerstrein"
+                          },
+                          {
+                              "volgorde":  3,
+                              "treinserie":  "37600",
+                              "van":  "Rd",
+                              "naar":  "Uhm",
+                              "richting":  "v.v."
+                          }
+                      ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Uhm",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "37600"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "00",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "37600"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "32",
+                                             "spoor":  "1"
+                                         },
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Lauwers/Integro",
+                                "pplg":  "UHM"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "37600"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Rd",
+                                 "naarDienstregelpunt":  "Uhm",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Het spoor Roodeschool - Uithuizermeeden is versperd",
+    "regeling":  "60"
+}

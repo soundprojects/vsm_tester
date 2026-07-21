@@ -1,0 +1,337 @@
+﻿{
+    "id":  "89995",
+    "maatregel":  "Aml22",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2025-12-14T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  1,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  2,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  3,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  4,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  5,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  6,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  7,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "PBU",
+                      "naam":  "Partiële Begrenzingspuntuitval",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "begrenzingspuntUitval":  "Aml",
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Aml",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "wachtbuffer":  [
+                        {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Odz",
+                                                          "volgnummer":  1
+                                                      },
+                                                      {
+                                                          "code":  "Odz",
+                                                          "volgnummer":  1
+                                                      }
+                                                  ],
+                            "treinType":  "I"
+                        },
+                        {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Dvge",
+                                                          "volgnummer":  1
+                                                      },
+                                                      {
+                                                          "code":  "Apd",
+                                                          "volgnummer":  2
+                                                      },
+                                                      {
+                                                          "code":  "Sto",
+                                                          "volgnummer":  3
+                                                      },
+                                                      {
+                                                          "code":  "Dvge",
+                                                          "volgnummer":  1
+                                                      },
+                                                      {
+                                                          "code":  "Apd",
+                                                          "volgnummer":  2
+                                                      },
+                                                      {
+                                                          "code":  "Sto",
+                                                          "volgnummer":  3
+                                                      }
+                                                  ],
+                            "treinType":  "I"
+                        }
+                    ],
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "618"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "618"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  " "
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  "1700 slaat stop in Aml over, omdat dat ruimte geeft voor 7000, 7900 en 17900 om op Aml te blijven stoppen. \n7000 ligt in het andere halfuur overkruis met de gewijzigde 1700.\n"
+                           }
+                       ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Aml",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "1700"
+                                                             },
+                                              "activiteitSoort":  "D",
+                                              "bupTijd":  "23/53",
+                                              "spoor":  "201A/B"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Hgl",
+                                             "activiteitSoort":  "",
+                                             "bupTijd":  "32/02",
+                                             "spoor":  "3"
+                                         },
+                                "toelichting":  "Stopt niet in Aml, komt daardoor vroeger aan in Hgl",
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Aml",
+                                "pplg":  "AML"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Aml",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "7000"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "37",
+                                              "spoor":  "2A"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "7000"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "38",
+                                             "spoor":  "2A",
+                                             "viaSpoor":  "201B"
+                                         },
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Aml",
+                                "pplg":  "AML"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Aml",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "7900"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "29/59",
+                                              "spoor":  "2A"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "7900"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "30/00",
+                                             "spoor":  "2A",
+                                             "viaSpoor":  "201B"
+                                         },
+                                "volgnummer":  3000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Aml",
+                                "pplg":  "AML"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "17900"
+                                                             },
+                                              "activiteitSoort":  "",
+                                              "spoor":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  6,
+                                "bewegingtype":  "T"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Apd",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "7000"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "50",
+                                              "spoor":  "3"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Es",
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  1,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Dv",
+                                "pplg":  "APD"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Es",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "7000"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "21",
+                                              "spoor":  "4A"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Apd",
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  2,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Hgl",
+                                "pplg":  "ES"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "1700"
+                                                             },
+                                              "activiteitSoort":  "",
+                                              "spoor":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  4,
+                                "bewegingtype":  "T"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "31000"
+                                                             },
+                                              "activiteitSoort":  "",
+                                              "spoor":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  7,
+                                "bewegingtype":  "T"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "140"
+                                                             },
+                                              "activiteitSoort":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  3,
+                                "bewegingtype":  "T"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "7900"
+                                                             },
+                                              "activiteitSoort":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  5,
+                                "bewegingtype":  "T"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "7000"
+                                                },
+                                 "richting":  "v.v.",
+                                 "toelichting":  "1xpu: Apd V :20 en Es V :58",
+                                 "opDienstregelpunt":  "Apd",
+                                 "naarDienstregelpunt":  "Es",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "1 spoor (2B) te station Almelo is versperd",
+    "regeling":  "Aml"
+}

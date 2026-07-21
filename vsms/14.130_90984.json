@@ -1,0 +1,440 @@
+﻿{
+    "id":  "90984",
+    "maatregel":  "14.130",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2025-12-14T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  6,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  7,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "PBS",
+                      "naam":  "Partiële Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Pt",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Avat",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "309"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "309"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  " "
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  "Alleen 600 kan blijven rijden door lang stationnement Zl vanwege rijtijdverlies samen met\n5600 in een uursdienst.\n\n600 komt +6 aan te Zl (ivm rijtijdverlies LSR)."
+                           }
+                       ],
+    "opstartKaders":  [
+                          {
+                              "volgorde":  1,
+                              "treinserie":  "Goederentrein"
+                          },
+                          {
+                              "volgorde":  2,
+                              "treinserie":  "Internationale reizigerstrein"
+                          },
+                          {
+                              "volgorde":  5,
+                              "treinserie":  "500",
+                              "van":  "Amf",
+                              "naar":  "Zl",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  3,
+                              "treinserie":  "5600",
+                              "van":  "Hde",
+                              "naar":  "Amf"
+                          },
+                          {
+                              "volgorde":  4,
+                              "treinserie":  "5600",
+                              "van":  "Amf",
+                              "naar":  "Hde"
+                          }
+                      ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Zl",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "500"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "14",
+                                              "spoor":  "5"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "500"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "46",
+                                             "spoor":  "5"
+                                         },
+                                "volgnummer":  5000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Zl",
+                                "pplg":  "ZL"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Zl",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "600"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "41",
+                                              "spoor":  "6"
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  "",
+                                             "bupTijd":  "49",
+                                             "spoor":  "6"
+                                         },
+                                "volgnummer":  5001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Zl",
+                                "pplg":  "ZL"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Amf",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "500"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "03",
+                                              "spoor":  "4A"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "500"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "56",
+                                             "spoor":  "4A"
+                                         },
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMF",
+                                "treindienstleider":  "Amf",
+                                "pplg":  "AMF"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Amf",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "600"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "37",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Zl",
+                                             "activiteitSoort":  "A",
+                                             "bupTijd":  "16"
+                                         },
+                                "toelichting":  "V. +2 ivm overkruisconflict te Zl",
+                                "volgnummer":  3000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMF",
+                                "treindienstleider":  "Amf",
+                                "pplg":  "AMF"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Amf",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "5600"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "40",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "42",
+                                             "spoor":  "1"
+                                         },
+                                "volgnummer":  3001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMF",
+                                "treindienstleider":  "Amf",
+                                "pplg":  "AMF"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Zl",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "9000"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "38",
+                                              "spoor":  "3"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Lls",
+                                             "activiteitSoort":  "A",
+                                             "bupTijd":  "08",
+                                             "spoor":  "2"
+                                         },
+                                "toelichting":  "V.+1 ivm overkruisconflict vertraagde 5600",
+                                "volgnummer":  6000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Zl",
+                                "pplg":  "ZL"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Amf",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "5600"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "10",
+                                              "spoor":  "4B",
+                                              "viaSpoor":  "3A"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "5600"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "19",
+                                             "spoor":  "4B",
+                                             "viaSpoor":  "3A"
+                                         },
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMF",
+                                "treindienstleider":  "Amf",
+                                "pplg":  "AMF"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Amf",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "31300"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "00",
+                                              "spoor":  "5B"
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "09",
+                                             "spoor":  "5B"
+                                         },
+                                "volgnummer":  2001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMF",
+                                "treindienstleider":  "Amf",
+                                "pplg":  "AMF"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Amf",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "31400"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "15",
+                                              "spoor":  "5B"
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "25",
+                                             "spoor":  "5B"
+                                         },
+                                "volgnummer":  2002,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMF",
+                                "treindienstleider":  "Amf",
+                                "pplg":  "AMF"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Hde",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "5600"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "36",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "5600"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "52",
+                                             "spoor":  "2"
+                                         },
+                                "volgnummer":  4000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Veluwe",
+                                "pplg":  "HDE"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "600"
+                                                             },
+                                              "activiteitSoort":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "NKK-PT links",
+                                "volgnummer":  3,
+                                "bewegingtype":  "T"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Amf",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "5600"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "42"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Zl",
+                                             "activiteitSoort":  "",
+                                             "bupTijd":  ""
+                                         },
+                                "volgnummer":  1,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMF",
+                                "treindienstleider":  "Amf",
+                                "pplg":  "AMF"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Zl",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "5600"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "53"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Amf",
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  2,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Zl",
+                                "pplg":  "ZL"
+                            }
+                        ],
+    "goederenpadverstoordgebied":  [
+                                       {
+                                           "activiteit":  [
+                                                              {
+                                                                  "dienstregelpuntCode":  "Zl",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "00",
+                                                                  "volgnummer":  1
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Pt",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "35",
+                                                                  "volgnummer":  2
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Amf",
+                                                                  "activiteitSoort":  "A",
+                                                                  "bupTijd":  "53",
+                                                                  "volgnummer":  3
+                                                              }
+                                                          ]
+                                       }
+                                   ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "500"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Amf",
+                                 "naarDienstregelpunt":  "Zl",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "5600"
+                                                },
+                                 "bupTijd":  "36",
+                                 "opDienstregelpunt":  "Hde",
+                                 "naarDienstregelpunt":  "Amf",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "5600"
+                                                },
+                                 "bupTijd":  "12",
+                                 "opDienstregelpunt":  "Amf",
+                                 "naarDienstregelpunt":  "Hde",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Rechterspoor Nijkerk - Putten is versperd",
+    "regeling":  "14"
+}

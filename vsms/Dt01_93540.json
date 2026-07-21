@@ -1,0 +1,409 @@
+﻿{
+    "id":  "93540",
+    "maatregel":  "Dt01",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2026-02-20T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  5,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  6,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "VBU",
+                      "naam":  "Volledige Begrenzingspuntuitval",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "begrenzingspuntUitval":  "Dt",
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Dt",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "61"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "61"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  " "
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  ""
+                           }
+                       ],
+    "opstartKaders":  [
+                          {
+                              "volgorde":  3,
+                              "treinserie":  "Goederentrein"
+                          },
+                          {
+                              "volgorde":  4,
+                              "treinserie":  "Internationale reizigerstrein"
+                          },
+                          {
+                              "volgorde":  7,
+                              "treinserie":  "1100",
+                              "van":  "Gvc",
+                              "naar":  "Rtd",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  5,
+                              "treinserie":  "2200",
+                              "van":  "Gv",
+                              "naar":  "Rtd",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  6,
+                              "treinserie":  "2300",
+                              "van":  "Gv",
+                              "naar":  "Rtd",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  2,
+                              "treinserie":  "3500",
+                              "van":  "Gv",
+                              "naar":  "Sdm",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  1,
+                              "treinserie":  "5100",
+                              "van":  "Gv",
+                              "naar":  "Dtcp",
+                              "richting":  "v.v."
+                          }
+                      ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gv",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2200"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "29",
+                                              "spoor":  "5"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "2200"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "02",
+                                             "spoor":  "5"
+                                         },
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GV",
+                                "treindienstleider":  "Gv",
+                                "pplg":  "GV"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gv",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2300"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "59",
+                                              "spoor":  "6"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "2200"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "32",
+                                             "spoor":  "6"
+                                         },
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GV",
+                                "treindienstleider":  "Gv",
+                                "pplg":  "GV"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gv",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3500"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "14",
+                                              "spoor":  "4"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "3500"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "47",
+                                             "spoor":  "4"
+                                         },
+                                "volgnummer":  3000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GV",
+                                "treindienstleider":  "Gv",
+                                "pplg":  "GV"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gv",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3500"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "44",
+                                              "spoor":  "3"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "3500"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "17",
+                                             "spoor":  "3"
+                                         },
+                                "volgnummer":  4000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GV",
+                                "treindienstleider":  "Gv",
+                                "pplg":  "GV"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gv",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "5000"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "14/44",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "5000"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "19/49",
+                                             "spoor":  "1"
+                                         },
+                                "volgnummer":  5000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GV",
+                                "treindienstleider":  "Gv",
+                                "pplg":  "GV"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gv",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "5000"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "19/49",
+                                              "spoor":  "1",
+                                              "viaSpoor":  "AA"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Gvc",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "v+3",
+                                "volgnummer":  5001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GV",
+                                "treindienstleider":  "Gv",
+                                "pplg":  "GV"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gv",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "5100"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "29",
+                                              "spoor":  "3"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "5100"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "34",
+                                             "spoor":  "3"
+                                         },
+                                "volgnummer":  6000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GV",
+                                "treindienstleider":  "Gv",
+                                "pplg":  "GV"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gv",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "5100"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "34",
+                                              "spoor":  "3"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Gvc",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "v+3",
+                                "volgnummer":  6001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GV",
+                                "treindienstleider":  "Gv",
+                                "pplg":  "GV"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gv",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "5100"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "59",
+                                              "spoor":  "4"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "5100"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "04",
+                                             "spoor":  "4"
+                                         },
+                                "volgnummer":  7000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GV",
+                                "treindienstleider":  "Gv",
+                                "pplg":  "GV"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gv",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "5100"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "04",
+                                              "spoor":  "4"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Gvc",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "v+3",
+                                "volgnummer":  7001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GV",
+                                "treindienstleider":  "Gv",
+                                "pplg":  "GV"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "2200"
+                                                },
+                                 "richting":  "v.v.",
+                                 "toelichting":  "",
+                                 "opDienstregelpunt":  "Gv",
+                                 "naarDienstregelpunt":  "Rtd",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "5100"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Gv",
+                                 "naarDienstregelpunt":  "Dtcp",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "1100"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Gvc",
+                                 "naarDienstregelpunt":  "Rtd",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "3500"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Gv",
+                                 "naarDienstregelpunt":  "Sdm",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "2300"
+                                                },
+                                 "richting":  "v.v.",
+                                 "toelichting":  "",
+                                 "opDienstregelpunt":  "Gv",
+                                 "naarDienstregelpunt":  "Rtd",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "5000"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Gv",
+                                 "naarDienstregelpunt":  "Dtcp",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Station Delft is versperd",
+    "regeling":  "Dt"
+}

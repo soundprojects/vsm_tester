@@ -1,0 +1,176 @@
+﻿{
+    "id":  "93363",
+    "maatregel":  "30.200",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2026-01-23T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  1,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  2,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  3,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  4,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  5,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "VBS",
+                      "naam":  "Volledige Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Sdt",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Gnd",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "154"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "154"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  " "
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  "7100 rijdt volgens specificaties Ddr - Sdt, 7200 Gnd - Gdm. \n\nKeren sp 1 Sdt niet mogelijk vanwege overweg.\n"
+                           }
+                       ],
+    "opstartKaders":  [
+                          {
+                              "volgorde":  1
+                          }
+                      ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gnd",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "7200"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "17/47",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "7200"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "27/57",
+                                             "spoor":  "1"
+                                         },
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RTD",
+                                "treindienstleider":  "Brd/Mll",
+                                "pplg":  "GND"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Sdt",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "7100"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "06/36",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "7100"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "22/52",
+                                             "spoor":  "2"
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RTD",
+                                "treindienstleider":  "Brd/Mll",
+                                "pplg":  "SDT"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Sdt",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "7100"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "22/52",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Ddr",
+                                             "activiteitSoort":  "A"
+                                         },
+                                "toelichting":  "V+15",
+                                "volgnummer":  2001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RTD",
+                                "treindienstleider":  "Brd/Mll",
+                                "pplg":  "SDT"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "7200"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Ddr",
+                                 "naarDienstregelpunt":  "Gnd",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "7100"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Sdt",
+                                 "naarDienstregelpunt":  "Gr",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Het spoor Sliedrecht - Hardinxveld-Giessendam is versperd",
+    "regeling":  "30"
+}

@@ -1,0 +1,244 @@
+﻿{
+    "id":  "89782",
+    "maatregel":  "63.030",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2025-12-14T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  7,
+                              "starttijd":  "02:00:00",
+                              "eindtijd":  "01:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "PBS",
+                      "naam":  "Partiële Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Gerp",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Zb",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "309"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "309"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  "Klasse 2 \u003e 3:26"
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  ""
+                           }
+                       ],
+    "opstartKaders":  [
+                          {
+                              "volgorde":  1,
+                              "treinserie":  "Goederentrein"
+                          },
+                          {
+                              "volgorde":  2,
+                              "treinserie":  "Internationale reizigerstrein"
+                          },
+                          {
+                              "volgorde":  3,
+                              "treinserie":  "37500",
+                              "van":  "Gn",
+                              "naar":  "Zb",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  4,
+                              "treinserie":  "37700",
+                              "van":  "Gerp",
+                              "naar":  "Zb",
+                              "richting":  "v.v."
+                          }
+                      ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Zb",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "37500"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "50",
+                                              "spoor":  "3"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "37500"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "09",
+                                             "spoor":  "3"
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  3000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Oost Gn/Wha/Ncbg On",
+                                "pplg":  "ZB"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "37900"
+                                                             },
+                                              "activiteitSoort":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  1,
+                                "bewegingtype":  "T"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "37500"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "13",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "37500"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "21",
+                                             "spoor":  "1"
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Gn/de Vork/Onnen",
+                                "pplg":  "GN"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gerp",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "37700"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "19",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "37700"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "39",
+                                             "spoor":  "2"
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Gn/de Vork/Onnen",
+                                "pplg":  "GNL"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gerp",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "37900"
+                                                             },
+                                              "activiteitSoort":  "K",
+                                              "bupTijd":  "40",
+                                              "spoor":  "1",
+                                              "viaSpoor":  "261"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Nsch",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "LSP Gn-Gerp",
+                                "volgnummer":  2001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Gn/de Vork/Onnen",
+                                "pplg":  "GNL"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Zb",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "37700"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "20",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "37700"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "39",
+                                             "spoor":  "2"
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  4000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Oost Gn/Wha/Ncbg On",
+                                "pplg":  "ZB"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "37500"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Gn",
+                                 "naarDienstregelpunt":  "Zb",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "37700"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Gerp",
+                                 "naarDienstregelpunt":  "Zb",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Rechterspoor Waterhuizen aansluiting - Zuidbroek is versperd",
+    "regeling":  "63"
+}

@@ -1,0 +1,309 @@
+﻿{
+    "id":  "89833",
+    "maatregel":  "71.200",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2025-12-14T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  1,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  2,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  3,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  4,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  5,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "VBS",
+                      "naam":  "Volledige Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Omn",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Mrb",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "154"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "154"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  " "
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  "8000 en 3800 worden verlegd om overkruis bij Mrb te voorkomen. "
+                           }
+                       ],
+    "opstartKaders":  [
+                          {
+                              "volgorde":  1,
+                              "treinserie":  "Goederentrein"
+                          },
+                          {
+                              "volgorde":  2,
+                              "treinserie":  "Internationale reizigerstrein"
+                          },
+                          {
+                              "volgorde":  3,
+                              "treinserie":  "3800",
+                              "van":  "Omn",
+                              "naar":  "Mrb",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  4,
+                              "treinserie":  "8000",
+                              "van":  "Mrb",
+                              "naar":  "Omn",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  5,
+                              "treinserie":  "13800",
+                              "van":  "Omn",
+                              "naar":  "Co",
+                              "richting":  "v.v."
+                          }
+                      ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Omn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "13800"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "22/52",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "13800"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "38/08",
+                                             "spoor":  "2"
+                                         },
+                                "volgnummer":  7000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Emn",
+                                "pplg":  "OMN"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Omn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "8000"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "06",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "8000"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "23",
+                                             "spoor":  "1"
+                                         },
+                                "volgnummer":  6000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Emn",
+                                "pplg":  "OMN"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Omn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3800"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "36",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "3800"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "53",
+                                             "spoor":  "1"
+                                         },
+                                "volgnummer":  5000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Emn",
+                                "pplg":  "OMN"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Hdb",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3800"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "42",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Mrb",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "+2",
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Emn",
+                                "pplg":  "HDB"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Hdb",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "8000"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "12",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Mrb",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "+2",
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Emn",
+                                "pplg":  "HDB"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Mrb",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3800"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "48",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "8000"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "14",
+                                             "spoor":  "2"
+                                         },
+                                "volgnummer":  3000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Emn",
+                                "pplg":  "MRB"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Mrb",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "8000"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "18",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "3800"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "44",
+                                             "spoor":  "2"
+                                         },
+                                "volgnummer":  4000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Emn",
+                                "pplg":  "MRB"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "3800"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Omn",
+                                 "naarDienstregelpunt":  "Mrb",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "13800"
+                                                },
+                                 "richting":  "v.v.",
+                                 "toelichting":  "",
+                                 "opDienstregelpunt":  "Omn",
+                                 "naarDienstregelpunt":  "Co",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "8000"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Mrb",
+                                 "naarDienstregelpunt":  "Omn",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Het spoor Ommen - Mariënberg is versperd",
+    "regeling":  "71"
+}

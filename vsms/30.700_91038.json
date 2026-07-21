@@ -1,0 +1,115 @@
+﻿{
+    "id":  "91038",
+    "maatregel":  "30.700",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2025-12-14T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  6,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  7,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "VBS",
+                      "naam":  "Volledige Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Bsd",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Gdm",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "154"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "154"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  " "
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  "\n"
+                           }
+                       ],
+    "opstartKaders":  [
+                          {
+                              "volgorde":  1,
+                              "treinserie":  "Opstart volgens dienstregeling"
+                          }
+                      ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Bsd",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "7200"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "00/30",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "7200"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "16/46",
+                                             "spoor":  "2"
+                                         },
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RTD",
+                                "treindienstleider":  "Brd/Mll",
+                                "pplg":  "BSD"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "7200"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Bsd",
+                                 "naarDienstregelpunt":  "Gdm",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "7100"
+                                                },
+                                 "richting":  "v.v.",
+                                 "toelichting":  "Zondagse 7100 wordt opgeheven",
+                                 "opDienstregelpunt":  "Ddr",
+                                 "naarDienstregelpunt":  "Gr",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Het spoor Beesd - Geldermalsen is versperd",
+    "regeling":  "30"
+}

@@ -1,0 +1,169 @@
+﻿{
+    "id":  "92305",
+    "maatregel":  "Hnk13",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2025-12-14T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  1,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  2,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  3,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  4,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  5,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  6,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  7,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "PBU",
+                      "naam":  "Partiële Begrenzingspuntuitval",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "begrenzingspuntUitval":  "Hnk",
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Hnk",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "309"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "309"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  " "
+                           }
+                       ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Hnk",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "4100"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "07/37",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "4100"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "24/54",
+                                             "spoor":  "1"
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMR",
+                                "treindienstleider":  "Hn",
+                                "pplg":  "HN"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Hnk",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3700"
+                                                             },
+                                              "activiteitSoort":  "K",
+                                              "bupTijd":  "16/46",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "Ochtendspits",
+                                "volgnummer":  1001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMR",
+                                "treindienstleider":  "Hn",
+                                "pplg":  "HN"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3900"
+                                                             },
+                                              "activiteitSoort":  "",
+                                              "spoor":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  2,
+                                "bewegingtype":  "T"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3700"
+                                                             },
+                                              "activiteitSoort":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  1,
+                                "bewegingtype":  "T"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "84100"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Hnk",
+                                 "naarDienstregelpunt":  "Hnko",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "1 Spoor (103) te station Hoorn Kersenboogerd Opstel is versperd",
+    "regeling":  "Hnk"
+}

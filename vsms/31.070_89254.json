@@ -1,0 +1,255 @@
+﻿{
+    "id":  "89254",
+    "maatregel":  "31.070",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2025-12-14T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  6,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  7,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "overloopmogelijkheden":  {
+                                  "dienstregelpunten":  [
+                                                            {
+                                                                "code":  "Mdbz",
+                                                                "volgnummer":  0
+                                                            }
+                                                        ]
+                              },
+    "stremming":  {
+                      "code":  "PBS",
+                      "naam":  "Partiële Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Ddr",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Zlw",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "wachtbuffer":  [
+                        {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Kfhn",
+                                                          "volgnummer":  1
+                                                      },
+                                                      {
+                                                          "code":  "Whz",
+                                                          "volgnummer":  2
+                                                      },
+                                                      {
+                                                          "code":  "Kfhn",
+                                                          "volgnummer":  1
+                                                      },
+                                                      {
+                                                          "code":  "Whz",
+                                                          "volgnummer":  2
+                                                      }
+                                                  ],
+                            "treinType":  "I"
+                        },
+                        {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Bd",
+                                                          "volgnummer":  1
+                                                      },
+                                                      {
+                                                          "code":  "Tb",
+                                                          "volgnummer":  2
+                                                      },
+                                                      {
+                                                          "code":  "Ehv",
+                                                          "volgnummer":  3
+                                                      },
+                                                      {
+                                                          "code":  "Bd",
+                                                          "volgnummer":  1
+                                                      },
+                                                      {
+                                                          "code":  "Tb",
+                                                          "volgnummer":  2
+                                                      },
+                                                      {
+                                                          "code":  "Ehv",
+                                                          "volgnummer":  3
+                                                      }
+                                                  ],
+                            "treinType":  "I"
+                        }
+                    ],
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "0"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "n.v.t."
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  " "
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  "2200 wordt verlegd voor overkruisconflict met zichzelf.\n6600 wordt verlegd ivm overkruis met 2200 op Zlw.\n5900 wordt verlegd ivm overkruis met zichzelf.\nGeen goederenpaden beschikbaar ivm overkruisconflicten. "
+                           }
+                       ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Zlw",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2200"
+                                                             },
+                                              "activiteitSoort":  "D",
+                                              "bupTijd":  "14",
+                                              "spoor":  "3",
+                                              "viaSpoor":  ""
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Asd",
+                                             "activiteitSoort":  "",
+                                             "spoor":  "RB",
+                                             "viaSpoor":  "921"
+                                         },
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RSD",
+                                "treindienstleider":  "Roosendaal",
+                                "pplg":  "ZLW"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "6600"
+                                                             },
+                                              "activiteitSoort":  "",
+                                              "spoor":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  4,
+                                "bewegingtype":  "T"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "5900"
+                                                             },
+                                              "activiteitSoort":  "",
+                                              "spoor":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  3,
+                                "bewegingtype":  "T"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2200"
+                                                             },
+                                              "activiteitSoort":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  1,
+                                "bewegingtype":  "T"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Zlw",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2300"
+                                                             },
+                                              "activiteitSoort":  "D",
+                                              "bupTijd":  "44",
+                                              "spoor":  "3",
+                                              "viaSpoor":  ""
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Asd",
+                                             "activiteitSoort":  "",
+                                             "spoor":  "RB",
+                                             "viaSpoor":  "921"
+                                         },
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RSD",
+                                "treindienstleider":  "Roosendaal",
+                                "pplg":  "ZLW"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2300"
+                                                             },
+                                              "activiteitSoort":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  2,
+                                "bewegingtype":  "T"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Zlw",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "5900"
+                                                             },
+                                              "activiteitSoort":  "K",
+                                              "bupTijd":  "26/56",
+                                              "spoor":  "3"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Ddr",
+                                             "activiteitSoort":  "",
+                                             "spoor":  "RB",
+                                             "viaSpoor":  "921"
+                                         },
+                                "volgnummer":  3000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RSD",
+                                "treindienstleider":  "Roosendaal",
+                                "pplg":  "ZLW"
+                            }
+                        ],
+    "situatieOmschrijving":  "1 spoor (924) Lage Zwaluwe - Moerdijkbrug zuidzijde is versperd",
+    "regeling":  "31"
+}

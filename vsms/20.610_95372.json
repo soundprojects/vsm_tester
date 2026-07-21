@@ -1,0 +1,217 @@
+﻿{
+    "id":  "95372",
+    "maatregel":  "20.610",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2026-05-28T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  1,
+                              "starttijd":  "20:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  2,
+                              "starttijd":  "20:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  3,
+                              "starttijd":  "20:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  4,
+                              "starttijd":  "20:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "PBS",
+                      "naam":  "Partiële Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Bd",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Ndkp",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "0"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "n.v.t."
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  "Gewijzigde aankomst te Ndkp dient afgestemd te worden met Traffic Control"
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  "9200 Ant-Rtd via Bd, Rtd Bd 9200 via HSL, rijdt NIET via Bd op verzoek NSI.\n\n"
+                           }
+                       ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Bd",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "9200"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "45",
+                                              "spoor":  "7"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Brusz",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "v+3",
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RSD",
+                                "treindienstleider":  "Bd",
+                                "pplg":  "BD"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Bd",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3600"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "48",
+                                              "spoor":  "8"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Rsd",
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  1001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RSD",
+                                "treindienstleider":  "Bd",
+                                "pplg":  "BD"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Bd",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "1800"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "44",
+                                              "spoor":  "5"
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  1002,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RSD",
+                                "treindienstleider":  "Bd",
+                                "pplg":  "BD"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Bd",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "9200"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "34",
+                                              "spoor":  "7"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Brusz",
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  1003,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RSD",
+                                "treindienstleider":  "Bd",
+                                "pplg":  "BD"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "9100"
+                                                             },
+                                              "activiteitSoort":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  1,
+                                "bewegingtype":  "T"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "9300"
+                                                             },
+                                              "activiteitSoort":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  3,
+                                "bewegingtype":  "T"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "9200"
+                                                             },
+                                              "activiteitSoort":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  2,
+                                "bewegingtype":  "T"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "9500"
+                                                             },
+                                              "activiteitSoort":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  4,
+                                "bewegingtype":  "T"
+                            }
+                        ],
+    "situatieOmschrijving":  "1 spoor (HA1) Breda aansluiting - HSL Breda aansluiting is versperd",
+    "regeling":  "20"
+}

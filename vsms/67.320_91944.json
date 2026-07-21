@@ -1,0 +1,338 @@
+﻿{
+    "id":  "91944",
+    "maatregel":  "67.320",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2025-12-14T00:00:00Z",
+    "tijdvak":  "Superdal",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  1,
+                              "starttijd":  "20:00:00",
+                              "eindtijd":  "01:59:00"
+                          },
+                          {
+                              "dagnummer":  2,
+                              "starttijd":  "20:00:00",
+                              "eindtijd":  "01:59:00"
+                          },
+                          {
+                              "dagnummer":  3,
+                              "starttijd":  "20:00:00",
+                              "eindtijd":  "01:59:00"
+                          },
+                          {
+                              "dagnummer":  4,
+                              "starttijd":  "20:00:00",
+                              "eindtijd":  "01:59:00"
+                          },
+                          {
+                              "dagnummer":  5,
+                              "starttijd":  "20:00:00",
+                              "eindtijd":  "01:59:00"
+                          },
+                          {
+                              "dagnummer":  6,
+                              "starttijd":  "20:00:00",
+                              "eindtijd":  "01:59:00"
+                          },
+                          {
+                              "dagnummer":  7,
+                              "starttijd":  "20:00:00",
+                              "eindtijd":  "01:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "PBS",
+                      "naam":  "Partiële Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Swk",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Mp",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "206"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "206"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  " "
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  "9000 serie V+15 te Lw ivm overkruis eigen serie tussen Hr en Wv\n9000 serie  Mp 42 V+10 ivm overkruis eigen serie omdat de 9000 serie die LSP rijd Swk-Mp\n"
+                           }
+                       ],
+    "opstartKaders":  [
+                          {
+                              "volgorde":  1,
+                              "treinserie":  "Goederentrein"
+                          },
+                          {
+                              "volgorde":  2,
+                              "treinserie":  "Internationale reizigerstrein"
+                          },
+                          {
+                              "volgorde":  3,
+                              "treinserie":  "800",
+                              "van":  "Zl",
+                              "naar":  "Lw",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  4,
+                              "treinserie":  "9000",
+                              "van":  "Hr",
+                              "naar":  "Wv",
+                              "richting":  "v.v."
+                          }
+                      ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Swk",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "9000"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "00/20",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "9000"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "08/38",
+                                             "spoor":  "2"
+                                         },
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Noord",
+                                "pplg":  "SWK"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Swk",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "600"
+                                                             },
+                                              "activiteitSoort":  "K",
+                                              "bupTijd":  "46",
+                                              "spoor":  "1",
+                                              "viaSpoor":  "TF, TE"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Lw",
+                                             "activiteitSoort":  "",
+                                             "bupTijd":  "",
+                                             "spoor":  ""
+                                         },
+                                "toelichting":  "LSP vanaf Mp",
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Noord",
+                                "pplg":  "SWK"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Wv",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "9000"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "16/46",
+                                              "spoor":  "3"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "9000"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "29/59",
+                                             "spoor":  "3"
+                                         },
+                                "toelichting":  "LSP vanaf Hr",
+                                "volgnummer":  3000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Noord",
+                                "pplg":  "WV"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "600"
+                                                             },
+                                              "activiteitSoort":  "",
+                                              "viaSpoor":  "TF, TE"
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  1,
+                                "bewegingtype":  "T"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Zl",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "800"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "44",
+                                              "spoor":  "3"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "800"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "16",
+                                             "spoor":  "3"
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  4000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Zl",
+                                "pplg":  "ZL"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Zl",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "700"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "44",
+                                              "spoor":  "7"
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  "",
+                                             "bupTijd":  "46",
+                                             "spoor":  "7"
+                                         },
+                                "volgnummer":  4001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Zl",
+                                "pplg":  "ZL"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Mp",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "9000"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "52",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Swk",
+                                             "activiteitSoort":  "A"
+                                         },
+                                "toelichting":  "V+10",
+                                "volgnummer":  1001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Noord",
+                                "pplg":  "MP"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Swk",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "9000"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "38",
+                                              "spoor":  "UF"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Zl",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "LSP Swk-Mp",
+                                "volgnummer":  1002,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Noord",
+                                "pplg":  "SWK"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Lw",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "9000"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "18/48",
+                                              "spoor":  "4/5"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Wv",
+                                             "activiteitSoort":  "A"
+                                         },
+                                "toelichting":  "V+15",
+                                "volgnummer":  3001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "LW/Friesland",
+                                "pplg":  "LW"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "800"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Zl",
+                                 "naarDienstregelpunt":  "Lw",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "9000"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Swk",
+                                 "naarDienstregelpunt":  "Wv",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Rechterspoor Steenwijk - Wolvega is versperd",
+    "regeling":  "67"
+}

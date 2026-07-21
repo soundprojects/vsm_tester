@@ -1,0 +1,483 @@
+﻿{
+    "id":  "93016",
+    "maatregel":  "17.010",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2026-02-09T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  1,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  2,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  3,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  4,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  5,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  6,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  7,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "PBS",
+                      "naam":  "Partiële Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Ut",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Uto",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "103"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "103"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  " "
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  ""
+                           }
+                       ],
+    "opstartKaders":  [
+                          {
+                              "volgorde":  1,
+                              "treinserie":  "Goederentrein"
+                          },
+                          {
+                              "volgorde":  2,
+                              "treinserie":  "Internationale reizigerstrein"
+                          },
+                          {
+                              "volgorde":  3,
+                              "treinserie":  "500",
+                              "van":  "Ut",
+                              "naar":  "Amf",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  4,
+                              "treinserie":  "600",
+                              "van":  "Ut",
+                              "naar":  "Amf",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  5,
+                              "treinserie":  "1700",
+                              "van":  "Ut",
+                              "naar":  "Amf",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  6,
+                              "treinserie":  "1800",
+                              "van":  "Amf",
+                              "naar":  "Amfs",
+                              "richting":  "v.v."
+                          }
+                      ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Amf",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "500"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "54",
+                                              "spoor":  "6",
+                                              "viaSpoor":  ""
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "500"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "05",
+                                             "spoor":  "6",
+                                             "viaSpoor":  "EC"
+                                         },
+                                "toelichting":  "Links richting Amfs ivm conflict inkomende 1700",
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMF",
+                                "treindienstleider":  "Amf",
+                                "pplg":  "AMF"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Amfs",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "500"
+                                                             },
+                                              "activiteitSoort":  "D",
+                                              "bupTijd":  "8",
+                                              "spoor":  "2",
+                                              "viaSpoor":  "EC"
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  1001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMF",
+                                "treindienstleider":  "Amf",
+                                "pplg":  "AMFS"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Amf",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "600"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "24",
+                                              "spoor":  "6",
+                                              "viaSpoor":  ""
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "600"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "35",
+                                             "spoor":  "6",
+                                             "viaSpoor":  "EC"
+                                         },
+                                "toelichting":  "Links richting Amfs ivm conflict inkomende 1700",
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMF",
+                                "treindienstleider":  "Amf",
+                                "pplg":  "AMF"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Amfs",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "600"
+                                                             },
+                                              "activiteitSoort":  "D",
+                                              "bupTijd":  "38",
+                                              "spoor":  "2",
+                                              "viaSpoor":  "EC"
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  2001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMF",
+                                "treindienstleider":  "Amf",
+                                "pplg":  "AMFS"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Amf",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "1700"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "08/38",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "1700"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "22/52",
+                                             "spoor":  "2"
+                                         },
+                                "volgnummer":  3000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMF",
+                                "treindienstleider":  "Amf",
+                                "pplg":  "AMF"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Amf",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "5600"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "10/40",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "5600"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "12/42",
+                                             "spoor":  "1"
+                                         },
+                                "volgnummer":  3001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMF",
+                                "treindienstleider":  "Amf",
+                                "pplg":  "AMF"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Amf",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "1800"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "18/48",
+                                              "spoor":  "4A"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "1800"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "41/11",
+                                             "spoor":  "4A"
+                                         },
+                                "volgnummer":  4000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMF",
+                                "treindienstleider":  "Amf",
+                                "pplg":  "AMF"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ut",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "1700"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "02/32",
+                                              "spoor":  "12",
+                                              "viaSpoor":  ""
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "1700"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "28/58",
+                                             "spoor":  "12"
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  7000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "UT",
+                                "treindienstleider":  "Ut",
+                                "pplg":  "UT"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ut",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "500"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "47",
+                                              "spoor":  "9"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "500"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "13",
+                                             "spoor":  "9"
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  5000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "UT",
+                                "treindienstleider":  "Ut",
+                                "pplg":  "UT"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ut",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "600"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "17",
+                                              "spoor":  "9"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "600"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "43",
+                                             "spoor":  "9"
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  6000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "UT",
+                                "treindienstleider":  "Ut",
+                                "pplg":  "UT"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "4900"
+                                                             },
+                                              "activiteitSoort":  "",
+                                              "spoor":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  1,
+                                "bewegingtype":  "T"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "5500"
+                                                             },
+                                              "activiteitSoort":  "",
+                                              "spoor":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  2,
+                                "bewegingtype":  "T"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "5600"
+                                                             },
+                                              "activiteitSoort":  "",
+                                              "spoor":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  3,
+                                "bewegingtype":  "T"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "5700"
+                                                             },
+                                              "activiteitSoort":  "",
+                                              "spoor":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  4,
+                                "bewegingtype":  "T"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "500"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Ut",
+                                 "naarDienstregelpunt":  "Amf",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "600"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Ut",
+                                 "naarDienstregelpunt":  "Amf",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "1700"
+                                                },
+                                 "richting":  "v.v.",
+                                 "toelichting":  "",
+                                 "opDienstregelpunt":  "Ut",
+                                 "naarDienstregelpunt":  "Amf",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "1800"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Amf",
+                                 "naarDienstregelpunt":  "Amfs",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "2 sporen (BA,BN) Utrecht Centraal - Utrecht Overvecht zijn versperd",
+    "regeling":  "17"
+}

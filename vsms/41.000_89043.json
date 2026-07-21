@@ -1,0 +1,175 @@
+﻿{
+    "id":  "89043",
+    "maatregel":  "41.000",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2025-12-14T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  1,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "19:59:00"
+                          },
+                          {
+                              "dagnummer":  2,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "19:59:00"
+                          },
+                          {
+                              "dagnummer":  3,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "19:59:00"
+                          },
+                          {
+                              "dagnummer":  4,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "19:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "VBS",
+                      "naam":  "Volledige Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Gdm",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Tl",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "309"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "309"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  " "
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  ""
+                           }
+                       ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gdm",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "6900"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "18/48",
+                                              "spoor":  "3"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "6900"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "44/14",
+                                             "spoor":  "3"
+                                         },
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "UT",
+                                "treindienstleider":  "Geldermalsen",
+                                "pplg":  "GDM"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Htn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "6900"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "02/32",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Gdm",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "V+3",
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "UT",
+                                "treindienstleider":  "Geldermalsen",
+                                "pplg":  "HTN"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ut",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2700"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "05/35",
+                                              "spoor":  "18"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Gdm",
+                                             "activiteitSoort":  "D"
+                                         },
+                                "toelichting":  "V+1",
+                                "volgnummer":  1001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "UT",
+                                "treindienstleider":  "Ut",
+                                "pplg":  "UT"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gdm",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "8800"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "18/48",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Ut",
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "24/54",
+                                             "spoor":  ""
+                                         },
+                                "volgnummer":  1002,
+                                "bewegingtype":  "T",
+                                "vlPost":  "UT",
+                                "treindienstleider":  "Geldermalsen",
+                                "pplg":  "GDM"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "6900"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Gdm",
+                                 "naarDienstregelpunt":  "Tl",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Beide sporen Geldermalsen - Tiel zijn versperd",
+    "regeling":  "41"
+}

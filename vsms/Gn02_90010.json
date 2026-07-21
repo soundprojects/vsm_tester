@@ -1,0 +1,354 @@
+﻿{
+    "id":  "90010",
+    "maatregel":  "Gn02",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2025-12-14T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  1,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  2,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  3,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  4,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  5,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "PBU",
+                      "naam":  "Partiële Begrenzingspuntuitval",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "begrenzingspuntUitval":  "Gn",
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Gn",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "77"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "77"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  " "
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  ""
+                           }
+                       ],
+    "opstartKaders":  [
+                          {
+                              "volgorde":  1,
+                              "treinserie":  "Goederentrein"
+                          },
+                          {
+                              "volgorde":  2,
+                              "treinserie":  "Internationale reizigerstrein"
+                          },
+                          {
+                              "volgorde":  3,
+                              "treinserie":  "37300",
+                              "van":  "Zh",
+                              "naar":  "Gerp",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  4,
+                              "treinserie":  "37400",
+                              "van":  "Zh",
+                              "naar":  "Gerp",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  5,
+                              "treinserie":  "37600",
+                              "van":  "Gn",
+                              "naar":  "Gnn",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  6,
+                              "treinserie":  "37800",
+                              "van":  "Gn",
+                              "naar":  "Gnn",
+                              "richting":  "v.v."
+                          }
+                      ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "37800"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "01/31",
+                                              "spoor":  "1",
+                                              "viaSpoor":  ""
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "37800"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "29/59",
+                                             "spoor":  "1"
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Gn/de Vork/Onnen",
+                                "pplg":  "GN"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gnn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "37800"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "20/50",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "37800"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "38/08",
+                                             "spoor":  "2"
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  5000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Lauwers/Integro",
+                                "pplg":  "GNN"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Zh",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "37300"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "12/42",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "37300"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "16/46",
+                                             "spoor":  "1"
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  6000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Lauwers/Integro",
+                                "pplg":  "ZH"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Zh",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "37400"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "26/56",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "37400"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "32/02",
+                                             "spoor":  "1"
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  7000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Lauwers/Integro",
+                                "pplg":  "ZH"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "37600"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "13/43",
+                                              "spoor":  "3",
+                                              "viaSpoor":  ""
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "37600"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "17/47",
+                                             "spoor":  "3"
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Gn/de Vork/Onnen",
+                                "pplg":  "GN"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "37900"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "22/52",
+                                              "spoor":  "2",
+                                              "viaSpoor":  ""
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "37900"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "38/08",
+                                             "spoor":  "2"
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  3000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Gn/de Vork/Onnen",
+                                "pplg":  "GN"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gnn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "37600"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "07/37",
+                                              "spoor":  "1",
+                                              "viaSpoor":  "GI"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "37600"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "22/52",
+                                             "spoor":  "1"
+                                         },
+                                "toelichting":  "LSP vanaf SWD",
+                                "volgnummer":  4000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Lauwers/Integro",
+                                "pplg":  "GNN"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "37900"
+                                                             },
+                                              "activiteitSoort":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  1,
+                                "bewegingtype":  "T"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "37600"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Gn",
+                                 "naarDienstregelpunt":  "Gnn",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "37800"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Gn",
+                                 "naarDienstregelpunt":  "Gnn",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "37400"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Zh",
+                                 "naarDienstregelpunt":  "Gerp",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "37300"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Zh",
+                                 "naarDienstregelpunt":  "Gerp",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Station Groningen westzijde is versperd",
+    "regeling":  "Gn"
+}

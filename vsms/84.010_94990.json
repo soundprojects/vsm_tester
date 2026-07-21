@@ -1,0 +1,241 @@
+﻿{
+    "id":  "94990",
+    "maatregel":  "84.010",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2026-04-30T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  1,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  2,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  3,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  4,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  5,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "PBS",
+                      "naam":  "Partiële Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Zv",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Did",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "154"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "154"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  " "
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  "Dienstregeling op verzoek Arriva. \n"
+                           }
+                       ],
+    "opstartKaders":  [
+                          {
+                              "volgorde":  1,
+                              "treinserie":  "Goederentrein"
+                          },
+                          {
+                              "volgorde":  2,
+                              "treinserie":  "Internationale reizigerstrein"
+                          },
+                          {
+                              "volgorde":  3,
+                              "treinserie":  "30700",
+                              "van":  "Dtc",
+                              "naar":  "Zv",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  4,
+                              "treinserie":  "30900",
+                              "van":  "Ah",
+                              "naar":  "Zv",
+                              "richting":  "v.v."
+                          }
+                      ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Inleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ww",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "330900"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "25/55",
+                                              "spoor":  "1B"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Zv",
+                                             "activiteitSoort":  "",
+                                             "bupTijd":  "15/45",
+                                             "spoor":  "1"
+                                         },
+                                "toelichting":  "Rijdt +5 vanwege vertraging tegentrein",
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AH",
+                                "treindienstleider":  "Zv",
+                                "pplg":  "WW"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Zv",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "30700"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "04/34",
+                                              "spoor":  "3"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "30900"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "10/40",
+                                             "spoor":  "3"
+                                         },
+                                "toelichting":  "Indien 120 rijdt V+3 (-.43)",
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AH",
+                                "treindienstleider":  "Zv",
+                                "pplg":  "ZV"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Zv",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "30900"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "19/49",
+                                              "spoor":  "3"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "30700"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "25/55",
+                                             "spoor":  "3"
+                                         },
+                                "volgnummer":  3000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AH",
+                                "treindienstleider":  "Zv",
+                                "pplg":  "ZV"
+                            },
+                            {
+                                "actieSoort":  "Inleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Zv",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "330900"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "25/55",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Ww",
+                                             "activiteitSoort":  "",
+                                             "bupTijd":  "15/45",
+                                             "spoor":  "1B"
+                                         },
+                                "toelichting":  "Rijdt +5 ivm overstap 30900",
+                                "volgnummer":  4000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AH",
+                                "treindienstleider":  "Zv",
+                                "pplg":  "ZV"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Zv",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "330900"
+                                                             },
+                                              "activiteitSoort":  ""
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Ww",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "v.v. (vervangende 30900)",
+                                "volgnummer":  1,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AH",
+                                "treindienstleider":  "Zv",
+                                "pplg":  "ZV"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "30900"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Ah",
+                                 "naarDienstregelpunt":  "Zv",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "30700"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Dtc",
+                                 "naarDienstregelpunt":  "Zv",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Rechterspoor Zevenaar – Didam is versperd",
+    "regeling":  "84"
+}

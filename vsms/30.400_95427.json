@@ -1,0 +1,141 @@
+﻿{
+    "id":  "95427",
+    "maatregel":  "30.400",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2026-05-28T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  6,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  7,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "VBS",
+                      "naam":  "Volledige Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Bhdv",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Gr",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "206"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "206"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  " "
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  "Geen kering te Bhdv op verzoek van vervoerder (ivm vervangend vervoer). \n7200 keert op Gr afwijkend op spoor 1 ivm gemak reizigers. \n"
+                           }
+                       ],
+    "opstartKaders":  [
+                          {
+                              "volgorde":  1,
+                              "treinserie":  "Opstart volgens dienstregeling"
+                          }
+                      ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gnd",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "7200"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "27/57",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "7200"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "47/17",
+                                             "spoor":  "1"
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RTD",
+                                "treindienstleider":  "Brd/Mll",
+                                "pplg":  "GND"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gr",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "7200"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "05/35",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "7200"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "12/42",
+                                             "spoor":  "1"
+                                         },
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RTD",
+                                "treindienstleider":  "Brd/Mll",
+                                "pplg":  "GR"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "7200"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Gnd",
+                                 "naarDienstregelpunt":  "Gr",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "7100"
+                                                },
+                                 "richting":  "v.v.",
+                                 "toelichting":  "Zondagse 7100 wordt opgeheven",
+                                 "opDienstregelpunt":  "Ddr",
+                                 "naarDienstregelpunt":  "Gr",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Het spoor Boven Hardinxveld - Gorinchem is versperd",
+    "regeling":  "30"
+}

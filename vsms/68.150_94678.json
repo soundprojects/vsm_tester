@@ -1,0 +1,319 @@
+﻿{
+    "id":  "94678",
+    "maatregel":  "68.150",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2026-04-24T00:00:00Z",
+    "tijdvak":  "Superdal",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  1,
+                              "starttijd":  "20:00:00",
+                              "eindtijd":  "01:59:00"
+                          },
+                          {
+                              "dagnummer":  2,
+                              "starttijd":  "20:00:00",
+                              "eindtijd":  "01:59:00"
+                          },
+                          {
+                              "dagnummer":  3,
+                              "starttijd":  "20:00:00",
+                              "eindtijd":  "01:59:00"
+                          },
+                          {
+                              "dagnummer":  4,
+                              "starttijd":  "20:00:00",
+                              "eindtijd":  "01:59:00"
+                          },
+                          {
+                              "dagnummer":  5,
+                              "starttijd":  "20:00:00",
+                              "eindtijd":  "01:59:00"
+                          },
+                          {
+                              "dagnummer":  6,
+                              "starttijd":  "20:00:00",
+                              "eindtijd":  "01:59:00"
+                          },
+                          {
+                              "dagnummer":  7,
+                              "starttijd":  "20:00:00",
+                              "eindtijd":  "01:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "PBS",
+                      "naam":  "Partiële Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Gerp",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Asn",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "206"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "206"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  " "
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  "Rijtijdverlies LSP rijden serie 6100 niet conflictvrij te corrigeren.\n500/700 serie LSP Gn-Asn\n500/700 Asn V +10 i.v.m. LSP 500/700\n500/700 Gnl LSP i.v.m. LSP 500/700 rechts rijden geeft teveel rijtijd verlies richting Zl\n6100 Bl V +4 i.v.m. overkruis Asn 700/500\n"
+                           }
+                       ],
+    "opstartKaders":  [
+                          {
+                              "volgorde":  1
+                          },
+                          {
+                              "volgorde":  2
+                          },
+                          {
+                              "volgorde":  3,
+                              "van":  "Gn",
+                              "naar":  "Asn",
+                              "richting":  "v.v."
+                          }
+                      ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gerp",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "500"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "20",
+                                              "spoor":  "4",
+                                              "viaSpoor":  "CA/BC/OG"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Zl",
+                                             "treinserie":  {
+                                                                "beginnummer":  "500"
+                                                            },
+                                             "activiteitSoort":  "A",
+                                             "spoor":  "5"
+                                         },
+                                "toelichting":  "LSP vanaf Gn tot Asn",
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Gn/de Vork/Onnen",
+                                "pplg":  "GNL"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Asn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "6100"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "12/42",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "6100"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "23/53",
+                                             "spoor":  "1"
+                                         },
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Noord",
+                                "pplg":  "ASN"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Bl",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "6100"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "02/32",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Asn",
+                                             "treinserie":  {
+                                                                "beginnummer":  "6100"
+                                                            },
+                                             "activiteitSoort":  "A",
+                                             "bupTijd":  "12/42",
+                                             "spoor":  "1"
+                                         },
+                                "toelichting":  "V  +4",
+                                "volgnummer":  2001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Noord",
+                                "pplg":  "BL"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Asn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "500"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "35",
+                                              "spoor":  "3"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Gn",
+                                             "treinserie":  {
+                                                                "beginnummer":  "500"
+                                                            },
+                                             "activiteitSoort":  "A",
+                                             "bupTijd":  "52",
+                                             "spoor":  "7"
+                                         },
+                                "toelichting":  "V +10",
+                                "volgnummer":  3000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Noord",
+                                "pplg":  "ASN"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gnl",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "500"
+                                                             },
+                                              "activiteitSoort":  "D",
+                                              "bupTijd":  "48",
+                                              "spoor":  "264"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Gn",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "Lsp Gnl-Gn",
+                                "volgnummer":  3001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Gn/de Vork/Onnen",
+                                "pplg":  "GNL"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Asn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "700"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "05",
+                                              "spoor":  "3"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Gn",
+                                             "treinserie":  {
+                                                                "beginnummer":  "500"
+                                                            },
+                                             "activiteitSoort":  "A"
+                                         },
+                                "toelichting":  "V +10",
+                                "volgnummer":  4000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Noord",
+                                "pplg":  "ASN"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gnl",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "700"
+                                                             },
+                                              "activiteitSoort":  "D",
+                                              "bupTijd":  "18",
+                                              "spoor":  "264"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Gn",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "Lsp Gnl-Gn",
+                                "volgnummer":  4001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Gn/de Vork/Onnen",
+                                "pplg":  "GNL"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "500"
+                                                             },
+                                              "activiteitSoort":  "",
+                                              "viaSpoor":  "OF"
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  1,
+                                "bewegingtype":  "T"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "700"
+                                                             },
+                                              "activiteitSoort":  "",
+                                              "viaSpoor":  "OF"
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  2,
+                                "bewegingtype":  "T"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "6100"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Gn",
+                                 "naarDienstregelpunt":  "Asn",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Rechterspoor Onnen zuid - Assen is versperd\n",
+    "regeling":  "68"
+}

@@ -1,0 +1,163 @@
+﻿{
+    "id":  "89965",
+    "maatregel":  "82.300",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2025-12-14T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  6,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  7,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "VBS",
+                      "naam":  "Volledige Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Www",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Ww",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "309"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "309"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  " "
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  ""
+                           }
+                       ],
+    "opstartKaders":  [
+                          {
+                              "volgorde":  1,
+                              "treinserie":  "Opstart volgens dienstregeling"
+                          },
+                          {
+                              "volgorde":  2,
+                              "treinserie":  "Goederentrein"
+                          },
+                          {
+                              "volgorde":  3,
+                              "treinserie":  "Internationale reizigerstrein"
+                          },
+                          {
+                              "volgorde":  4,
+                              "treinserie":  "30400",
+                              "van":  "Www",
+                              "naar":  "Ww",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  5,
+                              "treinserie":  "30800",
+                              "van":  "Www",
+                              "naar":  "Ww",
+                              "richting":  "v.v."
+                          }
+                      ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Www",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "30400"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "07",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Apd",
+                                             "treinserie":  {
+                                                                "beginnummer":  "30400"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "22",
+                                             "spoor":  "1"
+                                         },
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AH",
+                                "treindienstleider":  "Zv",
+                                "pplg":  "WW"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Www",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "30800"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "37",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Apd",
+                                             "treinserie":  {
+                                                                "beginnummer":  "30400"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "52",
+                                             "spoor":  "1"
+                                         },
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AH",
+                                "treindienstleider":  "Zv",
+                                "pplg":  "WW"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "30800"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Www",
+                                 "naarDienstregelpunt":  "Ww",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "30400"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Www",
+                                 "naarDienstregelpunt":  "Ww",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Het spoor Winterswijk West - Winterswijk is versperd",
+    "regeling":  "82"
+}

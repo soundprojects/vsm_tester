@@ -1,0 +1,193 @@
+﻿{
+    "id":  "94646",
+    "maatregel":  "68.120",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2026-04-24T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  1,
+                              "starttijd":  "16:30:00",
+                              "eindtijd":  "19:59:00"
+                          },
+                          {
+                              "dagnummer":  2,
+                              "starttijd":  "16:30:00",
+                              "eindtijd":  "19:59:00"
+                          },
+                          {
+                              "dagnummer":  3,
+                              "starttijd":  "16:30:00",
+                              "eindtijd":  "19:59:00"
+                          },
+                          {
+                              "dagnummer":  4,
+                              "starttijd":  "16:30:00",
+                              "eindtijd":  "19:59:00"
+                          },
+                          {
+                              "dagnummer":  5,
+                              "starttijd":  "16:30:00",
+                              "eindtijd":  "19:59:00"
+                          },
+                          {
+                              "dagnummer":  6,
+                              "starttijd":  "16:30:00",
+                              "eindtijd":  "19:59:00"
+                          },
+                          {
+                              "dagnummer":  7,
+                              "starttijd":  "16:30:00",
+                              "eindtijd":  "19:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "PBS",
+                      "naam":  "Partiële Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Asn",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Gerp",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "154"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "154"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  " "
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  "6100 Bl V +3 i.v.m. overkruis Asn 700/500"
+                           }
+                       ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Asn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "6100"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "10/40",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "6100"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "23/53",
+                                             "spoor":  "1"
+                                         },
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Noord",
+                                "pplg":  "ASN"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Bl",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "6100"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "01/31",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Asn",
+                                             "treinserie":  {
+                                                                "beginnummer":  "6100"
+                                                            },
+                                             "activiteitSoort":  "A",
+                                             "bupTijd":  "10/40",
+                                             "spoor":  "1"
+                                         },
+                                "toelichting":  "V+3, A/V ipv K",
+                                "volgnummer":  1001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Noord",
+                                "pplg":  "BL"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "500"
+                                                             },
+                                              "activiteitSoort":  "",
+                                              "viaSpoor":  "CC"
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  1,
+                                "bewegingtype":  "T"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "700"
+                                                             },
+                                              "activiteitSoort":  "",
+                                              "spoor":  "",
+                                              "viaSpoor":  "CC"
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  2,
+                                "bewegingtype":  "T"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "6200"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Gn",
+                                 "naarDienstregelpunt":  "Asn",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "6100"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Gn",
+                                 "naarDienstregelpunt":  "Asn",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Rechterspoor Onnen noord - Groningen Europapark is versperd",
+    "regeling":  "68"
+}

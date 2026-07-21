@@ -1,0 +1,171 @@
+﻿{
+    "id":  "89766",
+    "maatregel":  "62.020",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2025-12-14T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  7,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "PBS",
+                      "naam":  "Partiële Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Gnn",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Swd",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "618"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "618"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  "  \n "
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  ""
+                           }
+                       ],
+    "opstartKaders":  [
+                          {
+                              "volgorde":  1,
+                              "treinserie":  "Goederentrein"
+                          },
+                          {
+                              "volgorde":  2,
+                              "treinserie":  "Internationale reizigerstrein"
+                          },
+                          {
+                              "volgorde":  3,
+                              "treinserie":  "37600",
+                              "van":  "Gnn",
+                              "naar":  "Swd"
+                          },
+                          {
+                              "volgorde":  4,
+                              "treinserie":  "37700",
+                              "van":  "Swd",
+                              "naar":  "Gnn"
+                          }
+                      ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gnn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "37600"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "27",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "37700"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "34",
+                                             "spoor":  "2"
+                                         },
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Lauwers/Integro",
+                                "pplg":  "GNN"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Swd",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "37700"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "27",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "37600"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "30",
+                                             "spoor":  "2"
+                                         },
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Lauwers/Integro",
+                                "pplg":  "SWD"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Swd",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "37700"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "28",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Dz",
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  2001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Lauwers/Integro",
+                                "pplg":  "SWD"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "37600"
+                                                },
+                                 "toelichting":  "v-.23",
+                                 "opDienstregelpunt":  "Gnn",
+                                 "naarDienstregelpunt":  "Swd",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "37700"
+                                                },
+                                 "toelichting":  "v-.28",
+                                 "opDienstregelpunt":  "Swd",
+                                 "naarDienstregelpunt":  "Gnn",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Rechterspoor Groningen Noord - Sauwerd is versperd",
+    "regeling":  "62"
+}

@@ -1,0 +1,106 @@
+﻿{
+    "id":  "89787",
+    "maatregel":  "63.300",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2025-12-14T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  7,
+                              "starttijd":  "02:00:00",
+                              "eindtijd":  "01:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "VBS",
+                      "naam":  "Volledige Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Ws",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Nsch",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "618"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "618"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  "  \n "
+                           }
+                       ],
+    "opstartKaders":  [
+                          {
+                              "volgorde":  1,
+                              "treinserie":  "Goederentrein"
+                          },
+                          {
+                              "volgorde":  2,
+                              "treinserie":  "Internationale reizigerstrein"
+                          },
+                          {
+                              "volgorde":  3,
+                              "treinserie":  "37900",
+                              "van":  "Ws",
+                              "naar":  "Nsch",
+                              "richting":  "v.v."
+                          }
+                      ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ws",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "37900"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "03",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "37900"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "55",
+                                             "spoor":  "2"
+                                         },
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Oost Gn/Wha/Ncbg On",
+                                "pplg":  "WS"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "37900"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Ws",
+                                 "naarDienstregelpunt":  "Nsch",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Het spoor Winschoten - Bad Nieuweschans is versperd",
+    "regeling":  "63"
+}

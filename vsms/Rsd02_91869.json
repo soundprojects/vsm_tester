@@ -1,0 +1,486 @@
+﻿{
+    "id":  "91869",
+    "maatregel":  "Rsd02",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2025-12-14T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  6,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  7,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "PBU",
+                      "naam":  "Partiële Begrenzingspuntuitval",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "begrenzingspuntUitval":  "Rsd",
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Rsd",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "103"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "103"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  " "
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  "Wijzigingen rangeren 900 ivm overkruisen 3600.  "
+                           }
+                       ],
+    "opstartKaders":  [
+                          {
+                              "volgorde":  1,
+                              "treinserie":  "Goederentrein"
+                          },
+                          {
+                              "volgorde":  2,
+                              "treinserie":  "Internationale reizigerstrein"
+                          },
+                          {
+                              "volgorde":  3,
+                              "treinserie":  "2200",
+                              "van":  "Ddr",
+                              "naar":  "Rsd",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  6,
+                              "treinserie":  "3600",
+                              "van":  "Rsd",
+                              "naar":  "Bd",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  4,
+                              "treinserie":  "5900",
+                              "van":  "Zlw",
+                              "naar":  "Rsd",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  5,
+                              "treinserie":  "2300",
+                              "van":  "Ddr",
+                              "naar":  "Rsd",
+                              "richting":  "v.v."
+                          }
+                      ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2500"
+                                                             },
+                                              "activiteitSoort":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  1,
+                                "bewegingtype":  "T"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Bd",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3600"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "10/40",
+                                              "spoor":  "5"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Bd",
+                                             "treinserie":  {
+                                                                "beginnummer":  "3600"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "19/49",
+                                             "spoor":  "5"
+                                         },
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RSD",
+                                "treindienstleider":  "Bd",
+                                "pplg":  "BD"
+                            },
+                            {
+                                "actieSoort":  "Wijzigen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Bd",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "401800"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "10/40",
+                                              "spoor":  "852"
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  "A",
+                                             "bupTijd":  "12/42",
+                                             "spoor":  "7"
+                                         },
+                                "toelichting":  "Voorbrengen +2",
+                                "volgnummer":  1001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RSD",
+                                "treindienstleider":  "Bd",
+                                "pplg":  "BD"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Bd",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "1800"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "16/46",
+                                              "spoor":  "4"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "401800"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "26/56",
+                                             "spoor":  "4"
+                                         },
+                                "toelichting":  "+7 afrangeren",
+                                "volgnummer":  1002,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RSD",
+                                "treindienstleider":  "Bd",
+                                "pplg":  "BD"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Zlw",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "6600"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "11/41",
+                                              "spoor":  "3"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Bd",
+                                             "treinserie":  {
+                                                                "beginnummer":  "6600"
+                                                            },
+                                             "activiteitSoort":  "A"
+                                         },
+                                "toelichting":  "+1 i.v.m. opvolging 3600 Bd.",
+                                "volgnummer":  1003,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RSD",
+                                "treindienstleider":  "Roosendaal",
+                                "pplg":  "ZLW"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Zlw",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "5900"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "04/34",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "5900"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "25/55",
+                                             "spoor":  "2"
+                                         },
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RSD",
+                                "treindienstleider":  "Roosendaal",
+                                "pplg":  "ZLW"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Rsd",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2200"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "54",
+                                              "spoor":  "4A"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Rsd",
+                                             "treinserie":  {
+                                                                "beginnummer":  "2200"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "36",
+                                             "spoor":  "4A"
+                                         },
+                                "volgnummer":  3000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RSD",
+                                "treindienstleider":  "Rsd",
+                                "pplg":  "RSD"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Rsd",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3600"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "24",
+                                              "spoor":  "3A"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Rsd",
+                                             "treinserie":  {
+                                                                "beginnummer":  "3600"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "06",
+                                             "spoor":  "3A"
+                                         },
+                                "volgnummer":  4000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RSD",
+                                "treindienstleider":  "Rsd",
+                                "pplg":  "RSD"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ddr",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2200"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "06",
+                                              "spoor":  "5"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Ddr",
+                                             "treinserie":  {
+                                                                "beginnummer":  "2300"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "54",
+                                             "spoor":  "1"
+                                         },
+                                "volgnummer":  5000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RTD",
+                                "treindienstleider":  "Ddr",
+                                "pplg":  "DDR"
+                            },
+                            {
+                                "actieSoort":  "Inleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ddr",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "72200"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "10",
+                                              "spoor":  "5"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Zlw",
+                                             "treinserie":  {
+                                                                "beginnummer":  "72200"
+                                                            },
+                                             "activiteitSoort":  "A",
+                                             "bupTijd":  "18",
+                                             "spoor":  "1"
+                                         },
+                                "volgnummer":  5001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RTD",
+                                "treindienstleider":  "Ddr",
+                                "pplg":  "DDR"
+                            },
+                            {
+                                "actieSoort":  "Inleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Zlw",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "72300"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "43",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Ddr",
+                                             "treinserie":  {
+                                                                "beginnummer":  "72300"
+                                                            },
+                                             "activiteitSoort":  "A",
+                                             "bupTijd":  "53",
+                                             "spoor":  "1"
+                                         },
+                                "volgnummer":  5002,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RSD",
+                                "treindienstleider":  "Roosendaal",
+                                "pplg":  "ZLW"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ddr",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2300"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "36",
+                                              "spoor":  "5"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Ddr",
+                                             "treinserie":  {
+                                                                "beginnummer":  "2200"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "24",
+                                             "spoor":  "1"
+                                         },
+                                "volgnummer":  6000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RTD",
+                                "treindienstleider":  "Ddr",
+                                "pplg":  "DDR"
+                            },
+                            {
+                                "actieSoort":  "Inleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ddr",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "72300"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "40",
+                                              "spoor":  "5"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Zlw",
+                                             "treinserie":  {
+                                                                "beginnummer":  "72300"
+                                                            },
+                                             "activiteitSoort":  "A",
+                                             "bupTijd":  "48",
+                                             "spoor":  "1"
+                                         },
+                                "volgnummer":  6001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RTD",
+                                "treindienstleider":  "Ddr",
+                                "pplg":  "DDR"
+                            },
+                            {
+                                "actieSoort":  "Inleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Zlw",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "72200"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "13",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Ddr",
+                                             "treinserie":  {
+                                                                "beginnummer":  "72200"
+                                                            },
+                                             "activiteitSoort":  "A",
+                                             "bupTijd":  "23",
+                                             "spoor":  "1"
+                                         },
+                                "volgnummer":  6002,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RSD",
+                                "treindienstleider":  "Roosendaal",
+                                "pplg":  "ZLW"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "2200"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Ddr",
+                                 "naarDienstregelpunt":  "Rsd",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "5900"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Zlw",
+                                 "naarDienstregelpunt":  "Rsd",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "3600"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Rsd",
+                                 "naarDienstregelpunt":  "Bd",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "2300"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Ddr",
+                                 "naarDienstregelpunt":  "Rsd",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Station Roosendaal noordzijde is versperd",
+    "regeling":  "Rsd"
+}

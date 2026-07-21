@@ -1,0 +1,205 @@
+﻿{
+    "id":  "94666",
+    "maatregel":  "68.100",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2026-04-24T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  1,
+                              "starttijd":  "02:00:00",
+                              "eindtijd":  "09:59:00"
+                          },
+                          {
+                              "dagnummer":  2,
+                              "starttijd":  "02:00:00",
+                              "eindtijd":  "09:59:00"
+                          },
+                          {
+                              "dagnummer":  3,
+                              "starttijd":  "02:00:00",
+                              "eindtijd":  "09:59:00"
+                          },
+                          {
+                              "dagnummer":  4,
+                              "starttijd":  "02:00:00",
+                              "eindtijd":  "09:59:00"
+                          },
+                          {
+                              "dagnummer":  5,
+                              "starttijd":  "02:00:00",
+                              "eindtijd":  "09:59:00"
+                          },
+                          {
+                              "dagnummer":  6,
+                              "starttijd":  "02:00:00",
+                              "eindtijd":  "09:59:00"
+                          },
+                          {
+                              "dagnummer":  7,
+                              "starttijd":  "02:00:00",
+                              "eindtijd":  "09:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "VBS",
+                      "naam":  "Volledige Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Gerp",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Asn",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "88"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "88"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  " "
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  "Extra stop Hgv 500/700 om overkruis te Asn met 6100 te vermijden."
+                           }
+                       ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Asn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "500"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "28",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "500"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "35",
+                                             "spoor":  "1"
+                                         },
+                                "toelichting":  "extra stop te Hgv",
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Noord",
+                                "pplg":  "ASN"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Asn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "700"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "58",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "700"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "05",
+                                             "spoor":  "1"
+                                         },
+                                "toelichting":  "extra stop te Hgv",
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Noord",
+                                "pplg":  "ASN"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Asn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "6100"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "07/37",
+                                              "spoor":  "3"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "6100"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "23/53",
+                                             "spoor":  "3"
+                                         },
+                                "volgnummer":  3000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Noord",
+                                "pplg":  "ASN"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "500"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Gn",
+                                 "naarDienstregelpunt":  "Asn",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "700"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Gn",
+                                 "naarDienstregelpunt":  "Asn",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "6200"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Gn",
+                                 "naarDienstregelpunt":  "Asn",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "6100"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Gn",
+                                 "naarDienstregelpunt":  "Asn",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Beide sporen Groningen Europapark - Assen zijn versperd",
+    "regeling":  "68"
+}

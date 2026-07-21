@@ -1,0 +1,275 @@
+﻿{
+    "id":  "92222",
+    "maatregel":  "Htnc12",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2025-12-14T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  5,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  6,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  7,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "PBU",
+                      "naam":  "Partiële Begrenzingspuntuitval",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "begrenzingspuntUitval":  "Htn",
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "154"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "154"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  " "
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  "Bij defecte trein op spoor 2 te HtnC de VSM Htnc12 aanpassen (wissel 1893 blijft rechtsleidend vastliggen): \n\n6700 opheffen tussen Ut - Gdm\n6000 opheffen tussen Ut - Gdm\n\nIn Ut keren de 6700 en 6000 op elkaar (v.v). op spoor 20/21\n\nDe IC\u0027s blijven rijden."
+                           }
+                       ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gdm",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "6000"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "15/45",
+                                              "spoor":  "4"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "6000"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "26/56",
+                                             "spoor":  "4"
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "UT",
+                                "treindienstleider":  "Geldermalsen",
+                                "pplg":  "GDM"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gdm",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "6000"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "26/56",
+                                              "spoor":  "4"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Ht",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "+9 i.v.m. keertijd en kruisende 2900",
+                                "volgnummer":  1001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "UT",
+                                "treindienstleider":  "Geldermalsen",
+                                "pplg":  "GDM"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Htnc",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "6700"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "17/47",
+                                              "spoor":  "1",
+                                              "viaSpoor":  ""
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "6000"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "28/58",
+                                             "spoor":  "1",
+                                             "viaSpoor":  ""
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  4000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "UT",
+                                "treindienstleider":  "Geldermalsen",
+                                "pplg":  "HTN"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Htnc",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "6000"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "03/33",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "6700"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "12/42",
+                                             "spoor":  "1",
+                                             "viaSpoor":  ""
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  3000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "UT",
+                                "treindienstleider":  "Geldermalsen",
+                                "pplg":  "HTN"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2700"
+                                                             },
+                                              "activiteitSoort":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  1,
+                                "bewegingtype":  "T"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3500"
+                                                             },
+                                              "activiteitSoort":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  3,
+                                "bewegingtype":  "T"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gdm",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "6700"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "05/35",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "6700"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "31/01",
+                                             "spoor":  "1",
+                                             "viaSpoor":  ""
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "UT",
+                                "treindienstleider":  "Geldermalsen",
+                                "pplg":  "GDM"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Tl",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "6700"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "24/54",
+                                              "spoor":  "3"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Gdm",
+                                             "activiteitSoort":  "A"
+                                         },
+                                "toelichting":  "+6  i.v.m. keertijd en overkruis Tl",
+                                "volgnummer":  2001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "UT",
+                                "treindienstleider":  "Geldermalsen",
+                                "pplg":  "TL"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2900"
+                                                             },
+                                              "activiteitSoort":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  2,
+                                "bewegingtype":  "T"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "6000"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Htnc",
+                                 "naarDienstregelpunt":  "Gdm",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "6700"
+                                                },
+                                 "richting":  "v.v.",
+                                 "toelichting":  "",
+                                 "opDienstregelpunt":  "Htnc",
+                                 "naarDienstregelpunt":  "Gdm",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "1 spoor (2) te station Houten Castellum is versperd",
+    "regeling":  "Htnc"
+}

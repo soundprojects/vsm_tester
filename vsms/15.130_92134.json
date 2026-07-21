@@ -1,0 +1,318 @@
+﻿{
+    "id":  "92134",
+    "maatregel":  "15.130",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2025-12-14T00:00:00Z",
+    "tijdvak":  "Superdal",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  1,
+                              "starttijd":  "20:46:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  2,
+                              "starttijd":  "20:46:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  3,
+                              "starttijd":  "20:46:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  4,
+                              "starttijd":  "20:46:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  5,
+                              "starttijd":  "20:46:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "overloopmogelijkheden":  {
+                                  "dienstregelpunten":  [
+                                                            {
+                                                                "code":  "Sto",
+                                                                "volgnummer":  0
+                                                            }
+                                                        ]
+                              },
+    "stremming":  {
+                      "code":  "PBS",
+                      "naam":  "Partiële Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Apd",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Amf",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "wachtbuffer":  [
+                        {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Sto",
+                                                          "volgnummer":  1
+                                                      },
+                                                      {
+                                                          "code":  "Amf",
+                                                          "volgnummer":  2
+                                                      },
+                                                      {
+                                                          "code":  "Ndb",
+                                                          "volgnummer":  3
+                                                      },
+                                                      {
+                                                          "code":  "Sto",
+                                                          "volgnummer":  1
+                                                      },
+                                                      {
+                                                          "code":  "Amf",
+                                                          "volgnummer":  2
+                                                      },
+                                                      {
+                                                          "code":  "Ndb",
+                                                          "volgnummer":  3
+                                                      }
+                                                  ],
+                            "treinType":  "I"
+                        },
+                        {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Apd",
+                                                          "volgnummer":  1
+                                                      },
+                                                      {
+                                                          "code":  "Dv",
+                                                          "volgnummer":  2
+                                                      },
+                                                      {
+                                                          "code":  "Aml",
+                                                          "volgnummer":  3
+                                                      },
+                                                      {
+                                                          "code":  "Apd",
+                                                          "volgnummer":  1
+                                                      },
+                                                      {
+                                                          "code":  "Dv",
+                                                          "volgnummer":  2
+                                                      },
+                                                      {
+                                                          "code":  "Aml",
+                                                          "volgnummer":  3
+                                                      }
+                                                  ],
+                            "treinType":  "I"
+                        }
+                    ],
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "618"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "618"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  ""
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  ""
+                           }
+                       ],
+    "opstartKaders":  [
+                          {
+                              "volgorde":  1,
+                              "treinserie":  "Goederentrein"
+                          },
+                          {
+                              "volgorde":  2,
+                              "treinserie":  "Internationale reizigerstrein"
+                          },
+                          {
+                              "volgorde":  3,
+                              "treinserie":  "1700",
+                              "van":  "Amf",
+                              "naar":  "Apd"
+                          },
+                          {
+                              "volgorde":  4,
+                              "treinserie":  "1700",
+                              "van":  "Apd",
+                              "naar":  "Amf"
+                          }
+                      ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Amf",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "1700"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "50",
+                                              "spoor":  "4A"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "1700"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "10",
+                                             "spoor":  "4A"
+                                         },
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMF",
+                                "treindienstleider":  "Amf",
+                                "pplg":  "AMF"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Apd",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "1700"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "43",
+                                              "spoor":  "4",
+                                              "viaSpoor":  ""
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Es",
+                                             "treinserie":  {
+                                                                "beginnummer":  "1700"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "17",
+                                             "spoor":  "4"
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Dv",
+                                "pplg":  "APD"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Apd",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "1700"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "46",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "47",
+                                             "spoor":  "1"
+                                         },
+                                "volgnummer":  2001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Dv",
+                                "pplg":  "APD"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Amf",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "1700"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "22"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Apd",
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  1,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMF",
+                                "treindienstleider":  "Amf",
+                                "pplg":  "AMF"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Apd",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "1700"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "14"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Amf",
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  2,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Dv",
+                                "pplg":  "APD"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "140"
+                                                             },
+                                              "activiteitSoort":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  3,
+                                "bewegingtype":  "T"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "1700"
+                                                },
+                                 "bupTijd":  "52",
+                                 "opDienstregelpunt":  "Amf",
+                                 "naarDienstregelpunt":  "Apd",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "1700"
+                                                },
+                                 "bupTijd":  "44",
+                                 "opDienstregelpunt":  "Apd",
+                                 "naarDienstregelpunt":  "Amf",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Rechterspoor  Stroe - Apeldoorn is versperd",
+    "regeling":  "15"
+}

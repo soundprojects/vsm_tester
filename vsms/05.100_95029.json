@@ -1,0 +1,378 @@
+﻿{
+    "id":  "95029",
+    "maatregel":  "05.100",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2026-04-29T00:00:00Z",
+    "geldigheidTot":  "2026-08-20T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  6,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  7,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "VBS",
+                      "naam":  "Volledige Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Ass",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Asd",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "77"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "77"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  " "
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  ""
+                           }
+                       ],
+    "opstartKaders":  [
+                          {
+                              "volgorde":  5,
+                              "treinserie":  "Goederentrein"
+                          },
+                          {
+                              "volgorde":  6,
+                              "treinserie":  "2100",
+                              "van":  "Asd",
+                              "naar":  "Hlm",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  1,
+                              "treinserie":  "2200",
+                              "van":  "Asd",
+                              "naar":  "Ass",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  4,
+                              "treinserie":  "4800",
+                              "van":  "Asd",
+                              "naar":  "Ass",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  3,
+                              "treinserie":  "5400",
+                              "van":  "Asd",
+                              "naar":  "Ass",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  2,
+                              "treinserie":  "2300",
+                              "van":  "Asd",
+                              "naar":  "Ass",
+                              "richting":  "v.v."
+                          }
+                      ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Hlm",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2100"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "23/53",
+                                              "spoor":  "8",
+                                              "viaSpoor":  ""
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "2100"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "36/56",
+                                             "spoor":  "8",
+                                             "viaSpoor":  ""
+                                         },
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMR",
+                                "treindienstleider":  "Hlm",
+                                "pplg":  "HLM"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Hlm",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2200"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "54",
+                                              "spoor":  "6"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Ledn",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "v+1",
+                                "volgnummer":  1001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMR",
+                                "treindienstleider":  "Hlm",
+                                "pplg":  "HLM"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Hlm",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2300"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "24",
+                                              "spoor":  "6"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Ledn",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "v+1",
+                                "volgnummer":  1002,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMR",
+                                "treindienstleider":  "Hlm",
+                                "pplg":  "HLM"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ass",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "5400"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "14/44",
+                                              "spoor":  "8",
+                                              "viaSpoor":  ""
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "5400"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "20/50",
+                                             "spoor":  "8"
+                                         },
+                                "volgnummer":  5000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ASD",
+                                "treindienstleider":  "Sgra",
+                                "pplg":  "ASS"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ass",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "5400"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "20/50",
+                                              "spoor":  "8"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Hlm",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "v+3",
+                                "volgnummer":  5001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ASD",
+                                "treindienstleider":  "Sgra",
+                                "pplg":  "ASS"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ass",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2300"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "49",
+                                              "spoor":  "7"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "2300"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "12",
+                                             "spoor":  "7",
+                                             "viaSpoor":  ""
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  3000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ASD",
+                                "treindienstleider":  "Sgra",
+                                "pplg":  "ASS"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ass",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2200"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "19",
+                                              "spoor":  "7"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "2200"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "42",
+                                             "spoor":  "7",
+                                             "viaSpoor":  ""
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ASD",
+                                "treindienstleider":  "Sgra",
+                                "pplg":  "ASS"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ass",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "4800"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "29/59",
+                                              "spoor":  "8",
+                                              "viaSpoor":  ""
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "5400"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "34/04",
+                                             "spoor":  "8"
+                                         },
+                                "volgnummer":  4000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ASD",
+                                "treindienstleider":  "Sgra",
+                                "pplg":  "ASS"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ass",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "4800"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "34/04",
+                                              "spoor":  "8"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Hlm",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "v+3",
+                                "volgnummer":  4001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ASD",
+                                "treindienstleider":  "Sgra",
+                                "pplg":  "ASS"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "2100"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Asd",
+                                 "naarDienstregelpunt":  "Hlm",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "4800"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Asd",
+                                 "naarDienstregelpunt":  "Ass",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "5400"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Asd",
+                                 "naarDienstregelpunt":  "Ass",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "2300"
+                                                },
+                                 "richting":  "v.v.",
+                                 "toelichting":  "",
+                                 "opDienstregelpunt":  "Asd",
+                                 "naarDienstregelpunt":  "Ass",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "2200"
+                                                },
+                                 "richting":  "v.v.",
+                                 "toelichting":  "",
+                                 "opDienstregelpunt":  "Asd",
+                                 "naarDienstregelpunt":  "Ass",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Beide sporen Amsterdam Sloterdijk - Overbrakerpolder aansluiting zijn versperd",
+    "regeling":  "05"
+}

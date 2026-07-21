@@ -1,0 +1,375 @@
+﻿{
+    "id":  "94354",
+    "maatregel":  "34.400",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2026-03-24T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  1,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "20:59:00"
+                          },
+                          {
+                              "dagnummer":  2,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "20:59:00"
+                          },
+                          {
+                              "dagnummer":  3,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "20:59:00"
+                          },
+                          {
+                              "dagnummer":  4,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "20:59:00"
+                          },
+                          {
+                              "dagnummer":  5,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "20:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "VBS",
+                      "naam":  "Volledige Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Bgn",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Rsd",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "wachtbuffer":  [
+                        {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Sloe",
+                                                          "volgnummer":  1
+                                                      }
+                                                  ],
+                            "treinType":  "I"
+                        },
+                        {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Rsd",
+                                                          "volgnummer":  1
+                                                      },
+                                                      {
+                                                          "code":  "Zlw",
+                                                          "volgnummer":  2
+                                                      }
+                                                  ],
+                            "treinType":  "I"
+                        }
+                    ],
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "206"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "206"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  " Ivm Lsp rijden van de 2300 serie van Krg richting Bgn verleggen vanaf Gs +6 ivm overkruisen 6500"
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  ""
+                           }
+                       ],
+    "opstartKaders":  [
+                          {
+                              "volgorde":  1
+                          }
+                      ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Bgn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2200"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "44",
+                                              "spoor":  "1",
+                                              "viaSpoor":  "VD"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "2300"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "12",
+                                             "spoor":  "1"
+                                         },
+                                "volgnummer":  4000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RSD",
+                                "treindienstleider":  "Zeeland",
+                                "pplg":  "BGN"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Bgn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2200"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "46",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Vs",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "v+2",
+                                "volgnummer":  4001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RSD",
+                                "treindienstleider":  "Zeeland",
+                                "pplg":  "BGN"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Krg",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2200"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "25",
+                                              "spoor":  "RP",
+                                              "viaSpoor":  "2"
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  4002,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RSD",
+                                "treindienstleider":  "Zeeland",
+                                "pplg":  "KRG"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Bgn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3600"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "12",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "3600"
+                                                            },
+                                             "activiteitSoort":  "",
+                                             "bupTijd":  "18",
+                                             "spoor":  "2"
+                                         },
+                                "volgnummer":  6000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RSD",
+                                "treindienstleider":  "Zeeland",
+                                "pplg":  "BGN"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Bgn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3600"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "18",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Vs",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "v+1 ivm keertijd.",
+                                "volgnummer":  6001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RSD",
+                                "treindienstleider":  "Zeeland",
+                                "pplg":  "BGN"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Bgn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2300"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "22",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "2200"
+                                                            },
+                                             "activiteitSoort":  "",
+                                             "bupTijd":  "46",
+                                             "spoor":  "2"
+                                         },
+                                "volgnummer":  5000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RSD",
+                                "treindienstleider":  "Zeeland",
+                                "pplg":  "BGN"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gs",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2300"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "03",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Bgn",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "v+5",
+                                "volgnummer":  5001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RSD",
+                                "treindienstleider":  "Zeeland",
+                                "pplg":  "GS"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Rsd",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2200"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "30",
+                                              "spoor":  "4B"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "2200"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "01",
+                                             "spoor":  "4B"
+                                         },
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RSD",
+                                "treindienstleider":  "Rsd",
+                                "pplg":  "RSD"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Rsd",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2300"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "00",
+                                              "spoor":  "4A"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "2300"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "31",
+                                             "spoor":  "4A"
+                                         },
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RSD",
+                                "treindienstleider":  "Rsd",
+                                "pplg":  "RSD"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Rsd",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3600"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "03",
+                                              "spoor":  "3A"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "3600"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "27",
+                                             "spoor":  "3A"
+                                         },
+                                "volgnummer":  3000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RSD",
+                                "treindienstleider":  "Rsd",
+                                "pplg":  "RSD"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "2200"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Bgn",
+                                 "naarDienstregelpunt":  "Rsd",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "3600"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Bgn",
+                                 "naarDienstregelpunt":  "Rsd",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "2300"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Bgn",
+                                 "naarDienstregelpunt":  "Rsd",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Beide sporen Bergen op Zoom - Roosendaal zijn versperd",
+    "regeling":  "34"
+}

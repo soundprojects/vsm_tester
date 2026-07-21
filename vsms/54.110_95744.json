@@ -1,0 +1,306 @@
+﻿{
+    "id":  "95744",
+    "maatregel":  "54.110",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2026-06-20T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  1,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  2,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  3,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  4,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  5,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  6,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  7,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "PBS",
+                      "naam":  "Partiële Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Mtr",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Fvs",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "wachtbuffer":  [
+                        {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Mt",
+                                                          "volgnummer":  1
+                                                      },
+                                                      {
+                                                          "code":  "Std",
+                                                          "volgnummer":  2
+                                                      },
+                                                      {
+                                                          "code":  "Rm",
+                                                          "volgnummer":  3
+                                                      },
+                                                      {
+                                                          "code":  "Vl",
+                                                          "volgnummer":  4
+                                                      },
+                                                      {
+                                                          "code":  "Mt",
+                                                          "volgnummer":  1
+                                                      },
+                                                      {
+                                                          "code":  "Std",
+                                                          "volgnummer":  2
+                                                      },
+                                                      {
+                                                          "code":  "Rm",
+                                                          "volgnummer":  3
+                                                      },
+                                                      {
+                                                          "code":  "Vl",
+                                                          "volgnummer":  4
+                                                      }
+                                                  ],
+                            "treinType":  "I"
+                        }
+                    ],
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "309"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "309"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  " "
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  "18900 uit Fvs vertrekt pas als de trein uit Mt daar binnen is. "
+                           }
+                       ],
+    "opstartKaders":  [
+                          {
+                              "volgorde":  1
+                          },
+                          {
+                              "volgorde":  2
+                          },
+                          {
+                              "volgorde":  3
+                          },
+                          {
+                              "volgorde":  4,
+                              "van":  "Mt",
+                              "naar":  "Mtr",
+                              "richting":  "v.v."
+                          }
+                      ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Wijzigen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Mt",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "18900"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "17",
+                                              "spoor":  "5A",
+                                              "viaSpoor":  "SA"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Fvs",
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "20",
+                                             "spoor":  "TB"
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "MT",
+                                "treindienstleider":  "Mt\u0026Hrl",
+                                "pplg":  "MT"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Mt",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "32000"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "26/56",
+                                              "spoor":  "6",
+                                              "viaSpoor":  ""
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Krd",
+                                             "treinserie":  {
+                                                                "beginnummer":  "32000"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "41/11",
+                                             "spoor":  "",
+                                             "viaSpoor":  ""
+                                         },
+                                "toelichting":  "Spw",
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "MT",
+                                "treindienstleider":  "Mt\u0026Hrl",
+                                "pplg":  "MT"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Vk",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "32000"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "14/44",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Mt",
+                                             "activiteitSoort":  "A"
+                                         },
+                                "toelichting":  "V +3 ivm overkruis 18900 Mt",
+                                "volgnummer":  1001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "MT",
+                                "treindienstleider":  "Mt\u0026Hrl",
+                                "pplg":  "VK"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "32400"
+                                                             },
+                                              "activiteitSoort":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  2,
+                                "bewegingtype":  "T"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "18900"
+                                                             },
+                                              "activiteitSoort":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  1,
+                                "bewegingtype":  "T"
+                            }
+                        ],
+    "goederenpadverstoordgebied":  [
+                                       {
+                                           "activiteit":  [
+                                                              {
+                                                                  "dienstregelpuntCode":  "Fvs",
+                                                                  "activiteitSoort":  "V",
+                                                                  "bupTijd":  "29/59",
+                                                                  "volgnummer":  1
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Mtr",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "41/11",
+                                                                  "volgnummer":  2
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Mt",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "45/15",
+                                                                  "volgnummer":  3
+                                                              }
+                                                          ]
+                                       },
+                                       {
+                                           "activiteit":  [
+                                                              {
+                                                                  "dienstregelpuntCode":  "Std",
+                                                                  "activiteitSoort":  "V",
+                                                                  "bupTijd":  "20",
+                                                                  "volgnummer":  1
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Mt",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "46",
+                                                                  "volgnummer":  2
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Fvs",
+                                                                  "activiteitSoort":  "A",
+                                                                  "bupTijd":  "01",
+                                                                  "volgnummer":  3
+                                                              }
+                                                          ]
+                                       }
+                                   ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "32000"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Mt",
+                                 "naarDienstregelpunt":  "Mtr",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Linkerspoor Maastricht Randwijck - Visé (SB) is versperd",
+    "regeling":  "54"
+}

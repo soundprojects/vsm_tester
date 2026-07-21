@@ -1,0 +1,197 @@
+﻿{
+    "id":  "95315",
+    "maatregel":  "20.600",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2026-05-28T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  1,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "19:59:00"
+                          },
+                          {
+                              "dagnummer":  2,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "19:59:00"
+                          },
+                          {
+                              "dagnummer":  3,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "19:59:00"
+                          },
+                          {
+                              "dagnummer":  4,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "19:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "VBS",
+                      "naam":  "Volledige Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Bd",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Ndkp",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "1236"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "1236"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  "Verzoek Eurostar om 9100/9300 ri België in de Eerst Fase maximaal 20 minuten te bufferen op spoor 2 te Rtd."
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  "9200 via HSL, rijdt NIET via Bd, Gewijzigde aankomst- en vertrektijd te Ndkp dient afgestemd te worden met Traffic Control.   \n\nOmdat er van/naar België via de HSL gereden kan worden én serie 9200 de enige serie is die ook buiten de spits te Ndkp stopt, wil de vervoerder via de HSL rijden waarbij Bd niet aangedaan wordt.\n"
+                           }
+                       ],
+    "omleidingsroute":  [
+                            {
+                                "treinserie":  {
+                                                   "beginnummer":  "9200"
+                                               },
+                                "padindicator":  false,
+                                "treinType":  "R",
+                                "extraRijtijd":  0,
+                                "omleidactiviteiten":  [
+                                                           {
+                                                               "dienstregelpuntCode":  "Rtd",
+                                                               "activiteitSoort":  "V",
+                                                               "bupTijd":  "19",
+                                                               "volgnummer":  1,
+                                                               "spoor":  "7"
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Hszha",
+                                                               "activiteitSoort":  "D",
+                                                               "bupTijd":  "34",
+                                                               "volgnummer":  2,
+                                                               "spoor":  "SR"
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Hsbda",
+                                                               "activiteitSoort":  "D",
+                                                               "bupTijd":  "38",
+                                                               "volgnummer":  3,
+                                                               "spoor":  "SZ1"
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Ndkp",
+                                                               "activiteitSoort":  "A",
+                                                               "bupTijd":  "51",
+                                                               "volgnummer":  4,
+                                                               "spoor":  ""
+                                                           }
+                                                       ],
+                                "toelichting":  "Rijdt NIET via Bd, aankomst Ndkp -10"
+                            },
+                            {
+                                "treinserie":  {
+                                                   "beginnummer":  "9200"
+                                               },
+                                "padindicator":  false,
+                                "treinType":  "R",
+                                "extraRijtijd":  0,
+                                "omleidactiviteiten":  [
+                                                           {
+                                                               "dienstregelpuntCode":  "Ndkp",
+                                                               "activiteitSoort":  "V",
+                                                               "bupTijd":  "11",
+                                                               "volgnummer":  1,
+                                                               "spoor":  ""
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Hsbda",
+                                                               "activiteitSoort":  "D",
+                                                               "bupTijd":  "22",
+                                                               "volgnummer":  2,
+                                                               "spoor":  "TZ1"
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Hszha",
+                                                               "activiteitSoort":  "D",
+                                                               "bupTijd":  "26",
+                                                               "volgnummer":  3,
+                                                               "spoor":  "TR"
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Rtd",
+                                                               "activiteitSoort":  "A",
+                                                               "bupTijd":  "43",
+                                                               "volgnummer":  4,
+                                                               "spoor":  "13"
+                                                           }
+                                                       ],
+                                "toelichting":  "Vertrek Ndkp +10, rijdt NIET te Bd!!"
+                            }
+                        ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "9100"
+                                                             },
+                                              "activiteitSoort":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  1,
+                                "bewegingtype":  "T"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "9300"
+                                                             },
+                                              "activiteitSoort":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  2,
+                                "bewegingtype":  "T"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "9500"
+                                                             },
+                                              "activiteitSoort":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  3,
+                                "bewegingtype":  "T"
+                            }
+                        ],
+    "situatieOmschrijving":  "Beide sporen Breda aansluiting - HSL Breda aansluiting zijn versperd",
+    "regeling":  "20"
+}

@@ -1,0 +1,388 @@
+﻿{
+    "id":  "90215",
+    "maatregel":  "05.000",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2025-12-14T00:00:00Z",
+    "geldigheidTot":  "2026-08-20T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  6,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  7,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "overloopmogelijkheden":  {
+                                  "dienstregelpunten":  [
+                                                            {
+                                                                "code":  "Hw",
+                                                                "volgnummer":  0
+                                                            }
+                                                        ]
+                              },
+    "stremming":  {
+                      "code":  "VBS",
+                      "naam":  "Volledige Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Hlm",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Ass",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "wachtbuffer":  [
+                        {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Bv",
+                                                          "volgnummer":  1
+                                                      },
+                                                      {
+                                                          "code":  "Bvhc",
+                                                          "volgnummer":  2
+                                                      },
+                                                      {
+                                                          "code":  "Bv",
+                                                          "volgnummer":  1
+                                                      },
+                                                      {
+                                                          "code":  "Bvhc",
+                                                          "volgnummer":  2
+                                                      }
+                                                  ],
+                            "treinType":  "I"
+                        },
+                        {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Hw",
+                                                          "volgnummer":  1
+                                                      },
+                                                      {
+                                                          "code":  "Mas",
+                                                          "volgnummer":  2
+                                                      },
+                                                      {
+                                                          "code":  "Hw",
+                                                          "volgnummer":  1
+                                                      },
+                                                      {
+                                                          "code":  "Mas",
+                                                          "volgnummer":  2
+                                                      }
+                                                  ],
+                            "treinType":  "I"
+                        }
+                    ],
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "77"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "77"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  " "
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  ""
+                           }
+                       ],
+    "opstartKaders":  [
+                          {
+                              "volgorde":  1,
+                              "treinserie":  "Goederentrein"
+                          },
+                          {
+                              "volgorde":  2,
+                              "treinserie":  "Internationale reizigerstrein"
+                          },
+                          {
+                              "volgorde":  3,
+                              "treinserie":  "2100",
+                              "van":  "Asd",
+                              "naar":  "Hlm",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  4,
+                              "treinserie":  "2200",
+                              "van":  "Asd",
+                              "naar":  "Hlm",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  6,
+                              "treinserie":  "4800",
+                              "van":  "Asd",
+                              "naar":  "Hlm",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  7,
+                              "treinserie":  "5400",
+                              "van":  "Asd",
+                              "naar":  "Hlm",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  5,
+                              "treinserie":  "2300",
+                              "van":  "Asd",
+                              "naar":  "Hlm",
+                              "richting":  "v.v."
+                          }
+                      ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Hlm",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2100"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "23/53",
+                                              "spoor":  "3"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "2100"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "37/07",
+                                             "spoor":  "3"
+                                         },
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMR",
+                                "treindienstleider":  "Hlm",
+                                "pplg":  "HLM"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Hlm",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2100"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "07/37",
+                                              "spoor":  "3"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Gvc",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "V+1",
+                                "volgnummer":  1001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMR",
+                                "treindienstleider":  "Hlm",
+                                "pplg":  "HLM"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Hlm",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2300"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "36",
+                                              "spoor":  "8"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "2200"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "53",
+                                             "spoor":  "8"
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  3000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMR",
+                                "treindienstleider":  "Hlm",
+                                "pplg":  "HLM"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Hlm",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "4800"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "15/45",
+                                              "spoor":  "6A",
+                                              "viaSpoor":  "7B"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "5400"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "31/01",
+                                             "spoor":  "6A",
+                                             "viaSpoor":  "7B"
+                                         },
+                                "volgnummer":  4000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMR",
+                                "treindienstleider":  "Hlm",
+                                "pplg":  "HLM"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Hlm",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "5400"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "00/30",
+                                              "spoor":  "6B",
+                                              "viaSpoor":  ""
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "4800"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "16/46",
+                                             "spoor":  "6B",
+                                             "viaSpoor":  ""
+                                         },
+                                "volgnummer":  5000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMR",
+                                "treindienstleider":  "Hlm",
+                                "pplg":  "HLM"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Hlm",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "4800"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "16/46",
+                                              "spoor":  "6B"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Hn",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "V+1",
+                                "volgnummer":  5001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMR",
+                                "treindienstleider":  "Hlm",
+                                "pplg":  "HLM"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Hlm",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2200"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "06",
+                                              "spoor":  "8"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "2300"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "23",
+                                             "spoor":  "8"
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMR",
+                                "treindienstleider":  "Hlm",
+                                "pplg":  "HLM"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "2100"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Asd",
+                                 "naarDienstregelpunt":  "Hlm",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "4800"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Asd",
+                                 "naarDienstregelpunt":  "Hlm",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "5400"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Asd",
+                                 "naarDienstregelpunt":  "Hlm",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "2300"
+                                                },
+                                 "richting":  "v.v.",
+                                 "toelichting":  "",
+                                 "opDienstregelpunt":  "Asd",
+                                 "naarDienstregelpunt":  "Hlm",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "2200"
+                                                },
+                                 "richting":  "v.v.",
+                                 "toelichting":  "",
+                                 "opDienstregelpunt":  "Asd",
+                                 "naarDienstregelpunt":  "Hlm",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Beide sporen Haarlem - Amsterdam Sloterdijk zijn versperd",
+    "regeling":  "05"
+}

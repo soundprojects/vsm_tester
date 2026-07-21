@@ -1,0 +1,211 @@
+﻿{
+    "id":  "91965",
+    "maatregel":  "Wc12",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2025-12-14T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  1,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  2,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  3,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  4,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  5,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  6,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  7,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "PBU",
+                      "naam":  "Partiële Begrenzingspuntuitval",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "begrenzingspuntUitval":  "Wc",
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Wc",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "309"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "309"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  " "
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  ""
+                           }
+                       ],
+    "opstartKaders":  [
+                          {
+                              "volgorde":  1,
+                              "treinserie":  "Goederentrein"
+                          },
+                          {
+                              "volgorde":  2,
+                              "treinserie":  "7600",
+                              "van":  "Ah",
+                              "naar":  "Wc",
+                              "richting":  "v.v."
+                          }
+                      ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ah",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "7600"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "06/36",
+                                              "spoor":  "7"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "7600"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "55/25",
+                                             "spoor":  "3"
+                                         },
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AH",
+                                "treindienstleider":  "Ah",
+                                "pplg":  "AH"
+                            },
+                            {
+                                "actieSoort":  "Inleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ah",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "77600"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "12/42",
+                                              "spoor":  "7"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Nm",
+                                             "activiteitSoort":  "A",
+                                             "bupTijd":  "25/55",
+                                             "spoor":  "105A"
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  1001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AH",
+                                "treindienstleider":  "Ah",
+                                "pplg":  "AH"
+                            },
+                            {
+                                "actieSoort":  "Inleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Nm",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "77600"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "07/37",
+                                              "spoor":  "105A"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Ah",
+                                             "activiteitSoort":  "A",
+                                             "bupTijd":  "18/48",
+                                             "spoor":  "3"
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  1002,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AH",
+                                "treindienstleider":  "Nm",
+                                "pplg":  "NM"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3600"
+                                                             },
+                                              "activiteitSoort":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  1,
+                                "bewegingtype":  "T"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "6600"
+                                                             },
+                                              "activiteitSoort":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  2,
+                                "bewegingtype":  "T"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "7600"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Ah",
+                                 "naarDienstregelpunt":  "Wc",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "1 Spoor (2) te station Wijchen is versperd",
+    "regeling":  "Wc"
+}

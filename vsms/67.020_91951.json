@@ -1,0 +1,306 @@
+﻿{
+    "id":  "91951",
+    "maatregel":  "67.020",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2025-12-14T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  1,
+                              "starttijd":  "02:00:00",
+                              "eindtijd":  "19:59:00"
+                          },
+                          {
+                              "dagnummer":  2,
+                              "starttijd":  "02:00:00",
+                              "eindtijd":  "19:59:00"
+                          },
+                          {
+                              "dagnummer":  3,
+                              "starttijd":  "02:00:00",
+                              "eindtijd":  "19:59:00"
+                          },
+                          {
+                              "dagnummer":  4,
+                              "starttijd":  "02:00:00",
+                              "eindtijd":  "19:59:00"
+                          },
+                          {
+                              "dagnummer":  5,
+                              "starttijd":  "02:00:00",
+                              "eindtijd":  "19:59:00"
+                          },
+                          {
+                              "dagnummer":  6,
+                              "starttijd":  "02:00:00",
+                              "eindtijd":  "19:59:00"
+                          },
+                          {
+                              "dagnummer":  7,
+                              "starttijd":  "02:00:00",
+                              "eindtijd":  "19:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "PBS",
+                      "naam":  "Partiële Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Lw",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Akm",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "154"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "154"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  " "
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  "500/700 serie Asn V+1 ivm opvolging 600/800 serie te Mp\n9000 serie Akm V+1 ivm minimale keernorm\n"
+                           }
+                       ],
+    "opstartKaders":  [
+                          {
+                              "volgorde":  1,
+                              "treinserie":  "Goederentrein"
+                          },
+                          {
+                              "volgorde":  2,
+                              "treinserie":  "Internationale reizigerstrein"
+                          },
+                          {
+                              "volgorde":  4,
+                              "treinserie":  "9000",
+                              "van":  "Akm",
+                              "naar":  "Lw",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  3,
+                              "treinserie":  "33300",
+                              "van":  "Lw",
+                              "naar":  "Hr",
+                              "richting":  "v.v."
+                          }
+                      ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Akm",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "9000"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "13/43",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "9000"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "17/47",
+                                             "spoor":  "2"
+                                         },
+                                "toelichting":  "V+1",
+                                "volgnummer":  3000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Noord",
+                                "pplg":  "AKM"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "800"
+                                                             },
+                                              "activiteitSoort":  "",
+                                              "viaSpoor":  "TA"
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  2,
+                                "bewegingtype":  "T"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "600"
+                                                             },
+                                              "activiteitSoort":  "",
+                                              "viaSpoor":  "TA"
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  "",
+                                             "spoor":  ""
+                                         },
+                                "volgnummer":  1,
+                                "bewegingtype":  "T"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Lw",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "600"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "49",
+                                              "spoor":  "4"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Zl",
+                                             "activiteitSoort":  "A"
+                                         },
+                                "toelichting":  "V+3",
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "LW/Friesland",
+                                "pplg":  "LW"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Lw",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "800"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "19",
+                                              "spoor":  "5"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Zl",
+                                             "activiteitSoort":  "A"
+                                         },
+                                "toelichting":  "V+3",
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "LW/Friesland",
+                                "pplg":  "LW"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Akm",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "9000"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "17",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Zl",
+                                             "activiteitSoort":  "A"
+                                         },
+                                "toelichting":  "V+1",
+                                "volgnummer":  3001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Noord",
+                                "pplg":  "AKM"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Asn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "500"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "36",
+                                              "spoor":  "1A"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Zl",
+                                             "treinserie":  {
+                                                                "beginnummer":  "500"
+                                                            },
+                                             "activiteitSoort":  "A",
+                                             "spoor":  ""
+                                         },
+                                "toelichting":  "V +1",
+                                "volgnummer":  4000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Noord",
+                                "pplg":  "ASN"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Asn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "700"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "36",
+                                              "spoor":  "1A"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Zl",
+                                             "activiteitSoort":  "A"
+                                         },
+                                "toelichting":  "V+1",
+                                "volgnummer":  5000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Noord",
+                                "pplg":  "ASN"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "9000"
+                                                },
+                                 "richting":  "v.v.",
+                                 "toelichting":  "\n",
+                                 "opDienstregelpunt":  "Akm",
+                                 "naarDienstregelpunt":  "Lw",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "33300"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Lw",
+                                 "naarDienstregelpunt":  "Hr",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Rechterspoor Akkrum - Leeuwarden is versperd",
+    "regeling":  "67"
+}

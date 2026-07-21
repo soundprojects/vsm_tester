@@ -1,0 +1,266 @@
+﻿{
+    "id":  "90492",
+    "maatregel":  "45.330E",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2025-12-14T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  1,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  2,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  3,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  4,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "PBS",
+                      "naam":  "Partiële Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Hrt",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Br",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "wachtbuffer":  [
+                        {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Br",
+                                                          "volgnummer":  1
+                                                      },
+                                                      {
+                                                          "code":  "Vl",
+                                                          "volgnummer":  2
+                                                      },
+                                                      {
+                                                          "code":  "Br",
+                                                          "volgnummer":  1
+                                                      },
+                                                      {
+                                                          "code":  "Vl",
+                                                          "volgnummer":  2
+                                                      }
+                                                  ],
+                            "treinType":  "I"
+                        },
+                        {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Ehv",
+                                                          "volgnummer":  1
+                                                      },
+                                                      {
+                                                          "code":  "Btl",
+                                                          "volgnummer":  2
+                                                      },
+                                                      {
+                                                          "code":  "Tbge",
+                                                          "volgnummer":  3
+                                                      },
+                                                      {
+                                                          "code":  "Ehv",
+                                                          "volgnummer":  1
+                                                      },
+                                                      {
+                                                          "code":  "Btl",
+                                                          "volgnummer":  2
+                                                      },
+                                                      {
+                                                          "code":  "Tbge",
+                                                          "volgnummer":  3
+                                                      }
+                                                  ],
+                            "treinType":  "I"
+                        }
+                    ],
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "0"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "n.v.t."
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  " "
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  "Vanwege het rijdtijdverlies door LSP richting Vl is het niet mogelijk om de 3500 serie door te rijden zonder in conflict te komen met de 32200 serie bij Br/Vl."
+                           }
+                       ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "150"
+                                                             },
+                                              "activiteitSoort":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  1,
+                                "bewegingtype":  "T"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Dn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3500"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "01/31",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Vl",
+                                             "activiteitSoort":  "A"
+                                         },
+                                "toelichting":  "V-. +25. ",
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "EHV",
+                                "treindienstleider":  "Ehv",
+                                "pplg":  "DN"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gkgf",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3500"
+                                                             },
+                                              "activiteitSoort":  "D",
+                                              "bupTijd":  "12/42",
+                                              "spoor":  "224",
+                                              "viaSpoor":  "HG"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Br",
+                                             "treinserie":  {
+                                                                "beginnummer":  "3500"
+                                                            },
+                                             "activiteitSoort":  "K",
+                                             "bupTijd":  "22/52"
+                                         },
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "EHV",
+                                "treindienstleider":  "Vl",
+                                "pplg":  "GKGF"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Hrt",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "150"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "29",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Vl",
+                                             "activiteitSoort":  "A"
+                                         },
+                                "toelichting":  "V-. +29 ",
+                                "volgnummer":  3000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "EHV",
+                                "treindienstleider":  "Vl",
+                                "pplg":  "HRT"
+                            }
+                        ],
+    "goederenpadverstoordgebied":  [
+                                       {
+                                           "activiteit":  [
+                                                              {
+                                                                  "dienstregelpuntCode":  "Ehv",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "13/43",
+                                                                  "volgnummer":  1
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Hrt",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "44/14",
+                                                                  "volgnummer":  2
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Br",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "48/18",
+                                                                  "volgnummer":  3
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Vl",
+                                                                  "activiteitSoort":  "A",
+                                                                  "bupTijd":  "51/21",
+                                                                  "volgnummer":  4
+                                                              }
+                                                          ]
+                                       },
+                                       {
+                                           "activiteit":  [
+                                                              {
+                                                                  "dienstregelpuntCode":  "Vl",
+                                                                  "activiteitSoort":  "V",
+                                                                  "bupTijd":  "22/52",
+                                                                  "volgnummer":  1
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Br",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "26/56",
+                                                                  "volgnummer":  2
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Hrt",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "33/03",
+                                                                  "volgnummer":  3
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Ehv",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "02/32",
+                                                                  "volgnummer":  4
+                                                              }
+                                                          ]
+                                       }
+                                   ],
+    "situatieOmschrijving":  "Ten tijde van werkzaamheden Emmerich: Rechterspoor Gekkengraaf - Blerick is versperd",
+    "regeling":  "45"
+}

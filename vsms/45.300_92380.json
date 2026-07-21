@@ -1,0 +1,275 @@
+﻿{
+    "id":  "92380",
+    "maatregel":  "45.300",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2025-12-14T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  5,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  6,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  7,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "VBS",
+                      "naam":  "Volledige Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Hrt",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Br",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "wachtbuffer":  [
+                        {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Vl",
+                                                          "volgnummer":  1
+                                                      },
+                                                      {
+                                                          "code":  "Vl",
+                                                          "volgnummer":  1
+                                                      }
+                                                  ],
+                            "treinType":  "G"
+                        },
+                        {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Br",
+                                                          "volgnummer":  1
+                                                      },
+                                                      {
+                                                          "code":  "Vl",
+                                                          "volgnummer":  2
+                                                      },
+                                                      {
+                                                          "code":  "Br",
+                                                          "volgnummer":  1
+                                                      },
+                                                      {
+                                                          "code":  "Vl",
+                                                          "volgnummer":  2
+                                                      }
+                                                  ],
+                            "treinType":  "I"
+                        }
+                    ],
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "309"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "309"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  " "
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  ""
+                           }
+                       ],
+    "opstartKaders":  [
+                          {
+                              "volgorde":  1,
+                              "treinserie":  "Goederentrein"
+                          },
+                          {
+                              "volgorde":  2,
+                              "treinserie":  "Internationale reizigerstrein"
+                          },
+                          {
+                              "volgorde":  3,
+                              "treinserie":  "3500",
+                              "van":  "Hrt",
+                              "naar":  "Br",
+                              "richting":  "v.v."
+                          }
+                      ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Hrt",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3500"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "17",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Hrt",
+                                             "treinserie":  {
+                                                                "beginnummer":  "3500"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "43",
+                                             "spoor":  "2"
+                                         },
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "EHV",
+                                "treindienstleider":  "Vl",
+                                "pplg":  "HRT"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Hrt",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3500"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "47",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Hrt",
+                                             "treinserie":  {
+                                                                "beginnummer":  "3500"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "13",
+                                             "spoor":  "1"
+                                         },
+                                "volgnummer":  3000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "EHV",
+                                "treindienstleider":  "Vl",
+                                "pplg":  "HRT"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Dn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3500"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "36",
+                                              "spoor":  "1",
+                                              "viaSpoor":  "HD"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Hrt",
+                                             "activiteitSoort":  "A"
+                                         },
+                                "volgnummer":  3001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "EHV",
+                                "treindienstleider":  "Ehv",
+                                "pplg":  "DN"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Dn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3500"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "54",
+                                              "spoor":  "2",
+                                              "viaSpoor":  "GD"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Ddr",
+                                             "activiteitSoort":  "A"
+                                         },
+                                "volgnummer":  2001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "EHV",
+                                "treindienstleider":  "Ehv",
+                                "pplg":  "DN"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Dn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3500"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "58",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Ddr",
+                                             "activiteitSoort":  "A"
+                                         },
+                                "toelichting":  "V-. +4 i.v.m. overkruis 6500.",
+                                "volgnummer":  3002,
+                                "bewegingtype":  "T",
+                                "vlPost":  "EHV",
+                                "treindienstleider":  "Ehv",
+                                "pplg":  "DN"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Br",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3500"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "06/36",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Br",
+                                             "treinserie":  {
+                                                                "beginnummer":  "3500"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "25/55",
+                                             "spoor":  "1"
+                                         },
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "EHV",
+                                "treindienstleider":  "Vl",
+                                "pplg":  "BR"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "3500"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Hrt",
+                                 "naarDienstregelpunt":  "Br",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Beide sporen Horst=Sevenum - Blerick zijn versperd",
+    "regeling":  "45"
+}

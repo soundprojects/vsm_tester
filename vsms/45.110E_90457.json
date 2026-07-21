@@ -1,0 +1,370 @@
+﻿{
+    "id":  "90457",
+    "maatregel":  "45.110E",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2025-12-14T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  1,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  2,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  3,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  4,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "PBS",
+                      "naam":  "Partiële Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Hm",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Dn",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "154"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "154"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  " "
+                           }
+                       ],
+    "opstartKaders":  [
+                          {
+                              "volgorde":  1,
+                              "treinserie":  "Goederentrein"
+                          },
+                          {
+                              "volgorde":  2,
+                              "treinserie":  "Internationale reizigerstrein"
+                          },
+                          {
+                              "volgorde":  3,
+                              "treinserie":  "3500",
+                              "van":  "Hm",
+                              "naar":  "Hrt",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  4,
+                              "treinserie":  "6500",
+                              "van":  "Ehv",
+                              "naar":  "Dn",
+                              "richting":  "v.v."
+                          }
+                      ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "150"
+                                                             },
+                                              "activiteitSoort":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  1,
+                                "bewegingtype":  "T"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ehv",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "6500"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "25/55",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "6500"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "35/05",
+                                             "spoor":  "2"
+                                         },
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "EHV",
+                                "treindienstleider":  "Ehv",
+                                "pplg":  "EHV"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Hm",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3500"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "28/58",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "3500"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "36/06",
+                                             "spoor":  "1"
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "EHV",
+                                "treindienstleider":  "Ehv",
+                                "pplg":  "HM"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Hm",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3500"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "06/36",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Ehv",
+                                             "activiteitSoort":  "A",
+                                             "bupTijd":  "",
+                                             "spoor":  ""
+                                         },
+                                "toelichting":  "+4 i.v.m. keertijd",
+                                "volgnummer":  2001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "EHV",
+                                "treindienstleider":  "Ehv",
+                                "pplg":  "HM"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Hrt",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3500"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "13",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "3500"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "47",
+                                             "spoor":  "1"
+                                         },
+                                "volgnummer":  3000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "EHV",
+                                "treindienstleider":  "Vl",
+                                "pplg":  "HRT"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Hrt",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3500"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "47",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "3500"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "17",
+                                             "spoor":  "1",
+                                             "viaSpoor":  "HG"
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  4000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "EHV",
+                                "treindienstleider":  "Vl",
+                                "pplg":  "HRT"
+                            }
+                        ],
+    "goederenpadverstoordgebied":  [
+                                       {
+                                           "activiteit":  [
+                                                              {
+                                                                  "dienstregelpuntCode":  "Ehv",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "13",
+                                                                  "volgnummer":  1
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Hm",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "24",
+                                                                  "volgnummer":  2
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Dn",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "33",
+                                                                  "volgnummer":  3
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Vl",
+                                                                  "activiteitSoort":  "A",
+                                                                  "bupTijd":  "51",
+                                                                  "volgnummer":  4
+                                                              }
+                                                          ]
+                                       },
+                                       {
+                                           "activiteit":  [
+                                                              {
+                                                                  "dienstregelpuntCode":  "Ehv",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "43",
+                                                                  "volgnummer":  1
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Hm",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "54",
+                                                                  "volgnummer":  2
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Dn",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "03",
+                                                                  "volgnummer":  3
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Vl",
+                                                                  "activiteitSoort":  "A",
+                                                                  "bupTijd":  "21",
+                                                                  "volgnummer":  4
+                                                              }
+                                                          ]
+                                       },
+                                       {
+                                           "activiteit":  [
+                                                              {
+                                                                  "dienstregelpuntCode":  "Vl",
+                                                                  "activiteitSoort":  "V",
+                                                                  "bupTijd":  "22",
+                                                                  "volgnummer":  1
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Dn",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "45",
+                                                                  "volgnummer":  2
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Hm",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "50",
+                                                                  "volgnummer":  3
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Ehv",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "01",
+                                                                  "volgnummer":  4
+                                                              }
+                                                          ]
+                                       },
+                                       {
+                                           "activiteit":  [
+                                                              {
+                                                                  "dienstregelpuntCode":  "Vl",
+                                                                  "activiteitSoort":  "V",
+                                                                  "bupTijd":  "52",
+                                                                  "volgnummer":  1
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Dn",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "15",
+                                                                  "volgnummer":  2
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Hm",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "20",
+                                                                  "volgnummer":  3
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Ehv",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "31",
+                                                                  "volgnummer":  4
+                                                              }
+                                                          ]
+                                       }
+                                   ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "3500"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Hm",
+                                 "naarDienstregelpunt":  "Hrt",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "6500"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Ehv",
+                                 "naarDienstregelpunt":  "Dn",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Ten tijde van werkzaamheden Emmerich: Rechterspoor Helmond - Deurne is versperd",
+    "regeling":  "45"
+}

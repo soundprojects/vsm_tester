@@ -1,0 +1,358 @@
+﻿{
+    "id":  "89000",
+    "maatregel":  "34.220",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2025-12-14T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  1,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "20:59:00"
+                          },
+                          {
+                              "dagnummer":  2,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "20:59:00"
+                          },
+                          {
+                              "dagnummer":  3,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "20:59:00"
+                          },
+                          {
+                              "dagnummer":  4,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "20:59:00"
+                          },
+                          {
+                              "dagnummer":  5,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "20:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "PBS",
+                      "naam":  "Partiële Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Gs",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Krg",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "wachtbuffer":  [
+                        {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Sloe",
+                                                          "volgnummer":  1
+                                                      }
+                                                  ],
+                            "treinType":  "I"
+                        },
+                        {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Rsd",
+                                                          "volgnummer":  1
+                                                      },
+                                                      {
+                                                          "code":  "Zlw",
+                                                          "volgnummer":  2
+                                                      }
+                                                  ],
+                            "treinType":  "I"
+                        }
+                    ],
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "309"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "309"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  " "
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  ""
+                           }
+                       ],
+    "opstartKaders":  [
+                          {
+                              "volgorde":  1,
+                              "treinserie":  "Opstart volgens dienstregeling"
+                          }
+                      ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gs",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2200"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "13",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "2200"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "19"
+                                         },
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RSD",
+                                "treindienstleider":  "Zeeland",
+                                "pplg":  "GS"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gs",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2200"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "19",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Vs",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "v+2",
+                                "volgnummer":  1001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RSD",
+                                "treindienstleider":  "Zeeland",
+                                "pplg":  "GS"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gs",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3600"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "41",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "48"
+                                         },
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RSD",
+                                "treindienstleider":  "Zeeland",
+                                "pplg":  "GS"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Krg",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2200"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "05",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "2200"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "23",
+                                             "spoor":  "2"
+                                         },
+                                "volgnummer":  3000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RSD",
+                                "treindienstleider":  "Zeeland",
+                                "pplg":  "KRG"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Rsd",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2300"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "04",
+                                              "spoor":  "4A"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Vs",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "v+2",
+                                "volgnummer":  3001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RSD",
+                                "treindienstleider":  "Rsd",
+                                "pplg":  "RSD"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Rsd",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3600"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "39",
+                                              "spoor":  "3A"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Krg",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "v+2",
+                                "volgnummer":  3002,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RSD",
+                                "treindienstleider":  "Rsd",
+                                "pplg":  "RSD"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Krg",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3600"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "37",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "3600"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "52"
+                                         },
+                                "volgnummer":  4000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RSD",
+                                "treindienstleider":  "Zeeland",
+                                "pplg":  "KRG"
+                            }
+                        ],
+    "goederenpadverstoordgebied":  [
+                                       {
+                                           "activiteit":  [
+                                                              {
+                                                                  "dienstregelpuntCode":  "Rsd",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "13",
+                                                                  "volgnummer":  1
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Bgn",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "25",
+                                                                  "volgnummer":  2
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Krg",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "43",
+                                                                  "volgnummer":  3
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Gs",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "51",
+                                                                  "volgnummer":  4
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Sloe",
+                                                                  "activiteitSoort":  "A",
+                                                                  "bupTijd":  "13",
+                                                                  "volgnummer":  5
+                                                              }
+                                                          ]
+                                       },
+                                       {
+                                           "activiteit":  [
+                                                              {
+                                                                  "dienstregelpuntCode":  "Sloe",
+                                                                  "activiteitSoort":  "V",
+                                                                  "bupTijd":  "36/45",
+                                                                  "volgnummer":  1
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Gs",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "59/08",
+                                                                  "volgnummer":  2
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Krg",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "07/15",
+                                                                  "volgnummer":  3
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Bgn",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "26/33",
+                                                                  "volgnummer":  4
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Rsd",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "40/44",
+                                                                  "volgnummer":  5
+                                                              }
+                                                          ]
+                                       }
+                                   ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "2200"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Rsd",
+                                 "naarDienstregelpunt":  "Vs",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "2300"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Rsd",
+                                 "naarDienstregelpunt":  "Vs",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Rechterspoor Kruiningen=Yerseke - Goes is versperd",
+    "regeling":  "34"
+}

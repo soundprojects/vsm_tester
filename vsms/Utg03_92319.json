@@ -1,0 +1,531 @@
+﻿{
+    "id":  "92319",
+    "maatregel":  "Utg03",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2025-12-14T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  5,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  6,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  7,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "PBU",
+                      "naam":  "Partiële Begrenzingspuntuitval",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "begrenzingspuntUitval":  "Utg",
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "51"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "51"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  " "
+                           }
+                       ],
+    "opstartKaders":  [
+                          {
+                              "volgorde":  1,
+                              "treinserie":  "Goederentrein"
+                          },
+                          {
+                              "volgorde":  2,
+                              "treinserie":  "Internationale reizigerstrein"
+                          },
+                          {
+                              "volgorde":  4,
+                              "treinserie":  "4000",
+                              "van":  "Wm",
+                              "naar":  "Utg",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  3,
+                              "treinserie":  "3000",
+                              "van":  "Amr",
+                              "naar":  "Zd",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  6,
+                              "treinserie":  "4800",
+                              "van":  "Bv",
+                              "naar":  "Utg",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  7,
+                              "treinserie":  "7300",
+                              "van":  "Utg",
+                              "naar":  "Asd",
+                              "richting":  "v.v.",
+                              "redeneerlijn":  "Za en Zo"
+                          },
+                          {
+                              "volgorde":  8,
+                              "treinserie":  "7400",
+                              "van":  "Utg",
+                              "naar":  "Asd",
+                              "richting":  "v.v.",
+                              "redeneerlijn":  "Vrijdags"
+                          },
+                          {
+                              "volgorde":  5,
+                              "treinserie":  "2700",
+                              "van":  "Amr",
+                              "naar":  "Zd",
+                              "richting":  "v.v."
+                          }
+                      ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Amr",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3000"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "10/40",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "3000"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "19/49",
+                                             "spoor":  "2"
+                                         },
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMR",
+                                "treindienstleider":  "Amr",
+                                "pplg":  "AMR"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Bv",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "4800"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "02/32",
+                                              "spoor":  "3"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "4800"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "28/58",
+                                             "spoor":  "3"
+                                         },
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMR",
+                                "treindienstleider":  "Bv",
+                                "pplg":  "BV"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Utg",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "4800"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "19/49",
+                                              "spoor":  "1A"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "4800"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "41/11",
+                                             "spoor":  "1A",
+                                             "viaSpoor":  ""
+                                         },
+                                "volgnummer":  3000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMR",
+                                "treindienstleider":  "Utg",
+                                "pplg":  "UTG"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Wm",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "4000"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "05/35",
+                                              "spoor":  "2",
+                                              "viaSpoor":  ""
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "4000"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "26/56",
+                                             "spoor":  "2"
+                                         },
+                                "volgnummer":  4000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMR",
+                                "treindienstleider":  "Utg",
+                                "pplg":  "WM"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Wm",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "7300"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "21/51",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "7300"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "41/11",
+                                             "spoor":  "1"
+                                         },
+                                "toelichting":  "Zaterdag \u0026 Zondag",
+                                "volgnummer":  5000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMR",
+                                "treindienstleider":  "Utg",
+                                "pplg":  "WM"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Zd",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2700"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "06/36",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "2700"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "25/55",
+                                             "spoor":  "2"
+                                         },
+                                "volgnummer":  7000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMR",
+                                "treindienstleider":  "Zaanlijn",
+                                "pplg":  "ZD"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ass",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "7400"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "05/35",
+                                              "spoor":  "4"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Utg",
+                                             "activiteitSoort":  "A"
+                                         },
+                                "toelichting":  "+2 ivm spooropvolging te Zd, Vrijdag",
+                                "volgnummer":  7001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ASD",
+                                "treindienstleider":  "Sgra",
+                                "pplg":  "ASS"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Zd",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "7400"
+                                                             },
+                                              "activiteitSoort":  "K",
+                                              "bupTijd":  "12/42",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "Vrijdag",
+                                "volgnummer":  7002,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMR",
+                                "treindienstleider":  "Zaanlijn",
+                                "pplg":  "ZD"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Zd",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "4000"
+                                                             },
+                                              "activiteitSoort":  "K",
+                                              "bupTijd":  "27/57",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  7003,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMR",
+                                "treindienstleider":  "Zaanlijn",
+                                "pplg":  "ZD"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Zd",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3000"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "24/54",
+                                              "spoor":  "4",
+                                              "viaSpoor":  "TK"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "3000"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "38/08",
+                                             "spoor":  "4",
+                                             "viaSpoor":  ""
+                                         },
+                                "volgnummer":  8000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMR",
+                                "treindienstleider":  "Zaanlijn",
+                                "pplg":  "ZD"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ass",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3000"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "17/47",
+                                              "spoor":  "3",
+                                              "viaSpoor":  ""
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Zd",
+                                             "activiteitSoort":  "A",
+                                             "bupTijd":  "24/54",
+                                             "spoor":  "4",
+                                             "viaSpoor":  "TK"
+                                         },
+                                "toelichting":  "+2 ivm overkruis serie 7400 te Zd",
+                                "volgnummer":  8001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ASD",
+                                "treindienstleider":  "Sgra",
+                                "pplg":  "ASS"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ass",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "4000"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "20/50",
+                                              "spoor":  "4"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Utg",
+                                             "activiteitSoort":  "A"
+                                         },
+                                "toelichting":  "+2 blokvrij achter de serie 3000",
+                                "volgnummer":  8002,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ASD",
+                                "treindienstleider":  "Sgra",
+                                "pplg":  "ASS"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Wm",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "7400"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "21/51",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "7400"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "41/11",
+                                             "spoor":  "1"
+                                         },
+                                "toelichting":  "Vrijdag",
+                                "volgnummer":  6000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMR",
+                                "treindienstleider":  "Utg",
+                                "pplg":  "WM"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ass",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "7300"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "05/35",
+                                              "spoor":  "4"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Utg",
+                                             "activiteitSoort":  "A"
+                                         },
+                                "toelichting":  "+2 ivm spooropvolging te Zd, Zaterdag \u0026 Zondag",
+                                "volgnummer":  7004,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ASD",
+                                "treindienstleider":  "Sgra",
+                                "pplg":  "ASS"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Zd",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "7300"
+                                                             },
+                                              "activiteitSoort":  "K",
+                                              "bupTijd":  "12/42",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "Zaterdag \u0026 Zondag",
+                                "volgnummer":  7005,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMR",
+                                "treindienstleider":  "Zaanlijn",
+                                "pplg":  "ZD"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "3000"
+                                                },
+                                 "richting":  "v.v.",
+                                 "toelichting":  "",
+                                 "opDienstregelpunt":  "Amr",
+                                 "naarDienstregelpunt":  "Zd",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "4000"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Wm",
+                                 "naarDienstregelpunt":  "Utg",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "7300"
+                                                },
+                                 "richting":  "v.v.",
+                                 "toelichting":  "Za en Zo",
+                                 "opDienstregelpunt":  "Asd",
+                                 "naarDienstregelpunt":  "Utg",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "4800"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Bv",
+                                 "naarDienstregelpunt":  "Utg",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "2700"
+                                                },
+                                 "richting":  "v.v.",
+                                 "toelichting":  "",
+                                 "opDienstregelpunt":  "Zd",
+                                 "naarDienstregelpunt":  "Amr",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "7400"
+                                                },
+                                 "richting":  "v.v.",
+                                 "toelichting":  "Vrijdags",
+                                 "opDienstregelpunt":  "Asd",
+                                 "naarDienstregelpunt":  "Utg",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Station Uitgeest zuidzijde is versperd",
+    "regeling":  "Utg"
+}

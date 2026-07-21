@@ -1,0 +1,432 @@
+﻿{
+    "id":  "94732",
+    "maatregel":  "Hgv01",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2026-04-24T00:00:00Z",
+    "tijdvak":  "Dal",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  1,
+                              "starttijd":  "20:00:00",
+                              "eindtijd":  "01:59:00"
+                          },
+                          {
+                              "dagnummer":  2,
+                              "starttijd":  "20:00:00",
+                              "eindtijd":  "01:59:00"
+                          },
+                          {
+                              "dagnummer":  3,
+                              "starttijd":  "20:00:00",
+                              "eindtijd":  "01:59:00"
+                          },
+                          {
+                              "dagnummer":  4,
+                              "starttijd":  "20:00:00",
+                              "eindtijd":  "01:59:00"
+                          },
+                          {
+                              "dagnummer":  5,
+                              "starttijd":  "20:00:00",
+                              "eindtijd":  "01:59:00"
+                          },
+                          {
+                              "dagnummer":  6,
+                              "starttijd":  "20:00:00",
+                              "eindtijd":  "01:59:00"
+                          },
+                          {
+                              "dagnummer":  7,
+                              "starttijd":  "20:00:00",
+                              "eindtijd":  "01:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "VBU",
+                      "naam":  "Volledige Begrenzingspuntuitval",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "begrenzingspuntUitval":  "Hgv",
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Hgv",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "123"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "123"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  " "
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  "Zl korte kering 700 - 500 niet mogelijk i.v.m. minimale keertijd 8 min. (A :13, V :20)\n6100 Asn V +2 i.v.m. overkruis Bl 6100\n\n"
+                           }
+                       ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Asn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "500"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "35",
+                                              "spoor":  "3",
+                                              "viaSpoor":  ""
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "700"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "55",
+                                             "spoor":  "3"
+                                         },
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Noord",
+                                "pplg":  "ASN"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Asn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "6100"
+                                                             },
+                                              "activiteitSoort":  "K",
+                                              "bupTijd":  "07",
+                                              "spoor":  "1A/B"
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  1001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Noord",
+                                "pplg":  "ASN"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Asn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "700"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "05",
+                                              "spoor":  "3",
+                                              "viaSpoor":  ""
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "500"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "25",
+                                             "spoor":  "3"
+                                         },
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Noord",
+                                "pplg":  "ASN"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Asn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "6100"
+                                                             },
+                                              "activiteitSoort":  "K",
+                                              "bupTijd":  "37",
+                                              "spoor":  "1A/B"
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  2001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Noord",
+                                "pplg":  "ASN"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Bl",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "6100"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "03",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "6100"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "28",
+                                             "spoor":  "1"
+                                         },
+                                "toelichting":  "LSP Bl-Asn",
+                                "volgnummer":  3000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Noord",
+                                "pplg":  "BL"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Bl",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "6100"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "33",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "6100"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "58",
+                                             "spoor":  "2"
+                                         },
+                                "toelichting":  "LSP Asn-Bl",
+                                "volgnummer":  4000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Noord",
+                                "pplg":  "BL"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Mp",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "6100"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "08/38",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "6100"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "21/51",
+                                             "spoor":  "2"
+                                         },
+                                "volgnummer":  5000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Noord",
+                                "pplg":  "MP"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Mp",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "9000"
+                                                             },
+                                              "activiteitSoort":  "K",
+                                              "bupTijd":  "18/48",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Zl",
+                                             "treinserie":  {
+                                                                "beginnummer":  "9000"
+                                                            },
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  5001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Noord",
+                                "pplg":  "MP"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Zl",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "500"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "41",
+                                              "spoor":  "5"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "500"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "19",
+                                             "spoor":  "5"
+                                         },
+                                "volgnummer":  7000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Zl",
+                                "pplg":  "ZL"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Zl",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "600"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "41",
+                                              "spoor":  "3"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Gvc",
+                                             "activiteitSoort":  "",
+                                             "bupTijd":  "49",
+                                             "spoor":  "3"
+                                         },
+                                "volgnummer":  7001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Zl",
+                                "pplg":  "ZL"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Zl",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "9000"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "02",
+                                              "spoor":  "6"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "9000"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "07",
+                                             "spoor":  "6"
+                                         },
+                                "volgnummer":  7002,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Zl",
+                                "pplg":  "ZL"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Zl",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "700"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "14",
+                                              "spoor":  "6"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "700"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "46",
+                                             "spoor":  "6"
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  8000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Zl",
+                                "pplg":  "ZL"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Zl",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "9000"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "23",
+                                              "spoor":  "7"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "9000"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "27",
+                                             "spoor":  "7"
+                                         },
+                                "volgnummer":  8001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Zl",
+                                "pplg":  "ZL"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "6100"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Bl",
+                                 "naarDienstregelpunt":  "Mp",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "500"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Asn",
+                                 "naarDienstregelpunt":  "Zl",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "700"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Asn",
+                                 "naarDienstregelpunt":  "Zl",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Station Hoogeveen is versperd",
+    "regeling":  "Hgv"
+}

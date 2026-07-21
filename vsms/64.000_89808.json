@@ -1,0 +1,152 @@
+﻿{
+    "id":  "89808",
+    "maatregel":  "64.000",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2025-12-14T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  7,
+                              "starttijd":  "02:00:00",
+                              "eindtijd":  "01:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "VBS",
+                      "naam":  "Volledige Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Lw",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Hdg",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "309"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "309"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  "  \n "
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  "37300en 37400 keren op elkaar in Hdg."
+                           }
+                       ],
+    "opstartKaders":  [
+                          {
+                              "volgorde":  1,
+                              "treinserie":  "Goederentrein"
+                          },
+                          {
+                              "volgorde":  2,
+                              "treinserie":  "Internationale reizigerstrein"
+                          },
+                          {
+                              "volgorde":  3,
+                              "treinserie":  "37300",
+                              "van":  "Lw",
+                              "naar":  "Hdg",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  4,
+                              "treinserie":  "37400",
+                              "van":  "Lw",
+                              "naar":  "Hdg",
+                              "richting":  "v.v."
+                          }
+                      ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Hdg",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "37300"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "34",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "37400"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "59",
+                                             "spoor":  "2"
+                                         },
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Lauwers/Integro",
+                                "pplg":  "HDG"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Hdg",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "37400"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "59",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "37300"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "23",
+                                             "spoor":  "1"
+                                         },
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Lauwers/Integro",
+                                "pplg":  "HDG"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "37400"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Lw",
+                                 "naarDienstregelpunt":  "Hdg",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "37300"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Lw",
+                                 "naarDienstregelpunt":  "Hdg",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Het spoor Leeuwarden - Hurdegaryp is versperd",
+    "regeling":  "64"
+}

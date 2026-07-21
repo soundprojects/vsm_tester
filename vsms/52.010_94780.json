@@ -1,0 +1,269 @@
+﻿{
+    "id":  "94780",
+    "maatregel":  "52.010",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2026-06-14T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  1,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  2,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  3,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  4,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  5,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  6,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  7,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "PBS",
+                      "naam":  "Partiële Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Mt",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Vk",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "206"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "206"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  " "
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  "Verleggingen van 18900 om overkruis op Vk op te lossen. "
+                           }
+                       ],
+    "opstartKaders":  [
+                          {
+                              "volgorde":  1,
+                              "treinserie":  "Opstart volgens dienstregeling"
+                          },
+                          {
+                              "volgorde":  2,
+                              "treinserie":  "Goederentrein"
+                          },
+                          {
+                              "volgorde":  3,
+                              "treinserie":  "Internationale reizigerstrein"
+                          },
+                          {
+                              "volgorde":  4,
+                              "treinserie":  "18900",
+                              "van":  "Mt",
+                              "naar":  "Vk",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  5,
+                              "treinserie":  "32000",
+                              "van":  "Vk",
+                              "naar":  "Mtr"
+                          },
+                          {
+                              "volgorde":  6,
+                              "treinserie":  "32000",
+                              "van":  "Mtr",
+                              "naar":  "Vk"
+                          }
+                      ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Vk",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "32000"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "10",
+                                              "spoor":  "3"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Krd",
+                                             "treinserie":  {
+                                                                "beginnummer":  "32000"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "54",
+                                             "spoor":  "3"
+                                         },
+                                "volgnummer":  3000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "MT",
+                                "treindienstleider":  "Mt\u0026Hrl",
+                                "pplg":  "VK"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Mt",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "18900"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "45",
+                                              "spoor":  "5B"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "18900"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "16",
+                                             "spoor":  "5B"
+                                         },
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "MT",
+                                "treindienstleider":  "Mt\u0026Hrl",
+                                "pplg":  "MT"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Vk",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "18900"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "00/30",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "18900"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "03/33",
+                                             "spoor":  "2"
+                                         },
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "MT",
+                                "treindienstleider":  "Mt\u0026Hrl",
+                                "pplg":  "VK"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Mtr",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "32000"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "05",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Krd",
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  1,
+                                "bewegingtype":  "T",
+                                "vlPost":  "MT",
+                                "treindienstleider":  "Mt\u0026Hrl",
+                                "pplg":  "MTR"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Vk",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "32000"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "41",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Mtr",
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  2,
+                                "bewegingtype":  "T",
+                                "vlPost":  "MT",
+                                "treindienstleider":  "Mt\u0026Hrl",
+                                "pplg":  "VK"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "32000"
+                                                },
+                                 "bupTijd":  "06",
+                                 "opDienstregelpunt":  "Vk",
+                                 "naarDienstregelpunt":  "Mtr",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "32000"
+                                                },
+                                 "bupTijd":  "36",
+                                 "opDienstregelpunt":  "Mtr",
+                                 "naarDienstregelpunt":  "Vk",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "18900"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Mt",
+                                 "naarDienstregelpunt":  "Vk",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Rechterspoor Maastricht - Valkenburg is versperd",
+    "regeling":  "52"
+}

@@ -1,0 +1,166 @@
+﻿{
+    "id":  "89802",
+    "maatregel":  "64.120",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2025-12-14T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  7,
+                              "starttijd":  "02:00:00",
+                              "eindtijd":  "01:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "PBS",
+                      "naam":  "Partiële Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Bp",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Hdg",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "618"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "618"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  "  \n "
+                           }
+                       ],
+    "opstartKaders":  [
+                          {
+                              "volgorde":  1,
+                              "treinserie":  "Goederentrein"
+                          },
+                          {
+                              "volgorde":  2,
+                              "treinserie":  "Internationale reizigerstrein"
+                          },
+                          {
+                              "volgorde":  3,
+                              "treinserie":  "37300",
+                              "van":  "Lw",
+                              "naar":  "Bp",
+                              "richting":  "v.v."
+                          }
+                      ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "37400"
+                                                             },
+                                              "activiteitSoort":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  1,
+                                "bewegingtype":  "T"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Bp",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "37300"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "22",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Gn",
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "35",
+                                             "spoor":  "2"
+                                         },
+                                "toelichting":  "LSP Bp-Gka",
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Lauwers/Integro",
+                                "pplg":  "BP"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Bp",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "37400"
+                                                             },
+                                              "activiteitSoort":  "K",
+                                              "bupTijd":  "45",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Lw",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "LSP Gka-Fwd",
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "Lauwers/Integro",
+                                "pplg":  "BP"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Lw",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "37400"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "10",
+                                              "spoor":  "6B"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Gn",
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "50",
+                                             "spoor":  "6B"
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  3000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "LW/Friesland",
+                                "pplg":  "LW"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "37300"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Lw",
+                                 "naarDienstregelpunt":  "Bp",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Rechterspoor Buitenpost - Feanwâlden is versperd",
+    "regeling":  "64"
+}

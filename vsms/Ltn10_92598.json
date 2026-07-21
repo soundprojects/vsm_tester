@@ -1,0 +1,146 @@
+﻿{
+    "id":  "92598",
+    "maatregel":  "Ltn10",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2025-12-14T00:00:00Z",
+    "tijdvak":  "Superdal",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  1,
+                              "starttijd":  "21:46:00",
+                              "eindtijd":  "02:00:00"
+                          },
+                          {
+                              "dagnummer":  2,
+                              "starttijd":  "21:46:00",
+                              "eindtijd":  "02:00:00"
+                          },
+                          {
+                              "dagnummer":  3,
+                              "starttijd":  "21:46:00",
+                              "eindtijd":  "02:00:00"
+                          },
+                          {
+                              "dagnummer":  4,
+                              "starttijd":  "21:46:00",
+                              "eindtijd":  "02:00:00"
+                          },
+                          {
+                              "dagnummer":  5,
+                              "starttijd":  "21:46:00",
+                              "eindtijd":  "02:00:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "PBU",
+                      "naam":  "Partiële Begrenzingspuntuitval",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "begrenzingspuntUitval":  "Ltn",
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "618"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "618"
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  "Op verzoek CXX 31300 1x per uur opheffen om kruising te Ltn te vermijden. Vanwege lange kering op Amf zijn enige spoorwijzigingen noodzakelijk in de spits. "
+                           }
+                       ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Amf",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "31300"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "00",
+                                              "spoor":  "4B"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "31300"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "39",
+                                             "spoor":  "4B"
+                                         },
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMF",
+                                "treindienstleider":  "Amf",
+                                "pplg":  "AMF"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Amf",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "31300"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "40"
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  1,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMF",
+                                "treindienstleider":  "Amf",
+                                "pplg":  "AMF"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ed",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "31300"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "23"
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  2,
+                                "bewegingtype":  "T",
+                                "vlPost":  "UT",
+                                "treindienstleider":  "Ede",
+                                "pplg":  "ED"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "31300"
+                                                },
+                                 "bupTijd":  "10",
+                                 "opDienstregelpunt":  "Amf",
+                                 "naarDienstregelpunt":  "Ed",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "31300"
+                                                },
+                                 "bupTijd":  "53",
+                                 "opDienstregelpunt":  "Ed",
+                                 "naarDienstregelpunt":  "Amf",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Gladde sporen te station Lunteren",
+    "regeling":  "Ltn"
+}

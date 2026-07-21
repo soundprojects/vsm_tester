@@ -1,0 +1,434 @@
+﻿{
+    "id":  "94791",
+    "maatregel":  "50.020",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2026-06-14T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  5,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  6,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  7,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "PBS",
+                      "naam":  "Partiële Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Mt",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Std",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "wachtbuffer":  [
+                        {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Std",
+                                                          "volgnummer":  1
+                                                      },
+                                                      {
+                                                          "code":  "Rm",
+                                                          "volgnummer":  2
+                                                      },
+                                                      {
+                                                          "code":  "Vl",
+                                                          "volgnummer":  3
+                                                      },
+                                                      {
+                                                          "code":  "Std",
+                                                          "volgnummer":  1
+                                                      },
+                                                      {
+                                                          "code":  "Rm",
+                                                          "volgnummer":  2
+                                                      },
+                                                      {
+                                                          "code":  "Vl",
+                                                          "volgnummer":  3
+                                                      }
+                                                  ],
+                            "treinType":  "I"
+                        },
+                        {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Mt",
+                                                          "volgnummer":  1
+                                                      },
+                                                      {
+                                                          "code":  "Mt",
+                                                          "volgnummer":  1
+                                                      }
+                                                  ],
+                            "treinType":  "I"
+                        }
+                    ],
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "309"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "309"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  " "
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  ""
+                           }
+                       ],
+    "opstartKaders":  [
+                          {
+                              "volgorde":  1,
+                              "treinserie":  "Goederentrein"
+                          },
+                          {
+                              "volgorde":  2,
+                              "treinserie":  "Internationale reizigerstrein"
+                          },
+                          {
+                              "volgorde":  3,
+                              "treinserie":  "2700",
+                              "van":  "Std",
+                              "naar":  "Mt"
+                          },
+                          {
+                              "volgorde":  4,
+                              "treinserie":  "2700",
+                              "van":  "Mt",
+                              "naar":  "Std"
+                          },
+                          {
+                              "volgorde":  5,
+                              "treinserie":  "32400",
+                              "van":  "Std",
+                              "naar":  "Mt"
+                          },
+                          {
+                              "volgorde":  6,
+                              "treinserie":  "32400",
+                              "van":  "Mt",
+                              "naar":  "Std"
+                          }
+                      ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Std",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2700"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "16",
+                                              "spoor":  "1B"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Rm",
+                                             "treinserie":  {
+                                                                "beginnummer":  "2700"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "46",
+                                             "spoor":  "1B"
+                                         },
+                                "toelichting":  "geldt ook voor 2900",
+                                "volgnummer":  3000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "MT",
+                                "treindienstleider":  "Std",
+                                "pplg":  "STD"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Std",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "32400"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "52",
+                                              "spoor":  "3A"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Rm",
+                                             "treinserie":  {
+                                                                "beginnummer":  "32400"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "08",
+                                             "spoor":  "3A"
+                                         },
+                                "volgnummer":  4000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "MT",
+                                "treindienstleider":  "Std",
+                                "pplg":  "STD"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Mt",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "32400"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "38",
+                                              "spoor":  "4B",
+                                              "viaSpoor":  ""
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "32400"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "22",
+                                             "spoor":  "4A"
+                                         },
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "MT",
+                                "treindienstleider":  "Mt\u0026Hrl",
+                                "pplg":  "MT"
+                            },
+                            {
+                                "actieSoort":  "Rangeren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Mt",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "932400"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "41",
+                                              "spoor":  "4B",
+                                              "viaSpoor":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  "A",
+                                             "bupTijd":  "43",
+                                             "spoor":  "82"
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  1001,
+                                "bewegingtype":  "R",
+                                "vlPost":  "MT",
+                                "treindienstleider":  "Mt\u0026Hrl",
+                                "pplg":  "MT"
+                            },
+                            {
+                                "actieSoort":  "Rangeren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Mt",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "932400"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "17",
+                                              "spoor":  "82",
+                                              "viaSpoor":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  "A",
+                                             "bupTijd":  "19",
+                                             "spoor":  "4A"
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  1002,
+                                "bewegingtype":  "R",
+                                "vlPost":  "MT",
+                                "treindienstleider":  "Mt\u0026Hrl",
+                                "pplg":  "MT"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Mt",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2700"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "00",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Std",
+                                             "treinserie":  {
+                                                                "beginnummer":  "2700"
+                                                            },
+                                             "activiteitSoort":  "A",
+                                             "bupTijd":  "14"
+                                         },
+                                "toelichting":  "V. +3 i.v.m. overkruis uitrijden Mt.",
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "MT",
+                                "treindienstleider":  "Mt\u0026Hrl",
+                                "pplg":  "MT"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Mt",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2700"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "57",
+                                              "spoor":  "3"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Std",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "uurdienst. Geldt ook voor 2900",
+                                "volgnummer":  1,
+                                "bewegingtype":  "T",
+                                "vlPost":  "MT",
+                                "treindienstleider":  "Mt\u0026Hrl",
+                                "pplg":  "MT"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Mt",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "32400"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "11",
+                                              "spoor":  "4B"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Std",
+                                             "activiteitSoort":  "",
+                                             "spoor":  ""
+                                         },
+                                "toelichting":  "uurdienst",
+                                "volgnummer":  2,
+                                "bewegingtype":  "T",
+                                "vlPost":  "MT",
+                                "treindienstleider":  "Mt\u0026Hrl",
+                                "pplg":  "MT"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Std",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2700"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "47",
+                                              "spoor":  "3A"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Mt",
+                                             "activiteitSoort":  "",
+                                             "spoor":  ""
+                                         },
+                                "toelichting":  "uurdienst",
+                                "volgnummer":  3,
+                                "bewegingtype":  "T",
+                                "vlPost":  "MT",
+                                "treindienstleider":  "Std",
+                                "pplg":  "STD"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Std",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "32400"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "31",
+                                              "spoor":  "3A"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Mt",
+                                             "activiteitSoort":  "",
+                                             "spoor":  ""
+                                         },
+                                "toelichting":  "uurdienst",
+                                "volgnummer":  4,
+                                "bewegingtype":  "T",
+                                "vlPost":  "MT",
+                                "treindienstleider":  "Std",
+                                "pplg":  "STD"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "2700"
+                                                },
+                                 "toelichting":  "geldt ook voor 2900",
+                                 "bupTijd":  "17",
+                                 "opDienstregelpunt":  "Std",
+                                 "naarDienstregelpunt":  "Mt",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "2700"
+                                                },
+                                 "toelichting":  "geldt ook voor 2900",
+                                 "bupTijd":  "27",
+                                 "opDienstregelpunt":  "Mt",
+                                 "naarDienstregelpunt":  "Std",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "32400"
+                                                },
+                                 "toelichting":  "",
+                                 "bupTijd":  "01",
+                                 "opDienstregelpunt":  "Std",
+                                 "naarDienstregelpunt":  "Mt",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "32400"
+                                                },
+                                 "toelichting":  "",
+                                 "bupTijd":  "41",
+                                 "opDienstregelpunt":  "Mt",
+                                 "naarDienstregelpunt":  "Std",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Rechterspoor Lutterade aansluiting - Sittard is versperd",
+    "regeling":  "50"
+}

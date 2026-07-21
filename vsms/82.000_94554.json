@@ -1,0 +1,129 @@
+﻿{
+    "id":  "94554",
+    "maatregel":  "82.000",
+    "type":  "VSM",
+    "versie":  "1.0",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2026-04-16T00:00:00Z",
+    "tijdvak":  "Vrijdag",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  1,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  2,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  3,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  4,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  5,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "VBS",
+                      "naam":  "Volledige Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Zp",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Vd",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "309"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "309"
+                           }
+                       ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Vd",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "30800"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "57/27",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "30800"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "15/45",
+                                             "spoor":  "2"
+                                         },
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AH",
+                                "treindienstleider":  "Zv",
+                                "pplg":  "VD"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Rl",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "30800"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "51/21",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Vd",
+                                             "activiteitSoort":  "A",
+                                             "bupTijd":  "57/27",
+                                             "spoor":  "2"
+                                         },
+                                "toelichting":  "V+13",
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AH",
+                                "treindienstleider":  "Zv",
+                                "pplg":  "RL"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "30800"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Zp",
+                                 "naarDienstregelpunt":  "Vd",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Het spoor Zutphen - Vorden is versperd",
+    "regeling":  "82"
+}

@@ -1,0 +1,143 @@
+﻿{
+    "id":  "89814",
+    "maatregel":  "65.300",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2025-12-14T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  6,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  7,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "VBS",
+                      "naam":  "Volledige Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Drp",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Lw",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "618"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "618"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  "  \n "
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  "Omlopen via vrije baan RD van sp.1 naar sp.2 in Fn wegens seintechnische redenen."
+                           }
+                       ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Fn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "37200"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "57",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "37200"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "35",
+                                             "spoor":  "1"
+                                         },
+                                "toelichting":  "Keren op vrije baan sp RD. ",
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "LW/Friesland",
+                                "pplg":  "FN"
+                            },
+                            {
+                                "actieSoort":  "Rangeren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Fn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "403720"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "01",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  "A",
+                                             "bupTijd":  "03",
+                                             "spoor":  "RD"
+                                         },
+                                "volgnummer":  1001,
+                                "bewegingtype":  "R",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "LW/Friesland",
+                                "pplg":  "FN"
+                            },
+                            {
+                                "actieSoort":  "Rangeren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Fn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "403720"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "06",
+                                              "spoor":  "RD"
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  "A",
+                                             "bupTijd":  "08",
+                                             "spoor":  "1"
+                                         },
+                                "volgnummer":  1002,
+                                "bewegingtype":  "R",
+                                "vlPost":  "GN",
+                                "treindienstleider":  "LW/Friesland",
+                                "pplg":  "FN"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "37200"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Lw",
+                                 "naarDienstregelpunt":  "Fn",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Het spoor Dronryp - Leeuwarden versperd",
+    "regeling":  "65"
+}

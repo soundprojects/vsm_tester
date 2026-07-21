@@ -1,0 +1,495 @@
+﻿{
+    "id":  "89911",
+    "maatregel":  "77.310",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2025-12-14T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  6,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  7,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "PBS",
+                      "naam":  "Partiële Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Aml",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Hgl",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "wachtbuffer":  [
+                        {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Dvge",
+                                                          "volgnummer":  1
+                                                      },
+                                                      {
+                                                          "code":  "Apd",
+                                                          "volgnummer":  2
+                                                      },
+                                                      {
+                                                          "code":  "Sto",
+                                                          "volgnummer":  3
+                                                      },
+                                                      {
+                                                          "code":  "Amf",
+                                                          "volgnummer":  4
+                                                      },
+                                                      {
+                                                          "code":  "Dvge",
+                                                          "volgnummer":  1
+                                                      },
+                                                      {
+                                                          "code":  "Apd",
+                                                          "volgnummer":  2
+                                                      },
+                                                      {
+                                                          "code":  "Sto",
+                                                          "volgnummer":  3
+                                                      },
+                                                      {
+                                                          "code":  "Amf",
+                                                          "volgnummer":  4
+                                                      }
+                                                  ],
+                            "treinType":  "I"
+                        },
+                        {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Hgl",
+                                                          "volgnummer":  1
+                                                      },
+                                                      {
+                                                          "code":  "Odz",
+                                                          "volgnummer":  2
+                                                      },
+                                                      {
+                                                          "code":  "Hgl",
+                                                          "volgnummer":  1
+                                                      },
+                                                      {
+                                                          "code":  "Odz",
+                                                          "volgnummer":  2
+                                                      }
+                                                  ],
+                            "treinType":  "I"
+                        }
+                    ],
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "206"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "206"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  " "
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  "7000 en 7900 uursdienst i.v.m. verdeling naar rato\n1700 Es V +1 i.v.m. overkruis 31200\n7900 Aml V +2 i.v.m. overkruis 7900"
+                           }
+                       ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Aml",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "1700"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "24",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "1700"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "37",
+                                             "spoor":  "2"
+                                         },
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Aml",
+                                "pplg":  "AML"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Aml",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "1700"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "37",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Dv",
+                                             "treinserie":  {
+                                                                "beginnummer":  "1700"
+                                                            },
+                                             "activiteitSoort":  "A",
+                                             "spoor":  "4"
+                                         },
+                                "toelichting":  "V +1",
+                                "volgnummer":  1001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Aml",
+                                "pplg":  "AML"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Aml",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "1700"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "54",
+                                              "spoor":  "4"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "1700"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "06",
+                                             "spoor":  "4"
+                                         },
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Aml",
+                                "pplg":  "AML"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Aml",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "7900"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "29",
+                                              "spoor":  "4A",
+                                              "viaSpoor":  "5B"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Zl",
+                                             "treinserie":  {
+                                                                "beginnummer":  "7900"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "30",
+                                             "spoor":  "4A",
+                                             "viaSpoor":  ""
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  3000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Aml",
+                                "pplg":  "AML"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Hgl",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "1700"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "24",
+                                              "spoor":  "3"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "1700"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "37",
+                                             "spoor":  "3"
+                                         },
+                                "volgnummer":  6000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Hgl",
+                                "pplg":  "HGL"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Es",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "1700"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "17",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Hgl",
+                                             "treinserie":  {
+                                                                "beginnummer":  "1700"
+                                                            },
+                                             "activiteitSoort":  "A",
+                                             "bupTijd":  "17",
+                                             "spoor":  "3"
+                                         },
+                                "toelichting":  "V +1",
+                                "volgnummer":  6001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Hgl",
+                                "pplg":  "ES"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Wdn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "7900"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "54",
+                                              "spoor":  "3"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "7900"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "07",
+                                             "spoor":  "3"
+                                         },
+                                "volgnummer":  5000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Aml",
+                                "pplg":  "WDN"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Aml",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "7900"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "29",
+                                              "spoor":  "4B",
+                                              "viaSpoor":  "4A"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Hgl",
+                                             "treinserie":  {
+                                                                "beginnummer":  "7900"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "32",
+                                             "spoor":  "4B",
+                                             "viaSpoor":  ""
+                                         },
+                                "volgnummer":  4000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Aml",
+                                "pplg":  "AML"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Aml",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "7900"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "32",
+                                              "spoor":  "4B"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Hgl",
+                                             "treinserie":  {
+                                                                "beginnummer":  "7900"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "32",
+                                             "spoor":  "4B"
+                                         },
+                                "volgnummer":  4001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Aml",
+                                "pplg":  "AML"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "140"
+                                                             },
+                                              "activiteitSoort":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  1,
+                                "bewegingtype":  "T"
+                            }
+                        ],
+    "goederenpadverstoordgebied":  [
+                                       {
+                                           "activiteit":  [
+                                                              {
+                                                                  "dienstregelpuntCode":  "Sto",
+                                                                  "activiteitSoort":  "V",
+                                                                  "bupTijd":  "51",
+                                                                  "volgnummer":  1
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Dv",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "23",
+                                                                  "volgnummer":  2
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Wdn",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "47",
+                                                                  "volgnummer":  3
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Aml",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "50",
+                                                                  "volgnummer":  4
+                                                              }
+                                                          ]
+                                       },
+                                       {
+                                           "activiteit":  [
+                                                              {
+                                                                  "dienstregelpuntCode":  "Dv",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "23",
+                                                                  "volgnummer":  1
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Aml",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "49",
+                                                                  "volgnummer":  2
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Hgl",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "00",
+                                                                  "volgnummer":  3
+                                                              }
+                                                          ]
+                                       },
+                                       {
+                                           "activiteit":  [
+                                                              {
+                                                                  "dienstregelpuntCode":  "Hgl",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "00",
+                                                                  "volgnummer":  2
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Aml",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "10",
+                                                                  "volgnummer":  3
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Dv",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "37",
+                                                                  "volgnummer":  4
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Bh",
+                                                                  "activiteitSoort":  "V",
+                                                                  "bupTijd":  "32",
+                                                                  "volgnummer":  1
+                                                              }
+                                                          ]
+                                       }
+                                   ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "1700"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Aml",
+                                 "naarDienstregelpunt":  "Hgl",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "1700"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Aml",
+                                 "naarDienstregelpunt":  "Es",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "7900"
+                                                },
+                                 "toelichting":  "V :54",
+                                 "opDienstregelpunt":  "Wdn",
+                                 "naarDienstregelpunt":  "Es",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "7900"
+                                                },
+                                 "toelichting":  "V :35",
+                                 "opDienstregelpunt":  "Es",
+                                 "naarDienstregelpunt":  "Wdn",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Rechterspoor Almelo - Hengelo is versperd",
+    "regeling":  "77"
+}

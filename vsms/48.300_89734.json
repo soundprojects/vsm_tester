@@ -1,0 +1,162 @@
+﻿{
+    "id":  "89734",
+    "maatregel":  "48.300",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2025-12-14T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  1,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  2,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  3,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  4,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  5,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "VBS",
+                      "naam":  "Volledige Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Sm",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Rm",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "wachtbuffer":  [
+                        {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Vl",
+                                                          "volgnummer":  1
+                                                      },
+                                                      {
+                                                          "code":  "Vl",
+                                                          "volgnummer":  1
+                                                      }
+                                                  ],
+                            "treinType":  "I"
+                        },
+                        {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Rm",
+                                                          "volgnummer":  1
+                                                      },
+                                                      {
+                                                          "code":  "Mbt",
+                                                          "volgnummer":  2
+                                                      },
+                                                      {
+                                                          "code":  "Std",
+                                                          "volgnummer":  3
+                                                      },
+                                                      {
+                                                          "code":  "Mt",
+                                                          "volgnummer":  4
+                                                      },
+                                                      {
+                                                          "code":  "Rm",
+                                                          "volgnummer":  1
+                                                      },
+                                                      {
+                                                          "code":  "Mbt",
+                                                          "volgnummer":  2
+                                                      },
+                                                      {
+                                                          "code":  "Std",
+                                                          "volgnummer":  3
+                                                      },
+                                                      {
+                                                          "code":  "Mt",
+                                                          "volgnummer":  4
+                                                      }
+                                                  ],
+                            "treinType":  "I"
+                        }
+                    ],
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "309"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "309"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  " "
+                           }
+                       ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Sm",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "32200"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "20/50",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Nm",
+                                             "treinserie":  {
+                                                                "beginnummer":  "32200"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "39/09",
+                                             "spoor":  "2"
+                                         },
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "MT",
+                                "treindienstleider":  "Rm",
+                                "pplg":  "SM"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "32200"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Sm",
+                                 "naarDienstregelpunt":  "Rm",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Het spoor Swalmen - Roermond is versperd",
+    "regeling":  "48"
+}

@@ -1,0 +1,777 @@
+﻿{
+    "id":  "93476",
+    "maatregel":  "07.200",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2026-02-05T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  1,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  2,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  3,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  4,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "VBS",
+                      "naam":  "Volledige Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Asd",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Asdl",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "49"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "49"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  ""
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  "Om zoveel mogelijk stations aan te doen vd oorspronkelijke route wordt de 9300 serie gestart en de 9100/9300 lopen uit te Shl. De 9100 vanuit Asd wordt omgeleid ivm de paspoortcontrole"
+                           }
+                       ],
+    "opstartKaders":  [
+                          {
+                              "volgorde":  7,
+                              "treinserie":  "4100",
+                              "van":  "Ass",
+                              "naar":  "Hfd",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  3,
+                              "treinserie":  "8100",
+                              "van":  "Asd",
+                              "naar":  "Hfd",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  4,
+                              "treinserie":  "8200",
+                              "van":  "Asd",
+                              "naar":  "Hfd",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  5,
+                              "treinserie":  "8300",
+                              "van":  "Asd",
+                              "naar":  "Hfd",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  6,
+                              "treinserie":  "8400",
+                              "van":  "Asd",
+                              "naar":  "Hfd",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  2,
+                              "treinserie":  "9100",
+                              "van":  "Shl",
+                              "naar":  "Asd"
+                          },
+                          {
+                              "volgorde":  1,
+                              "treinserie":  "9300",
+                              "van":  "Shl",
+                              "naar":  "Asd",
+                              "richting":  "v.v."
+                          }
+                      ],
+    "omleidingsroute":  [
+                            {
+                                "treinserie":  {
+                                                   "beginnummer":  "9100"
+                                               },
+                                "padindicator":  false,
+                                "treinType":  "R",
+                                "extraRijtijd":  30,
+                                "omleidactiviteiten":  [
+                                                           {
+                                                               "dienstregelpuntCode":  "Asd",
+                                                               "activiteitSoort":  "V",
+                                                               "bupTijd":  "47",
+                                                               "volgnummer":  1,
+                                                               "spoor":  "15"
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Asdm",
+                                                               "activiteitSoort":  "D",
+                                                               "bupTijd":  "51",
+                                                               "volgnummer":  2
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Asb",
+                                                               "activiteitSoort":  "D",
+                                                               "bupTijd":  "59",
+                                                               "volgnummer":  3,
+                                                               "spoor":  "8"
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Ac",
+                                                               "activiteitSoort":  "D",
+                                                               "bupTijd":  "01",
+                                                               "volgnummer":  4
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Bkla",
+                                                               "activiteitSoort":  "D",
+                                                               "bupTijd":  "04",
+                                                               "volgnummer":  5,
+                                                               "spoor":  "3"
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Wd",
+                                                               "activiteitSoort":  "D",
+                                                               "bupTijd":  "14",
+                                                               "volgnummer":  6,
+                                                               "spoor":  "2"
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Gd",
+                                                               "activiteitSoort":  "D",
+                                                               "bupTijd":  "24",
+                                                               "volgnummer":  7,
+                                                               "spoor":  "7"
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Rta",
+                                                               "activiteitSoort":  "D",
+                                                               "bupTijd":  "35",
+                                                               "volgnummer":  8
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Rtd",
+                                                               "activiteitSoort":  "A",
+                                                               "bupTijd":  "44",
+                                                               "volgnummer":  9,
+                                                               "spoor":  "2",
+                                                               "viaSpoor":  "GA"
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Rtd",
+                                                               "activiteitSoort":  "V",
+                                                               "bupTijd":  "48",
+                                                               "volgnummer":  10,
+                                                               "spoor":  "2"
+                                                           }
+                                                       ],
+                                "toelichting":  "Asd-\u003eRtd"
+                            },
+                            {
+                                "treinserie":  {
+                                                   "beginnummer":  "209300"
+                                               },
+                                "padindicator":  false,
+                                "treinType":  "R",
+                                "extraRijtijd":  0,
+                                "omleidactiviteiten":  [
+                                                           {
+                                                               "dienstregelpuntCode":  "Wgm",
+                                                               "activiteitSoort":  "V",
+                                                               "bupTijd":  "05",
+                                                               "volgnummer":  1
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Dmnz",
+                                                               "activiteitSoort":  "D",
+                                                               "bupTijd":  "11",
+                                                               "volgnummer":  2,
+                                                               "spoor":  "2"
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Dvd",
+                                                               "activiteitSoort":  "D",
+                                                               "bupTijd":  "13",
+                                                               "volgnummer":  3,
+                                                               "spoor":  "4",
+                                                               "viaSpoor":  "503-TT"
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Asdz",
+                                                               "activiteitSoort":  "D",
+                                                               "bupTijd":  "17",
+                                                               "volgnummer":  4,
+                                                               "spoor":  "3"
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Asdz",
+                                                               "activiteitSoort":  "V",
+                                                               "bupTijd":  "17",
+                                                               "volgnummer":  5,
+                                                               "spoor":  "3"
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Shl",
+                                                               "activiteitSoort":  "A",
+                                                               "bupTijd":  "23",
+                                                               "volgnummer":  5,
+                                                               "spoor":  "5"
+                                                           }
+                                                       ],
+                                "toelichting":  "Wgm-\u003eShl"
+                            },
+                            {
+                                "treinserie":  {
+                                                   "beginnummer":  "209100"
+                                               },
+                                "padindicator":  false,
+                                "treinType":  "R",
+                                "extraRijtijd":  0,
+                                "omleidactiviteiten":  [
+                                                           {
+                                                               "dienstregelpuntCode":  "Shl",
+                                                               "activiteitSoort":  "V",
+                                                               "bupTijd":  "07",
+                                                               "volgnummer":  1,
+                                                               "spoor":  "1"
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Asdz",
+                                                               "activiteitSoort":  "D",
+                                                               "bupTijd":  "13",
+                                                               "volgnummer":  2,
+                                                               "spoor":  "2"
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Dvaw",
+                                                               "activiteitSoort":  "A",
+                                                               "bupTijd":  "13",
+                                                               "volgnummer":  3,
+                                                               "spoor":  "502"
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Dvaw",
+                                                               "activiteitSoort":  "D",
+                                                               "bupTijd":  "16",
+                                                               "volgnummer":  3,
+                                                               "spoor":  "502"
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Dvd",
+                                                               "activiteitSoort":  "D",
+                                                               "bupTijd":  "19",
+                                                               "volgnummer":  4,
+                                                               "spoor":  "1"
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Dmnz",
+                                                               "activiteitSoort":  "D",
+                                                               "bupTijd":  "20",
+                                                               "volgnummer":  5,
+                                                               "spoor":  "1"
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Wgm",
+                                                               "activiteitSoort":  "A",
+                                                               "bupTijd":  "25",
+                                                               "volgnummer":  6
+                                                           }
+                                                       ],
+                                "toelichting":  "Shl-\u003eWgm"
+                            },
+                            {
+                                "treinserie":  {
+                                                   "beginnummer":  "209300"
+                                               },
+                                "padindicator":  false,
+                                "treinType":  "R",
+                                "extraRijtijd":  0,
+                                "omleidactiviteiten":  [
+                                                           {
+                                                               "dienstregelpuntCode":  "Shl",
+                                                               "activiteitSoort":  "V",
+                                                               "bupTijd":  "37",
+                                                               "volgnummer":  1,
+                                                               "spoor":  "2"
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Asdz",
+                                                               "activiteitSoort":  "D",
+                                                               "bupTijd":  "43",
+                                                               "volgnummer":  2,
+                                                               "spoor":  "2"
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Dvaw",
+                                                               "activiteitSoort":  "D",
+                                                               "bupTijd":  "46",
+                                                               "volgnummer":  3,
+                                                               "spoor":  "502"
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Dvd",
+                                                               "activiteitSoort":  "D",
+                                                               "bupTijd":  "49",
+                                                               "volgnummer":  4,
+                                                               "spoor":  "1"
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Dmnz",
+                                                               "activiteitSoort":  "D",
+                                                               "bupTijd":  "50",
+                                                               "volgnummer":  5,
+                                                               "spoor":  "1"
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Wgm",
+                                                               "activiteitSoort":  "A",
+                                                               "bupTijd":  "55",
+                                                               "volgnummer":  6
+                                                           }
+                                                       ],
+                                "toelichting":  "Shl-\u003eWgm"
+                            }
+                        ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ass",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "4100"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "33/03",
+                                              "spoor":  "9",
+                                              "viaSpoor":  "TF"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "4100"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "58/28",
+                                             "spoor":  "9",
+                                             "viaSpoor":  ""
+                                         },
+                                "volgnummer":  3000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ASD",
+                                "treindienstleider":  "Sgra",
+                                "pplg":  "ASS"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Zd",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "4100"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "27/57",
+                                              "spoor":  "5"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Ass",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "v+2",
+                                "volgnummer":  3001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMR",
+                                "treindienstleider":  "Zaanlijn",
+                                "pplg":  "ZD"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Zd",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3900"
+                                                             },
+                                              "activiteitSoort":  "D",
+                                              "bupTijd":  "00/30",
+                                              "spoor":  "4"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Ass",
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  3002,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMR",
+                                "treindienstleider":  "Zaanlijn",
+                                "pplg":  "ZD"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Alm",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "700"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "30",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Asdz",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "v+2; alléén bij omleiden (20)9100/9300 serie naar Shl.",
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ASD",
+                                "treindienstleider":  "Flevo",
+                                "pplg":  "ALM"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Wp",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "700"
+                                                             },
+                                              "activiteitSoort":  "D",
+                                              "bupTijd":  "38",
+                                              "spoor":  "5",
+                                              "viaSpoor":  "FM"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Asdz",
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  1001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ASD",
+                                "treindienstleider":  "Zuidtak",
+                                "pplg":  "WP"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Wp",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "4300"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "41",
+                                              "spoor":  "6"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Asdz",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "v+1",
+                                "volgnummer":  1002,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ASD",
+                                "treindienstleider":  "Zuidtak",
+                                "pplg":  "WP"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Alm",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "800"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "00",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Asdz",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "v+2; alléén bij omleiden (20)9100/9300 serie naar Shl.",
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ASD",
+                                "treindienstleider":  "Flevo",
+                                "pplg":  "ALM"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Wp",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "800"
+                                                             },
+                                              "activiteitSoort":  "D",
+                                              "bupTijd":  "08",
+                                              "spoor":  "5",
+                                              "viaSpoor":  "FM"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Asdz",
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  2001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ASD",
+                                "treindienstleider":  "Zuidtak",
+                                "pplg":  "WP"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Wp",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "4300"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "11",
+                                              "spoor":  "6"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Asdz",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "v+1",
+                                "volgnummer":  2002,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ASD",
+                                "treindienstleider":  "Zuidtak",
+                                "pplg":  "WP"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Shl",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3100"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "07/37",
+                                              "spoor":  "1/2"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Asdz",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "v+1; alléén bij afvoer 9100/9300 serie naar Wgm",
+                                "volgnummer":  4000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ASD",
+                                "treindienstleider":  "Sgra",
+                                "pplg":  "SHL"
+                            },
+                            {
+                                "actieSoort":  "Overgang",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Shl",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "9100"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "03",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Wgm",
+                                             "treinserie":  {
+                                                                "beginnummer":  "209100"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "07",
+                                             "spoor":  "2"
+                                         },
+                                "volgnummer":  5000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ASD",
+                                "treindienstleider":  "Sgra",
+                                "pplg":  "SHL"
+                            },
+                            {
+                                "actieSoort":  "Overgang",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Shl",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "9300"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "33",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Wgm",
+                                             "treinserie":  {
+                                                                "beginnummer":  "209300"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "37",
+                                             "spoor":  "2"
+                                         },
+                                "volgnummer":  6000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ASD",
+                                "treindienstleider":  "Sgra",
+                                "pplg":  "SHL"
+                            },
+                            {
+                                "actieSoort":  "Overgang",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Shl",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "209300"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "23",
+                                              "spoor":  "5"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Rtd",
+                                             "treinserie":  {
+                                                                "beginnummer":  "9300"
+                                                            },
+                                             "activiteitSoort":  "",
+                                             "bupTijd":  "",
+                                             "spoor":  ""
+                                         },
+                                "volgnummer":  7000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ASD",
+                                "treindienstleider":  "Sgra",
+                                "pplg":  "SHL"
+                            },
+                            {
+                                "actieSoort":  "Overgang",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Rtd",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "209100"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "23",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Brusz",
+                                             "treinserie":  {
+                                                                "beginnummer":  "9100"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "28",
+                                             "spoor":  "2"
+                                         },
+                                "volgnummer":  8000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RTD",
+                                "treindienstleider":  "Rtd",
+                                "pplg":  "RTD"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "8100"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Asd",
+                                 "naarDienstregelpunt":  "Hfd",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "74100"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Hfd",
+                                 "naarDienstregelpunt":  "Hfdo",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "8400"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Asd",
+                                 "naarDienstregelpunt":  "Hfd",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "8200"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Asd",
+                                 "naarDienstregelpunt":  "Hfd",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "8300"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Asd",
+                                 "naarDienstregelpunt":  "Hfd",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "4100"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Ass",
+                                 "naarDienstregelpunt":  "Hfd",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "9300"
+                                                },
+                                 "richting":  "v.v.",
+                                 "toelichting":  "Geldt ook voor 9900 !!",
+                                 "opDienstregelpunt":  "Asd",
+                                 "naarDienstregelpunt":  "Shl",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "9100"
+                                                },
+                                 "toelichting":  "\n",
+                                 "opDienstregelpunt":  "Shl",
+                                 "naarDienstregelpunt":  "Asd",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Beide sporen Amsterdam Erasmusgracht aansluiting - Amsterdam Lelylaan zijn versperd",
+    "regeling":  "07"
+}

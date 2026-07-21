@@ -1,0 +1,253 @@
+﻿{
+    "id":  "89840",
+    "maatregel":  "72.200",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2025-12-14T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  6,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  7,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "VBS",
+                      "naam":  "Volledige Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Co",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Gbg",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "309"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "309"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  " "
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  "Zowel in Gbg als Co keren de series 8000 en 3800 op elkaar.\n"
+                           }
+                       ],
+    "opstartKaders":  [
+                          {
+                              "volgorde":  1,
+                              "treinserie":  "Goederentrein"
+                          },
+                          {
+                              "volgorde":  2,
+                              "treinserie":  "Internationale reizigerstrein"
+                          },
+                          {
+                              "volgorde":  3,
+                              "treinserie":  "3800",
+                              "van":  "Gbg",
+                              "naar":  "Co",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  4,
+                              "treinserie":  "8000",
+                              "van":  "Gbg",
+                              "naar":  "Co",
+                              "richting":  "v.v."
+                          }
+                      ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Co",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3800"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "31",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "8000"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "35",
+                                             "spoor":  "1"
+                                         },
+                                "toelichting":  "V +3 korte kering",
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Emn",
+                                "pplg":  "CO"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Co",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "8000"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "58",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "3800"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "01",
+                                             "spoor":  "1"
+                                         },
+                                "toelichting":  "V +1 korte kering",
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Emn",
+                                "pplg":  "CO"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gbg",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3800"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "53",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "8000"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "06",
+                                             "spoor":  "2"
+                                         },
+                                "toelichting":  "LSP Gbg-Hdb",
+                                "volgnummer":  3000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Emn",
+                                "pplg":  "GBG"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Hdb",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "8000"
+                                                             },
+                                              "activiteitSoort":  "K",
+                                              "bupTijd":  "10",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Zl",
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  3001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Emn",
+                                "pplg":  "HDB"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gbg",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "8000"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "23",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "3800"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "36",
+                                             "spoor":  "2"
+                                         },
+                                "toelichting":  "LSP Gbg-Hdb",
+                                "volgnummer":  4000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Emn",
+                                "pplg":  "GBG"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Hdb",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3800"
+                                                             },
+                                              "activiteitSoort":  "K",
+                                              "bupTijd":  "40",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Zl",
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  4001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Emn",
+                                "pplg":  "HDB"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "3800"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Gbg",
+                                 "naarDienstregelpunt":  "Co",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "8000"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Gbg",
+                                 "naarDienstregelpunt":  "Co",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Het spoor Coevorden - Gramsbergen is versperd",
+    "regeling":  "72"
+}

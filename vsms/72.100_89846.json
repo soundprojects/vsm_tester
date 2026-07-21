@@ -1,0 +1,212 @@
+﻿{
+    "id":  "89846",
+    "maatregel":  "72.100",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2025-12-14T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  6,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  7,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "VBS",
+                      "naam":  "Volledige Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Na",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Co",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "309"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "309"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  " "
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  "Er blijft in de reguliere treinpaden gereden worden tussen Na en Emn, hierdoor keert 3800 op 8000 en v.v. op dit gedeelte."
+                           }
+                       ],
+    "opstartKaders":  [
+                          {
+                              "volgorde":  1,
+                              "treinserie":  "Goederentrein"
+                          },
+                          {
+                              "volgorde":  2,
+                              "treinserie":  "Internationale reizigerstrein"
+                          },
+                          {
+                              "volgorde":  3,
+                              "treinserie":  "3800",
+                              "van":  "Na",
+                              "naar":  "Co",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  4,
+                              "treinserie":  "8000",
+                              "van":  "Na",
+                              "naar":  "Co",
+                              "richting":  "v.v."
+                          }
+                      ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Co",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3800"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "58",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "3800"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "32",
+                                             "spoor":  "1"
+                                         },
+                                "toelichting":  "spw Co",
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Emn",
+                                "pplg":  "CO"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Co",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "8000"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "30",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "8000"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "00",
+                                             "spoor":  "2"
+                                         },
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Emn",
+                                "pplg":  "CO"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Na",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3800"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "23",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Emn",
+                                             "treinserie":  {
+                                                                "beginnummer":  "8000"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "41",
+                                             "spoor":  "1"
+                                         },
+                                "toelichting":  "Spw Na",
+                                "volgnummer":  3000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Emn",
+                                "pplg":  "NA"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Na",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "8000"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "49",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Emn",
+                                             "treinserie":  {
+                                                                "beginnummer":  "3800"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "07",
+                                             "spoor":  "1"
+                                         },
+                                "toelichting":  "Spw Na ",
+                                "volgnummer":  4000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Emn",
+                                "pplg":  "NA"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "3800"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Na",
+                                 "naarDienstregelpunt":  "Co",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "8000"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Na",
+                                 "naarDienstregelpunt":  "Co",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Het spoor Nieuw Amsterdam - Coevorden is versperd",
+    "regeling":  "72"
+}

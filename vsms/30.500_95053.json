@@ -1,0 +1,189 @@
+﻿{
+    "id":  "95053",
+    "maatregel":  "30.500",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2026-05-01T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  6,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  7,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "VBS",
+                      "naam":  "Volledige Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Gr",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Ldm",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "206"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "206"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  " "
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  "7200 keert te Ldm op alternerende sporen wegens lange kering. \n7200 keert te Gr op de 7100 i.v.m. te korte keertijd. \n\n"
+                           }
+                       ],
+    "opstartKaders":  [
+                          {
+                              "volgorde":  1,
+                              "treinserie":  "Opstart volgens dienstregeling"
+                          }
+                      ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gr",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "7200"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "07",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "7200"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "38",
+                                             "spoor":  "1"
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RTD",
+                                "treindienstleider":  "Brd/Mll",
+                                "pplg":  "GR"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gr",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "7200"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "37",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "7200"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "08",
+                                             "spoor":  "2"
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RTD",
+                                "treindienstleider":  "Brd/Mll",
+                                "pplg":  "GR"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ldm",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "7200"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "23/53",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "7200"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "26/56",
+                                             "spoor":  "1"
+                                         },
+                                "volgnummer":  3000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RTD",
+                                "treindienstleider":  "Brd/Mll",
+                                "pplg":  "LDM"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ldm",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "7200"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "26/56",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Gdm",
+                                             "activiteitSoort":  "A"
+                                         },
+                                "toelichting":  "V+2",
+                                "volgnummer":  3001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RTD",
+                                "treindienstleider":  "Brd/Mll",
+                                "pplg":  "LDM"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "7200"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Gr",
+                                 "naarDienstregelpunt":  "Ldm",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "7100"
+                                                },
+                                 "richting":  "v.v.",
+                                 "toelichting":  "Zondagse 7100 wordt opgeheven",
+                                 "opDienstregelpunt":  "Ddr",
+                                 "naarDienstregelpunt":  "Gr",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Het spoor Gorinchem - Leerdam is versperd",
+    "regeling":  "30"
+}

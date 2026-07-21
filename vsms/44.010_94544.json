@@ -1,0 +1,238 @@
+﻿{
+    "id":  "94544",
+    "maatregel":  "44.010",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2026-04-15T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  1,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  2,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  3,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  4,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  5,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "PBS",
+                      "naam":  "Partiële Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Nm",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Mmlh",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "309"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "309"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  " "
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  "32200 kruist zichzelf. Kan een uursdienst rijden. \n32300 kruist zichzelf. Kan een uursdienst rijden. Kan niet keren te Ck omdat er dan rijtijdverlies ontstaat. Het verleggen daarvoor geeft andere conflicten. Kan ook niet keren te Bmr wegens te korte keertijd. Wordt dus 1x per uur geheel opgeheven. \n"
+                           }
+                       ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ck",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "32200"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "07",
+                                              "spoor":  "3"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "32200"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "52",
+                                             "spoor":  "3"
+                                         },
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "EHV",
+                                "treindienstleider":  "Vl",
+                                "pplg":  "CK"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ck",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "32200"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "52",
+                                              "spoor":  "3"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Rm",
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  1001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "EHV",
+                                "treindienstleider":  "Vl",
+                                "pplg":  "CK"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Mmlh",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "32300"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "56",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "32300"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "32",
+                                             "spoor":  "1"
+                                         },
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "EHV",
+                                "treindienstleider":  "Vl",
+                                "pplg":  "MMLH"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Mmlh",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "32300"
+                                                             },
+                                              "activiteitSoort":  "K",
+                                              "bupTijd":  "02",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Vry",
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  3000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "EHV",
+                                "treindienstleider":  "Vl",
+                                "pplg":  "MMLH"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Nm",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "32200"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "08",
+                                              "spoor":  "1b"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Rm",
+                                             "activiteitSoort":  "",
+                                             "viaSpoor":  "TA"
+                                         },
+                                "toelichting":  "LSP Nm-Mmlh",
+                                "volgnummer":  1,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AH",
+                                "treindienstleider":  "Nm",
+                                "pplg":  "NM"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Nm",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "32300"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "53",
+                                              "spoor":  "35"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Vry",
+                                             "activiteitSoort":  "",
+                                             "viaSpoor":  "TA"
+                                         },
+                                "toelichting":  "LSP Nm-Mmlh",
+                                "volgnummer":  2,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AH",
+                                "treindienstleider":  "Nm",
+                                "pplg":  "NM"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "32200"
+                                                },
+                                 "richting":  "v.v.",
+                                 "toelichting":  "Ck v-08, Nm v-38",
+                                 "opDienstregelpunt":  "Ck",
+                                 "naarDienstregelpunt":  "Nm",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "32300"
+                                                },
+                                 "richting":  "v.v.",
+                                 "toelichting":  "Mmlh v-57, Nm v-23\n",
+                                 "opDienstregelpunt":  "Mmlh",
+                                 "naarDienstregelpunt":  "Nm",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Rechterspoor Nijmegen - Mook Molenhoek is versperd",
+    "regeling":  "44"
+}

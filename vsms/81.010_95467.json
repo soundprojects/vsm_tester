@@ -1,0 +1,182 @@
+﻿{
+    "id":  "95467",
+    "maatregel":  "81.010",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2026-06-03T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  6,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  7,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "PBS",
+                      "naam":  "Partiële Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Hgl",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Odz",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "wachtbuffer":  [
+                        {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Aml",
+                                                          "volgnummer":  1
+                                                      },
+                                                      {
+                                                          "code":  "Dvge",
+                                                          "volgnummer":  2
+                                                      },
+                                                      {
+                                                          "code":  "Apd",
+                                                          "volgnummer":  3
+                                                      },
+                                                      {
+                                                          "code":  "Sto",
+                                                          "volgnummer":  4
+                                                      },
+                                                      {
+                                                          "code":  "Aml",
+                                                          "volgnummer":  1
+                                                      },
+                                                      {
+                                                          "code":  "Dvge",
+                                                          "volgnummer":  2
+                                                      },
+                                                      {
+                                                          "code":  "Apd",
+                                                          "volgnummer":  3
+                                                      },
+                                                      {
+                                                          "code":  "Sto",
+                                                          "volgnummer":  4
+                                                      }
+                                                  ],
+                            "treinType":  "I"
+                        }
+                    ],
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "618"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "618"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  "  \n "
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  "20300 kruist met de 31200, kan niet worden verlegd en wordt opgeheven, mede omdat de 31200 2x per uur rijdt en de 20300 maar 1x per uur. \n"
+                           }
+                       ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Odz",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "20300"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "18",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "20300"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "42",
+                                             "spoor":  "2"
+                                         },
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Hgl",
+                                "pplg":  "ODZ"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "31200"
+                                                             },
+                                              "activiteitSoort":  ""
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  1,
+                                "bewegingtype":  "T"
+                            }
+                        ],
+    "goederenpadverstoordgebied":  [
+                                       {
+                                           "activiteit":  [
+                                                              {
+                                                                  "dienstregelpuntCode":  "Bh",
+                                                                  "activiteitSoort":  "V",
+                                                                  "bupTijd":  "32",
+                                                                  "volgnummer":  1
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Odz",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "48",
+                                                                  "volgnummer":  2
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Hgl",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "58",
+                                                                  "volgnummer":  3
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Aml",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "09",
+                                                                  "volgnummer":  4
+                                                              }
+                                                          ]
+                                       }
+                                   ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "20300"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Hgl",
+                                 "naarDienstregelpunt":  "Odz",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Rechterspoor Hengelo - Oldenzaal is versperd",
+    "regeling":  "81"
+}

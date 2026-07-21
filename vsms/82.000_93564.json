@@ -1,0 +1,385 @@
+﻿{
+    "id":  "93564",
+    "maatregel":  "82.000",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2026-02-17T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  6,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          },
+                          {
+                              "dagnummer":  7,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "VBS",
+                      "naam":  "Volledige Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Zp",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Vd",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "309"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "309"
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  "30400 Ww v-.20 ~~\u003eVd -.44, rijdt in regulier pad\n30800 Ww v-.50 ~~\u003eVd -.14, rijdt +7\n30800 Vd v-.15 ~~\u003eWw -.40, rijdt +15\n30400 Vd v-.15 ~~\u003eWw -.10, rijdt +2 (van Vd~~\u003e Ltv +2, van Ltv ~~\u003e Ww +5)"
+                           }
+                       ],
+    "opstartKaders":  [
+                          {
+                              "volgorde":  1,
+                              "treinserie":  "Goederentrein"
+                          },
+                          {
+                              "volgorde":  2,
+                              "treinserie":  "Internationale reizigerstrein"
+                          },
+                          {
+                              "volgorde":  3,
+                              "treinserie":  "30400",
+                              "van":  "Zp",
+                              "naar":  "Vd",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  4,
+                              "treinserie":  "30800",
+                              "van":  "Zp",
+                              "naar":  "Ltv",
+                              "richting":  "v.v."
+                          }
+                      ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Wijzigen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Rl",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "30400"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "37",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Vd",
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "38",
+                                             "spoor":  "1"
+                                         },
+                                "toelichting":  "Korte stop wordt A/V ",
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AH",
+                                "treindienstleider":  "Zv",
+                                "pplg":  "RL"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Vd",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "30400"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "44",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Ww",
+                                             "treinserie":  {
+                                                                "beginnummer":  "30400"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "47",
+                                             "spoor":  "2"
+                                         },
+                                "volgnummer":  3000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AH",
+                                "treindienstleider":  "Zv",
+                                "pplg":  "VD"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Vd",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "30400"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "47",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Ltv",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "V+1",
+                                "volgnummer":  3001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AH",
+                                "treindienstleider":  "Zv",
+                                "pplg":  "VD"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ltv",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "30400"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "08",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Ww",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "V+8",
+                                "volgnummer":  3002,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AH",
+                                "treindienstleider":  "Zv",
+                                "pplg":  "LTV"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Vd",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "30800"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "23",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "30800"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "30",
+                                             "spoor":  "2"
+                                         },
+                                "volgnummer":  4000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AH",
+                                "treindienstleider":  "Zv",
+                                "pplg":  "VD"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Vd",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "30800"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "30",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Rl",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "V+15",
+                                "volgnummer":  4001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AH",
+                                "treindienstleider":  "Zv",
+                                "pplg":  "VD"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Rl",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "30800"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "38",
+                                              "spoor":  "2"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Ww",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "V+17",
+                                "volgnummer":  4002,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AH",
+                                "treindienstleider":  "Zv",
+                                "pplg":  "RL"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ww",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "30800"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "59",
+                                              "spoor":  "1A"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Vd",
+                                             "activiteitSoort":  "A",
+                                             "bupTijd":  "",
+                                             "spoor":  ""
+                                         },
+                                "toelichting":  "V+9",
+                                "volgnummer":  5000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AH",
+                                "treindienstleider":  "Zv",
+                                "pplg":  "WW"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Zp",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "30400"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "37",
+                                              "spoor":  "3"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Apd",
+                                             "treinserie":  {
+                                                                "beginnummer":  "30400"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "55",
+                                             "spoor":  "2a"
+                                         },
+                                "toelichting":  "Omrangeren via sp519",
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AH",
+                                "treindienstleider":  "Zp",
+                                "pplg":  "ZP"
+                            },
+                            {
+                                "actieSoort":  "Rangeren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Zp",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "930400"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "38",
+                                              "spoor":  "3"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Zpge",
+                                             "activiteitSoort":  "A",
+                                             "bupTijd":  "40",
+                                             "spoor":  "519"
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  1001,
+                                "bewegingtype":  "R",
+                                "vlPost":  "AH",
+                                "treindienstleider":  "Zp",
+                                "pplg":  "ZP"
+                            },
+                            {
+                                "actieSoort":  "Rangeren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Zp",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "930400"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "45",
+                                              "spoor":  "519"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Zp",
+                                             "activiteitSoort":  "A",
+                                             "bupTijd":  "47",
+                                             "spoor":  "2A"
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  1002,
+                                "bewegingtype":  "R",
+                                "vlPost":  "AH",
+                                "treindienstleider":  "Zp",
+                                "pplg":  "ZP"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Apd",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "30400"
+                                                             },
+                                              "activiteitSoort":  ""
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Zp",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "v.v.",
+                                "volgnummer":  1,
+                                "bewegingtype":  "T",
+                                "vlPost":  "ZL",
+                                "treindienstleider":  "Dv",
+                                "pplg":  "APD"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "30400"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Zp",
+                                 "naarDienstregelpunt":  "Vd",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "30800"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Zp",
+                                 "naarDienstregelpunt":  "Vd",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Het spoor Zutphen - Vorden is versperd",
+    "regeling":  "82"
+}

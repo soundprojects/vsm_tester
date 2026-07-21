@@ -1,0 +1,442 @@
+﻿{
+    "id":  "95411",
+    "maatregel":  "20.150",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2026-05-28T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  7,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "overloopmogelijkheden":  {
+                                  "dienstregelpunten":  [
+                                                            {
+                                                                "code":  "Hsbrdo",
+                                                                "volgnummer":  0
+                                                            },
+                                                            {
+                                                                "code":  "Hszha",
+                                                                "volgnummer":  0
+                                                            }
+                                                        ]
+                              },
+    "stremming":  {
+                      "code":  "PBS",
+                      "naam":  "Partiële Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Rlb",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Ndkp",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "145"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "145"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  "Verzoek Eurostar om 9100/9300 ri België in de Eerst Fase maximaal 20 minuten te bufferen op spoor 2 te Rtd.\n\n1100 komt +30 aan in Ehv. Omrijden volgens pad volgende kering. 1e kering vervalt. \n"
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  "Stop 1100 Ddr tbv reizigers."
+                           }
+                       ],
+    "opstartKaders":  [
+                          {
+                              "volgorde":  1
+                          }
+                      ],
+    "omleidingsroute":  [
+                            {
+                                "treinserie":  {
+                                                   "beginnummer":  "1100"
+                                               },
+                                "padindicator":  false,
+                                "treinType":  "R",
+                                "extraRijtijd":  30,
+                                "omleidactiviteiten":  [
+                                                           {
+                                                               "dienstregelpuntCode":  "Rtd",
+                                                               "activiteitSoort":  "V",
+                                                               "bupTijd":  "27/57",
+                                                               "volgnummer":  1,
+                                                               "spoor":  "3"
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Rtst",
+                                                               "activiteitSoort":  "D",
+                                                               "bupTijd":  "31/01",
+                                                               "volgnummer":  2
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Ddr",
+                                                               "activiteitSoort":  "V",
+                                                               "bupTijd":  "42/12",
+                                                               "volgnummer":  3,
+                                                               "spoor":  "5"
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Zlw",
+                                                               "activiteitSoort":  "D",
+                                                               "bupTijd":  "50/20",
+                                                               "volgnummer":  4
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Bd",
+                                                               "activiteitSoort":  "A",
+                                                               "bupTijd":  "58/28",
+                                                               "volgnummer":  5,
+                                                               "spoor":  "4"
+                                                           }
+                                                       ],
+                                "toelichting":  "Rtd - Bd"
+                            },
+                            {
+                                "treinserie":  {
+                                                   "beginnummer":  "9100"
+                                               },
+                                "padindicator":  false,
+                                "treinType":  "R",
+                                "extraRijtijd":  60,
+                                "omleidactiviteiten":  [
+                                                           {
+                                                               "dienstregelpuntCode":  "Rtd",
+                                                               "activiteitSoort":  "V",
+                                                               "bupTijd":  "35",
+                                                               "volgnummer":  1,
+                                                               "spoor":  "2"
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Rtst",
+                                                               "activiteitSoort":  "D",
+                                                               "bupTijd":  "39",
+                                                               "volgnummer":  2
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Ddr",
+                                                               "activiteitSoort":  "D",
+                                                               "bupTijd":  "46",
+                                                               "volgnummer":  3
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Zlw",
+                                                               "activiteitSoort":  "D",
+                                                               "bupTijd":  "54",
+                                                               "volgnummer":  4
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Rsd",
+                                                               "activiteitSoort":  "D",
+                                                               "bupTijd":  "07",
+                                                               "volgnummer":  5
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Esn",
+                                                               "activiteitSoort":  "D",
+                                                               "bupTijd":  "13",
+                                                               "volgnummer":  6
+                                                           }
+                                                       ],
+                                "toelichting":  "Rtd - Atw"
+                            },
+                            {
+                                "treinserie":  {
+                                                   "beginnummer":  "9300"
+                                               },
+                                "padindicator":  false,
+                                "treinType":  "R",
+                                "extraRijtijd":  60,
+                                "omleidactiviteiten":  [
+                                                           {
+                                                               "dienstregelpuntCode":  "Rtd",
+                                                               "activiteitSoort":  "V",
+                                                               "bupTijd":  "07",
+                                                               "volgnummer":  1,
+                                                               "spoor":  "2"
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Rtst",
+                                                               "activiteitSoort":  "D",
+                                                               "bupTijd":  "10",
+                                                               "volgnummer":  2
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Ddr",
+                                                               "activiteitSoort":  "D",
+                                                               "bupTijd":  "18",
+                                                               "volgnummer":  3
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Zlw",
+                                                               "activiteitSoort":  "D",
+                                                               "bupTijd":  "25",
+                                                               "volgnummer":  4
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Rsd",
+                                                               "activiteitSoort":  "D",
+                                                               "bupTijd":  "39",
+                                                               "volgnummer":  5
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Esn",
+                                                               "activiteitSoort":  "D",
+                                                               "bupTijd":  "45",
+                                                               "volgnummer":  6
+                                                           }
+                                                       ],
+                                "toelichting":  "Rtd - Atw"
+                            },
+                            {
+                                "treinserie":  {
+                                                   "beginnummer":  "9500"
+                                               },
+                                "padindicator":  false,
+                                "treinType":  "R",
+                                "extraRijtijd":  30,
+                                "omleidactiviteiten":  [
+                                                           {
+                                                               "dienstregelpuntCode":  "Rtd",
+                                                               "activiteitSoort":  "V",
+                                                               "bupTijd":  "42",
+                                                               "volgnummer":  1,
+                                                               "spoor":  "4"
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Rtst",
+                                                               "activiteitSoort":  "D",
+                                                               "bupTijd":  "45",
+                                                               "volgnummer":  2
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Ddr",
+                                                               "activiteitSoort":  "D",
+                                                               "bupTijd":  "53",
+                                                               "volgnummer":  3
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Zlw",
+                                                               "activiteitSoort":  "D",
+                                                               "bupTijd":  "01",
+                                                               "volgnummer":  4
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Rsd",
+                                                               "activiteitSoort":  "D",
+                                                               "bupTijd":  "15",
+                                                               "volgnummer":  5,
+                                                               "viaSpoor":  "31"
+                                                           },
+                                                           {
+                                                               "dienstregelpuntCode":  "Esn",
+                                                               "activiteitSoort":  "D",
+                                                               "bupTijd":  "21",
+                                                               "volgnummer":  6
+                                                           }
+                                                       ],
+                                "toelichting":  "Rtd - Atw"
+                            }
+                        ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Bd",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "9200"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "18",
+                                              "spoor":  "5"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "9200"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "42",
+                                             "spoor":  "5"
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RSD",
+                                "treindienstleider":  "Bd",
+                                "pplg":  "BD"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Bd",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "6600"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "21",
+                                              "spoor":  "6"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "6600"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "23",
+                                             "spoor":  "6"
+                                         },
+                                "volgnummer":  1001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RSD",
+                                "treindienstleider":  "Bd",
+                                "pplg":  "BD"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Rtd",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "1800"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "19/49",
+                                              "spoor":  "12"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "1800"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "41/11",
+                                             "spoor":  "12"
+                                         },
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RTD",
+                                "treindienstleider":  "Rtd",
+                                "pplg":  "RTD"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Bd",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "1100"
+                                                             },
+                                              "activiteitSoort":  ""
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Rtd",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  1,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RSD",
+                                "treindienstleider":  "Bd",
+                                "pplg":  "BD"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ndkp",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "9100"
+                                                             },
+                                              "activiteitSoort":  ""
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Rtd",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  2,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RTD",
+                                "treindienstleider":  "HSL",
+                                "pplg":  "VRIJE BAAN"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ndkp",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "9300"
+                                                             },
+                                              "activiteitSoort":  ""
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Rtd",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  3,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RTD",
+                                "treindienstleider":  "HSL",
+                                "pplg":  "VRIJE BAAN"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ndkp",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "9500"
+                                                             },
+                                              "activiteitSoort":  ""
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Rtd",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  4,
+                                "bewegingtype":  "T",
+                                "vlPost":  "RTD",
+                                "treindienstleider":  "HSL",
+                                "pplg":  "VRIJE BAAN"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "1800"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Rtd",
+                                 "naarDienstregelpunt":  "Bd",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "9200"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Rtd",
+                                 "naarDienstregelpunt":  "Bd",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Linkerspoor HSL Barendrecht Overloopwissels - HSL Zevenbergschenhoek aansluiting is versperd",
+    "regeling":  "20"
+}
