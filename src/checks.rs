@@ -96,7 +96,10 @@ pub fn run_all_checks(vsm: &Vsm) -> Vec<Finding> {
     check_treinwijziging_endpoints(vsm, &mut findings);
     check_missing_vv_on_complete_disruption(vsm, &mut findings);
     check_missing_treinwijziging_for_kering(vsm, &mut findings);
-    check_unnecessary_blijft_rijden(vsm, &mut findings);
+    // Disabled for now: too many false positives (opstartKaders is often
+    // incomplete/absent even for series that legitimately run through the
+    // disrupted area), see e.g. the serie 9500 case flagged against real data.
+    // check_unnecessary_blijft_rijden(vsm, &mut findings);
     check_bup_tijd_collision(vsm, &mut findings);
     check_malformed_bup_tijd(vsm, &mut findings);
     check_pattern_length_mismatch(vsm, &mut findings);
@@ -219,6 +222,15 @@ fn is_complete_disruption(vsm: &Vsm) -> bool {
 /// or a complementary pair of one-way entries (op->naar and naar->op) for
 /// the same series/segment. If only one direction is cancelled, a train
 /// could still be dispatched into the closure from the uncovered side.
+///
+/// Exception: a series with an "Overgang" entry in reizigersdienst isn't
+/// cancelled in that direction at all - it's handed off onto a different
+/// series number via an omleidingsroute that avoids the disrupted
+/// dienstregelpunten entirely, so it never actually enters the closure.
+/// Confirmed against real data: 07.000_90782.json has only a one-way
+/// (Shl->Asd) treinwijziging for serie 9100, but the Asd-bound direction is
+/// an Overgang onto serie 209100 which reroutes via Wgm - not a missing
+/// treinwijziging.
 fn check_missing_vv_on_complete_disruption(vsm: &Vsm, findings: &mut Vec<Finding>) {
     if !is_complete_disruption(vsm) {
         return;
@@ -227,6 +239,24 @@ fn check_missing_vv_on_complete_disruption(vsm: &Vsm, findings: &mut Vec<Finding
     let Some(wijzigingen) = &vsm.treinwijzigingen else {
         return;
     };
+
+    let overgang_series: HashSet<&str> = vsm
+        .reizigersdienst
+        .as_ref()
+        .map(|r| {
+            r.iter()
+                .filter(|x| x.actie_soort == "Overgang")
+                .flat_map(|x| {
+                    std::iter::once(x.op_van.treinserie.beginnummer.as_str()).chain(
+                        x.naar
+                            .treinserie
+                            .as_ref()
+                            .map(|t| t.beginnummer.as_str()),
+                    )
+                })
+                .collect()
+        })
+        .unwrap_or_default();
 
     let mut groups: HashMap<(String, String, String), Vec<&Treinwijzigingen>> = HashMap::new();
     for w in wijzigingen {
@@ -247,6 +277,9 @@ fn check_missing_vv_on_complete_disruption(vsm: &Vsm, findings: &mut Vec<Finding
     for key in keys {
         let entries = &groups[&key];
         let (serie, a, b) = &key;
+        if overgang_series.contains(serie.as_str()) {
+            continue;
+        }
         let has_vv = entries.iter().any(|w| {
             w.richting
                 .as_deref()
@@ -271,6 +304,23 @@ fn check_missing_vv_on_complete_disruption(vsm: &Vsm, findings: &mut Vec<Finding
     }
 }
 
+/// A series that has its own "Blijft Rijden" entry isn't being cancelled at
+/// all - it keeps running, just with a reconfigured turnaround - so it's
+/// correct for it to have no "Opheffen" treinwijziging. Confirmed against
+/// real data: 07.010_94576.json has Keren entries for series 8200 and 8300
+/// with no matching treinwijziging, but both series also have an explicit
+/// Blijft Rijden entry, which is why there's nothing to cancel.
+///
+/// These series normally turn into a *different* series number at Asd
+/// (a "doorlopende dienst" - e.g. 2600 becomes 1500) rather than reversing
+/// under their own number. A Kering entry naming one of them at Asd just
+/// means it now turns into itself instead of continuing as its usual paired
+/// series - that pairing change doesn't need its own Opheffen
+/// treinwijziging. Confirmed against real data: 08.510_94063.json has a
+/// Kering for serie 2600 at Asd with no treinwijziging of its own; the
+/// cancellation that matters is filed under 1500 instead.
+const ASD_THROUGH_PAIRED_SERIES: &[&str] = &["4600", "5800", "2600", "1500", "4800", "5400"];
+
 fn check_missing_treinwijziging_for_kering(vsm: &Vsm, findings: &mut Vec<Finding>) {
     let Some(reizigersdienst) = &vsm.reizigersdienst else {
         return;
@@ -280,11 +330,24 @@ fn check_missing_treinwijziging_for_kering(vsm: &Vsm, findings: &mut Vec<Finding
         .as_ref()
         .map(|w| w.iter().map(|x| x.treinserie.beginnummer.as_str()).collect())
         .unwrap_or_default();
+    let blijft_rijden_series: HashSet<&str> = reizigersdienst
+        .iter()
+        .filter(|x| x.actie_soort == "Blijft Rijden")
+        .map(|x| x.op_van.treinserie.beginnummer.as_str())
+        .collect();
     let mut reported = HashSet::new();
     for r in reizigersdienst {
         if r.actie_soort == "Keren" {
             let serie = reizigersdienst_series(r);
-            if !wijziging_series.contains(serie) && reported.insert(serie) {
+            if wijziging_series.contains(serie) || blijft_rijden_series.contains(serie) {
+                continue;
+            }
+            if r.op_van.dienstregelpunt.eq_ignore_ascii_case("Asd")
+                && ASD_THROUGH_PAIRED_SERIES.contains(&serie)
+            {
+                continue;
+            }
+            if reported.insert(serie) {
                 findings.push(Finding::warning(format!(
                     "Kering gespecificeerd voor serie {} bij {}, maar geen treinwijziging (opheffing) gevonden voor deze serie.",
                     serie, r.op_van.dienstregelpunt
@@ -307,6 +370,7 @@ fn check_missing_treinwijziging_for_kering(vsm: &Vsm, findings: &mut Vec<Finding
 /// dienstregelpunt - exactly the suspicious pattern this check targets.)
 /// Only runs when the VSM actually populates opstartKaders (often null) -
 /// no data to cross-check against otherwise, so skip rather than guess.
+#[allow(dead_code)]
 fn check_unnecessary_blijft_rijden(vsm: &Vsm, findings: &mut Vec<Finding>) {
     let Some(reizigersdienst) = &vsm.reizigersdienst else {
         return;
@@ -565,6 +629,14 @@ fn check_kering_drp_matches_cancellation(vsm: &Vsm, findings: &mut Vec<Finding>)
         }
         let serie = &r.op_van.treinserie.beginnummer;
         let drp = r.op_van.dienstregelpunt.to_uppercase();
+        // Same ASD_THROUGH_PAIRED_SERIES exception as
+        // check_missing_treinwijziging_for_kering: these series turn into a
+        // different series number at Asd under normal operations, so a
+        // Kering naming one of them at Asd is unrelated to whatever
+        // op/naar segment their actual treinwijziging (if any) cancels.
+        if drp == "ASD" && ASD_THROUGH_PAIRED_SERIES.contains(&serie.as_str()) {
+            continue;
+        }
         for w in wijzigingen
             .iter()
             .filter(|w| &w.treinserie.beginnummer == serie)
