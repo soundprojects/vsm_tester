@@ -1,0 +1,126 @@
+﻿{
+    "id":  "96103",
+    "maatregel":  "Bnc11",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2026-07-08T00:00:00Z",
+    "tijdvak":  "Superdal",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  6,
+                              "starttijd":  "17:46:00",
+                              "eindtijd":  "02:00:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "FBP",
+                      "naam":  "Functiebeperking Begrenzingspunt",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "begrenzingspuntUitval":  "Bnc",
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "618"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "618"
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  "Bij kruising te Bnc treinen met een Door te kunnen bedienen. Idem voor 1x per uur de 31300 om de kruising in Ltn uit te sluiten. "
+                           }
+                       ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Amf",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "31300"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "00",
+                                              "spoor":  "4B"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "31300"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "39",
+                                             "spoor":  "4B"
+                                         },
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMF",
+                                "treindienstleider":  "Amf",
+                                "pplg":  "AMF"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Amf",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "31300"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "39"
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  1,
+                                "bewegingtype":  "T",
+                                "vlPost":  "AMF",
+                                "treindienstleider":  "Amf",
+                                "pplg":  "AMF"
+                            },
+                            {
+                                "actieSoort":  "Blijft Rijden",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ed",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "31300"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "23"
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  2,
+                                "bewegingtype":  "T",
+                                "vlPost":  "UT",
+                                "treindienstleider":  "Ede",
+                                "pplg":  "ED"
+                            }
+                        ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "31300"
+                                                },
+                                 "bupTijd":  "53",
+                                 "opDienstregelpunt":  "Ed",
+                                 "naarDienstregelpunt":  "Amf",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "31300"
+                                                },
+                                 "bupTijd":  "09",
+                                 "opDienstregelpunt":  "Amf",
+                                 "naarDienstregelpunt":  "Ed",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Gladde sporen te station Barneveld Centrum en station Lunteren",
+    "regeling":  "Bnc"
+}

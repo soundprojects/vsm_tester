@@ -1,0 +1,439 @@
+﻿{
+    "id":  "93898",
+    "maatregel":  "23.200",
+    "type":  "VSM",
+    "versie":  "1",
+    "status":  "Definitief",
+    "geldigheidVanaf":  "2026-07-16T00:00:00Z",
+    "tijdvak":  "Standaard",
+    "periodeGeldig":  [
+                          {
+                              "dagnummer":  5,
+                              "starttijd":  "00:00:00",
+                              "eindtijd":  "23:59:00"
+                          }
+                      ],
+    "stremming":  {
+                      "code":  "VBS",
+                      "naam":  "Volledige Baanvakstremming",
+                      "ingangsdatum":  "0001-01-01T00:00:00",
+                      "einddatum":  "0001-01-01T00:00:00"
+                  },
+    "verstoordGebied":  {
+                            "dienstregelpunten":  [
+                                                      {
+                                                          "code":  "Laa",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Gvc",
+                                                          "volgnummer":  0
+                                                      },
+                                                      {
+                                                          "code":  "Gvm",
+                                                          "volgnummer":  0
+                                                      }
+                                                  ]
+                        },
+    "bijzonderheden":  [
+                           {
+                               "type":  "Klanthinder",
+                               "omschrijving":  "77"
+                           },
+                           {
+                               "type":  "Reisinformatie",
+                               "omschrijving":  "77"
+                           },
+                           {
+                               "type":  "Opmerkingen",
+                               "omschrijving":  " "
+                           },
+                           {
+                               "type":  "Afwegingen",
+                               "omschrijving":  ""
+                           }
+                       ],
+    "opstartKaders":  [
+                          {
+                              "volgorde":  1,
+                              "treinserie":  "2100",
+                              "van":  "Ledn",
+                              "naar":  "Gvc",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  2,
+                              "treinserie":  "3100",
+                              "van":  "Ledn",
+                              "naar":  "Gvc",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  3,
+                              "treinserie":  "4200",
+                              "van":  "Gvm",
+                              "naar":  "Gvc",
+                              "richting":  "v.v."
+                          },
+                          {
+                              "volgorde":  4,
+                              "treinserie":  "4300",
+                              "van":  "Gvm",
+                              "naar":  "Gvc",
+                              "richting":  "v.v."
+                          }
+                      ],
+    "reizigersdienst":  [
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gvm",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "4200"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "28/58",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "4200"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "34/04",
+                                             "spoor":  "1",
+                                             "viaSpoor":  "NF"
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  1000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GV",
+                                "treindienstleider":  "Ledn",
+                                "pplg":  "GVM"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gvm",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "4200"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "04/34",
+                                              "spoor":  "1"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Hlm",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "v+3",
+                                "volgnummer":  1001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GV",
+                                "treindienstleider":  "Ledn",
+                                "pplg":  "GVM"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gvm",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2200"
+                                                             },
+                                              "activiteitSoort":  "D",
+                                              "bupTijd":  "08",
+                                              "spoor":  "ND-MF"
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  1002,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GV",
+                                "treindienstleider":  "Ledn",
+                                "pplg":  "GVM"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gvm",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2300"
+                                                             },
+                                              "activiteitSoort":  "D",
+                                              "bupTijd":  "38",
+                                              "spoor":  "ND-MF"
+                                          },
+                                "naar":  {
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  1003,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GV",
+                                "treindienstleider":  "Ledn",
+                                "pplg":  "GVM"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Gvm",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "4300"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "18/48",
+                                              "spoor":  "4",
+                                              "viaSpoor":  ""
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "4300"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "13/43",
+                                             "spoor":  "4"
+                                         },
+                                "toelichting":  "",
+                                "volgnummer":  2000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GV",
+                                "treindienstleider":  "Ledn",
+                                "pplg":  "GVM"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ledn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "4300"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "05/35",
+                                              "spoor":  "8A",
+                                              "viaSpoor":  "KF"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Gvm",
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  2001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GV",
+                                "treindienstleider":  "Ledn",
+                                "pplg":  "LEDN"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ledn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2100"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "27/57",
+                                              "spoor":  "9B"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "2100"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "34/04",
+                                             "spoor":  "9B"
+                                         },
+                                "volgnummer":  3000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GV",
+                                "treindienstleider":  "Ledn",
+                                "pplg":  "LEDN"
+                            },
+                            {
+                                "actieSoort":  "Spoorwijziging",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ledn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "4300"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "27/57",
+                                              "spoor":  "8A"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Gvm",
+                                             "activiteitSoort":  ""
+                                         },
+                                "volgnummer":  3001,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GV",
+                                "treindienstleider":  "Ledn",
+                                "pplg":  "LEDN"
+                            },
+                            {
+                                "actieSoort":  "Verleggen",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ledn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "2100"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "34/04",
+                                              "spoor":  "9B"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Hlm",
+                                             "activiteitSoort":  ""
+                                         },
+                                "toelichting":  "v+1",
+                                "volgnummer":  3002,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GV",
+                                "treindienstleider":  "Ledn",
+                                "pplg":  "LEDN"
+                            },
+                            {
+                                "actieSoort":  "Keren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ledn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "3100"
+                                                             },
+                                              "activiteitSoort":  "A",
+                                              "bupTijd":  "16/46",
+                                              "spoor":  "8B",
+                                              "viaSpoor":  "516"
+                                          },
+                                "naar":  {
+                                             "treinserie":  {
+                                                                "beginnummer":  "3100"
+                                                            },
+                                             "activiteitSoort":  "V",
+                                             "bupTijd":  "44/14",
+                                             "spoor":  "5B"
+                                         },
+                                "volgnummer":  4000,
+                                "bewegingtype":  "T",
+                                "vlPost":  "GV",
+                                "treindienstleider":  "Ledn",
+                                "pplg":  "LEDN"
+                            },
+                            {
+                                "actieSoort":  "Rangeren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ledn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "403100"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "22/52",
+                                              "spoor":  "8B"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Ledn",
+                                             "activiteitSoort":  "",
+                                             "spoor":  "516"
+                                         },
+                                "volgnummer":  4001,
+                                "bewegingtype":  "R",
+                                "vlPost":  "GV",
+                                "treindienstleider":  "Ledn",
+                                "pplg":  "LEDN"
+                            },
+                            {
+                                "actieSoort":  "Rangeren",
+                                "opVan":  {
+                                              "dienstregelpunt":  "Ledn",
+                                              "treinserie":  {
+                                                                 "beginnummer":  "403100"
+                                                             },
+                                              "activiteitSoort":  "V",
+                                              "bupTijd":  "35/05",
+                                              "spoor":  "516"
+                                          },
+                                "naar":  {
+                                             "dienstregelpunt":  "Ledn",
+                                             "activiteitSoort":  "",
+                                             "spoor":  "5B"
+                                         },
+                                "volgnummer":  4002,
+                                "bewegingtype":  "R",
+                                "vlPost":  "GV",
+                                "treindienstleider":  "Ledn",
+                                "pplg":  "LEDN"
+                            }
+                        ],
+    "goederenpadverstoordgebied":  [
+                                       {
+                                           "activiteit":  [
+                                                              {
+                                                                  "dienstregelpuntCode":  "Gv",
+                                                                  "activiteitSoort":  "V",
+                                                                  "bupTijd":  "10",
+                                                                  "volgnummer":  1
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Ledn",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "26",
+                                                                  "volgnummer":  2
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Lis",
+                                                                  "activiteitSoort":  "D",
+                                                                  "bupTijd":  "36",
+                                                                  "volgnummer":  3
+                                                              },
+                                                              {
+                                                                  "dienstregelpuntCode":  "Bv",
+                                                                  "activiteitSoort":  "A",
+                                                                  "bupTijd":  "05",
+                                                                  "volgnummer":  4
+                                                              }
+                                                          ]
+                                       }
+                                   ],
+    "treinwijzigingen":  [
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "3100"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Ledn",
+                                 "naarDienstregelpunt":  "Gvc",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "2100"
+                                                },
+                                 "richting":  "v.v.",
+                                 "toelichting":  "",
+                                 "opDienstregelpunt":  "Ledn",
+                                 "naarDienstregelpunt":  "Gvc",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "4300"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Gvm",
+                                 "naarDienstregelpunt":  "Gvc",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             },
+                             {
+                                 "treinserie":  {
+                                                    "beginnummer":  "4200"
+                                                },
+                                 "richting":  "v.v.",
+                                 "opDienstregelpunt":  "Gvm",
+                                 "naarDienstregelpunt":  "Gvc",
+                                 "actiesoort":  "Opheffen",
+                                 "patroonBeweging":  "1/2 Uur"
+                             }
+                         ],
+    "situatieOmschrijving":  "Beide sporen Den Haag Mariahoeve - Den Haag Centraal zijn versperd",
+    "regeling":  "23"
+}
