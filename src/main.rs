@@ -1,4 +1,5 @@
 mod checks;
+mod extension;
 mod models;
 mod report;
 
@@ -6,8 +7,11 @@ use models::Vsm;
 use report::VsmReportEntry;
 use std::path::{Path, PathBuf};
 
+/// Usage: vsm_tester [map met VSM's] [rapport.pdf]
 fn main() {
-    let vsms_dir = PathBuf::from("vsms");
+    let mut args = std::env::args().skip(1);
+    let vsms_dir = PathBuf::from(args.next().unwrap_or_else(|| "vsms".into()));
+    let output_path = PathBuf::from(args.next().unwrap_or_else(|| "vsm_report.pdf".into()));
     if !vsms_dir.is_dir() {
         eprintln!(
             "Map '{}' bestaat niet. Maak de map aan en plaats er VSM .json bestanden in.",
@@ -21,6 +25,8 @@ fn main() {
             .filter_map(|e| e.ok())
             .map(|e| e.path())
             .filter(|p| p.extension().map(|ext| ext == "json").unwrap_or(false))
+            // The index of the archive, not a VSM.
+            .filter(|p| p.file_name().map(|n| n != "results_log.json").unwrap_or(true))
             .collect(),
         Err(e) => {
             eprintln!("Kon map '{}' niet lezen: {}", vsms_dir.display(), e);
@@ -45,7 +51,6 @@ fn main() {
                     .file_name()
                     .map(|n| n.to_string_lossy().to_string())
                     .unwrap_or_else(|| path.display().to_string());
-                println!("{}: {} bevinding(en)", source_file, findings.len());
                 entries.push(VsmReportEntry {
                     source_file,
                     vsm,
@@ -64,8 +69,17 @@ fn main() {
         std::process::exit(1);
     }
 
-    let output_path = Path::new("vsm_report.pdf");
-    match report::generate_report(&entries, output_path) {
+    // Checks that need more than one VSM at a time.
+    let vsms: Vec<&Vsm> = entries.iter().map(|e| &e.vsm).collect();
+    let extension_findings = extension::check_extensions(&vsms);
+    for (i, finding) in extension_findings {
+        entries[i].findings.push(finding);
+    }
+    for entry in &entries {
+        println!("{}: {} bevinding(en)", entry.source_file, entry.findings.len());
+    }
+
+    match report::generate_report(&entries, &output_path) {
         Ok(()) => println!(
             "Rapport geschreven naar {} ({} VSM('s) verwerkt, {} mislukt).",
             output_path.display(),

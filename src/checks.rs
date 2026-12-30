@@ -383,7 +383,11 @@ fn check_missing_vv_on_complete_disruption(vsm: &Vsm, findings: &mut Vec<Finding
 /// treinwijziging. Confirmed against real data: 08.510_94063.json has a
 /// Kering for serie 2600 at Asd with no treinwijziging of its own; the
 /// cancellation that matters is filed under 1500 instead.
-const ASD_THROUGH_PAIRED_SERIES: &[&str] = &["4600", "5800", "2600", "1500", "4800", "5400"];
+///
+/// The numbers are those of the 2027 timetable (from 13-12-2026). In the 2026
+/// numbers of the examples above these were 4600, 5800, 2600, 1500, 4800 and
+/// 5400; matched by the stretches the VSMs of both years cancel them over.
+const ASD_THROUGH_PAIRED_SERIES: &[&str] = &["5300", "5400", "2300", "1900", "4800", "4900"];
 
 fn check_missing_treinwijziging_for_kering(vsm: &Vsm, findings: &mut Vec<Finding>) {
     let Some(reizigersdienst) = &vsm.reizigersdienst else {
