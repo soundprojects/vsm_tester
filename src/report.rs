@@ -111,7 +111,7 @@ fn wrap_text(text: &str, max_chars: usize) -> Vec<String> {
     lines
 }
 
-fn severity_label(s: Severity) -> &'static str {
+pub fn severity_label(s: Severity) -> &'static str {
     match s {
         Severity::Error => "FOUT",
         Severity::Warning => "WAARSCHUWING",
@@ -132,7 +132,7 @@ fn weekday_name(dagnummer: i64) -> &'static str {
     }
 }
 
-fn days_of_week_summary(vsm: &Vsm) -> String {
+pub fn days_of_week_summary(vsm: &Vsm) -> String {
     if vsm.periode_geldig.is_empty() {
         return "(niet opgegeven)".to_string();
     }

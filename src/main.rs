@@ -1,4 +1,5 @@
 mod checks;
+mod excel;
 mod extension;
 mod models;
 mod report;
@@ -8,6 +9,8 @@ use report::VsmReportEntry;
 use std::path::{Path, PathBuf};
 
 /// Usage: vsm_tester [map met VSM's] [rapport.pdf]
+///
+/// The same findings are written next to the PDF as .xlsx.
 fn main() {
     let mut args = std::env::args().skip(1);
     let vsms_dir = PathBuf::from(args.next().unwrap_or_else(|| "vsms".into()));
@@ -88,6 +91,15 @@ fn main() {
         ),
         Err(e) => {
             eprintln!("Kon PDF rapport niet schrijven: {}", e);
+            std::process::exit(1);
+        }
+    }
+
+    let excel_path = output_path.with_extension("xlsx");
+    match excel::write_workbook(&entries, &excel_path) {
+        Ok(()) => println!("Excel geschreven naar {}.", excel_path.display()),
+        Err(e) => {
+            eprintln!("Kon Excel-bestand niet schrijven: {}", e);
             std::process::exit(1);
         }
     }

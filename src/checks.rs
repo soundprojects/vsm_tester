@@ -10,6 +10,8 @@ pub enum Severity {
 
 #[derive(Debug, Clone)]
 pub struct Finding {
+    /// Which check found it, in a few words. Filled in by run_all_checks.
+    pub check: &'static str,
     pub severity: Severity,
     pub message: String,
 }
@@ -17,18 +19,21 @@ pub struct Finding {
 impl Finding {
     fn error(message: impl Into<String>) -> Self {
         Finding {
+            check: "",
             severity: Severity::Error,
             message: message.into(),
         }
     }
     fn warning(message: impl Into<String>) -> Self {
         Finding {
+            check: "",
             severity: Severity::Warning,
             message: message.into(),
         }
     }
     fn info(message: impl Into<String>) -> Self {
         Finding {
+            check: "",
             severity: Severity::Info,
             message: message.into(),
         }
@@ -154,28 +159,36 @@ fn series_family(adj: &HashMap<String, HashSet<String>>, start: &str) -> HashSet
 pub fn run_all_checks(vsm: &Vsm) -> Vec<Finding> {
     let mut findings = Vec::new();
 
-    check_structural_fields(vsm, &mut findings);
-    check_duplicate_verstoord_gebied(vsm, &mut findings);
-    check_treinwijziging_endpoints(vsm, &mut findings);
-    check_missing_vv_on_complete_disruption(vsm, &mut findings);
-    check_missing_treinwijziging_for_kering(vsm, &mut findings);
+    let mut run = |name: &'static str, check: fn(&Vsm, &mut Vec<Finding>)| {
+        let before = findings.len();
+        check(vsm, &mut findings);
+        for finding in &mut findings[before..] {
+            finding.check = name;
+        }
+    };
+
+    run("Ontbrekende basisgegevens", check_structural_fields);
+    run("Dubbel punt in verstoord gebied", check_duplicate_verstoord_gebied);
+    run("Treinwijziging zonder volledig traject", check_treinwijziging_endpoints);
+    run("Opheffing dekt niet beide richtingen", check_missing_vv_on_complete_disruption);
+    run("Kering zonder treinwijziging", check_missing_treinwijziging_for_kering);
     // Disabled for now: too many false positives (opstartKaders is often
     // incomplete/absent even for series that legitimately run through the
     // disrupted area), see e.g. the serie 9500 case flagged against real data.
     // check_unnecessary_blijft_rijden(vsm, &mut findings);
-    check_bup_tijd_collision(vsm, &mut findings);
-    check_malformed_bup_tijd(vsm, &mut findings);
-    check_pattern_length_mismatch(vsm, &mut findings);
-    check_inleggen_numbering(vsm, &mut findings);
-    check_inleggen_pairing(vsm, &mut findings);
-    check_kering_drp_against_opstartkaders(vsm, &mut findings);
-    check_kering_drp_matches_cancellation(vsm, &mut findings);
-    check_kering_missing_spoor(vsm, &mut findings);
-    check_kering_track_occupation_conflict(vsm, &mut findings);
-    check_verleggen_offset(vsm, &mut findings);
-    check_spoorwijziging_missing_spoor(vsm, &mut findings);
-    check_duplicate_volgnummer(vsm, &mut findings);
-    check_orphaned_opstartkaders(vsm, &mut findings);
+    run("Opheffen en blijft rijden op zelfde minuut", check_bup_tijd_collision);
+    run("Onleesbare bupTijd", check_malformed_bup_tijd);
+    run("Kering met ongelijk aantal tijden", check_pattern_length_mismatch);
+    run("Inleggen met afwijkend nummer", check_inleggen_numbering);
+    run("Inleggen zonder terugrit", check_inleggen_pairing);
+    run("Kering past niet bij opstartkaders", check_kering_drp_against_opstartkaders);
+    run("Kering past niet bij treinwijziging", check_kering_drp_matches_cancellation);
+    run("Kering zonder spoor", check_kering_missing_spoor);
+    run("Twee keringen op één spoor", check_kering_track_occupation_conflict);
+    run("Verleggen zonder leesbare tijd", check_verleggen_offset);
+    run("Spoorwijziging zonder spoor", check_spoorwijziging_missing_spoor);
+    run("Dubbel volgnummer", check_duplicate_volgnummer);
+    run("Serie alleen in opstartkaders", check_orphaned_opstartkaders);
 
     findings
 }

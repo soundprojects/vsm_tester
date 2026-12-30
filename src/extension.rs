@@ -15,7 +15,11 @@ use crate::models::{Reizigersdienst, Treinwijzigingen, Vsm};
 use std::collections::BTreeSet;
 
 fn finding(severity: Severity, message: String) -> Finding {
-    Finding { severity, message }
+    Finding {
+        check: "Volledige VSM is geen uitbreiding",
+        severity,
+        message,
+    }
 }
 
 fn is_degraded(vsm: &Vsm) -> bool {
